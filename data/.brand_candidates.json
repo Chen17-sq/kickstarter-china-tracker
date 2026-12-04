@@ -7,7 +7,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 50679.4741626,
+      "pledged_usd": 50894.3095395,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/rokkoyo/rokkoyo-sei-extract-chilling-reimagined-in-barista-kyusu",
       "china_confidence": "未知",
@@ -22,7 +22,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 40596.9770946,
+      "pledged_usd": 40432.1748072,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/lairedc/s2-module-sling-system-a-modular-bag-for-tech-tools-and-edc-0",
       "china_confidence": "未知",
@@ -37,9 +37,54 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 35749.42680716,
+      "pledged_usd": 36482.85502224,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
+      "china_confidence": "未知",
+      "reasons": [
+        "pledged >= $5,000"
+      ]
+    },
+    {
+      "creator_slug": "1516711080",
+      "title": "Lumink Flow：The Pocket-to-Full-Size Titanium Ballpoint Pen",
+      "location": "Chicago, IL",
+      "country": "HK",
+      "status": "live",
+      "followers": 0,
+      "pledged_usd": 22511.9944922,
+      "project_we_love": false,
+      "url": "https://www.kickstarter.com/projects/1516711080/lumink-flow-the-pocket-to-full-size-titanium-ballpoint-pen",
+      "china_confidence": "未知",
+      "reasons": [
+        "pledged >= $5,000"
+      ]
+    },
+    {
+      "creator_slug": "zh-design",
+      "title": "ZH Smoker: Instantly Infuse Whiskey & Food with Rich Smoke",
+      "location": "New York, NY",
+      "country": "HK",
+      "status": "live",
+      "followers": 0,
+      "pledged_usd": 16629.27816198,
+      "project_we_love": false,
+      "url": "https://www.kickstarter.com/projects/zh-design/zh-smoker-instantly-infuse-whiskey-and-food-with-rich-smoke",
+      "china_confidence": "未知",
+      "reasons": [
+        "pledged >= $5,000"
+      ]
+    },
+    {
+      "creator_slug": "1271610889",
+      "title": "VOA: A Titanium EDC Highlighter Built To Mark A Lifetime",
+      "location": "Redwood City, CA",
+      "country": "HK",
+      "status": "live",
+      "followers": 0,
+      "pledged_usd": 13310.38127258,
+      "project_we_love": false,
+      "url": "https://www.kickstarter.com/projects/1271610889/voa-a-titanium-edc-highlighter-built-to-mark-a-lifetime",
       "china_confidence": "未知",
       "reasons": [
         "pledged >= $5,000"
@@ -47,7 +92,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-03T23:06:50.022083+00:00",
+    "generated_at": "2026-12-04T12:17:25.867740+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000
