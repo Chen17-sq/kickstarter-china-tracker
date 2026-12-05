@@ -1,21 +1,21 @@
 ```
-VOL. 1 · NO. 224                                    BEIJING EDITION
-DAILY · LIVE EDITION · FRIDAY, DECEMBER 04, 2026
+VOL. 1 · NO. 225                                    BEIJING EDITION
+DAILY · LIVE EDITION · SATURDAY, DECEMBER 05, 2026
 ```
 
 # Kickstarter China Tracker
 
-> *All The Crowd-Funded Hardware Fit To Print* — Vol. 1, No. 224 · 2026-12-04
+> *All The Crowd-Funded Hardware Fit To Print* — Vol. 1, No. 225 · 2026-12-05
 
-_Auto-generated at 2026-12-04T14:36:13Z · [完整看板](https://chen17-sq.github.io/kickstarter-china-tracker/) · [JSON](../data/projects.json)_
+_Auto-generated at 2026-12-05T05:22:03Z · [完整看板](https://chen17-sq.github.io/kickstarter-china-tracker/) · [JSON](../data/projects.json)_
 
 ---
 
 数据刷新：部分未更新／增量无法计算
 预热关注：本次有效刷新 265/284；可比日增量 0/284
-在筹支持人数：本次有效刷新 160/162；可比日增量 0/162
-在筹筹款：本次有效刷新 160/162；可比日增量 0/162
-最低支持档位：本次有效刷新 160/162
+在筹支持人数：本次有效刷新 163/165；可比日增量 0/165
+在筹筹款：本次有效刷新 163/165；可比日增量 0/165
+最低支持档位：本次有效刷新 163/165
 21个项目当前状态未确认，沿用最近记录；未从覆盖率分母移除。
 跨币种筹款增量按本次平台汇率折算原币变化，不将汇率变动计为增长。
 未更新值仅为历史参考；生成时间不代表观测时间。邮件送达另行统计。
@@ -24,16 +24,26 @@ _Auto-generated at 2026-12-04T14:36:13Z · [完整看板](https://chen17-sq.gith
 
 | Tracked | Prelaunch | Live | Funded | Editor's | Pledged |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| **1316** | 284 | 162 | 692 | ✦ 170 | 未更新 |
+| **1321** | 284 | 165 | 693 | ✦ 172 | 未更新 |
 
-_中国背景置信度高 · **1314** / 1316_
+_中国背景置信度高 · **1319** / 1321_
 
 ✦ &nbsp; ✦ &nbsp; ✦
 
-## Section B · 🔄 状态变化 · 2 项
+## Section B · 🆕 今日新增 · 5 项
 
-- [Navio: Your Mouse & Remote in One Handheld Touchpad](https://www.kickstarter.com/projects/metaxsire/navio-your-digital-world-at-your-fingertips): `live` → `successful`
-- [Umitec — The First 4-in-1 Red Light Therapy Massage Belt](https://www.kickstarter.com/projects/jadensprinter/umitec-red-light-therapy-belta-portable-massager-for-you): `live` → `failed`
+- **`prelaunch`** · [AirGo Pulse X1: 1st Semi-Solid-State Jump Starter & Inflator](https://www.kickstarter.com/projects/airgo/airgo-pulse-x1-safer-lifepo4-4-in-1-jump-starter-and-inflator) · HK
+- **`prelaunch`** · [SnackCoater: A New Spin on Chocolate Coating](https://www.kickstarter.com/projects/snackcoater/snackcoater-a-new-spin-on-chocolate-coating) · HK
+- **`live`** · [Catsights: We Rethought the Keyboard](https://www.kickstarter.com/projects/1536611755/catsights-one-touchpad-two-ways-to-work) · US
+- **`live`** · [LDP System: Create and Control LED Performances](https://www.kickstarter.com/projects/lightdancepro/ldp-system-create-and-control-led-performances) · HK
+- **`live`** · [ENORVI: The Cat Climber That Blends Into Your Home](https://www.kickstarter.com/projects/enorvi/enorvi-the-cat-climber-that-blends-into-your-home) · HK
+
+## Section B · 🔄 状态变化 · 4 项
+
+- [The electronic brain for 3D prints](https://www.kickstarter.com/projects/ryzobee/the-electronic-brain-for-3d-prints): `prelaunch` → `live`
+- [EmbNova S1 : Your Desktop Embroidery Workshop](https://www.kickstarter.com/projects/embnova/embnova-s1-your-desktop-embroidery-workshop): `prelaunch` → `live`
+- [WǍN Silk Jewelry: Made by Hand, Petal by Petal](https://www.kickstarter.com/projects/wansilkjewelry/wan-silk-jewelry-made-by-hand-petal-by-petal): `live` → `failed`
+- [Reven: Copper Damascus Kitchen Knives](https://www.kickstarter.com/projects/valknife/reven-copper-damascus-kitchen-knives): `live` → `successful`
 
 ✦ &nbsp; ✦ &nbsp; ✦
 
@@ -43,7 +53,7 @@ _中国背景置信度高 · **1314** / 1316_
 
 <img src="https://i.kickstarter.com/assets/051/916/987/c4cea8d808f4f59950adc2f7d4a91925_original.jpeg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1765367779&width=560&sig=T%2BHqFCgRmquLOy%2BjjQ9nqF%2B3hbY5WV07srh0vpH8aTE%3D" alt="" width="360" />
 
-**AYANEO** · HK · **9,573** watchers · 起步价 **暂无档位** · 已预热 350 天
+**AYANEO** · HK · **9,578** watchers · 起步价 **暂无档位** · 已预热 350 天
 
 *安卓掌机 + 手机二合一（侧滑实体按键）*
 
@@ -60,7 +70,7 @@ _中国背景置信度高 · **1314** / 1316_
 
 <img src="https://i.kickstarter.com/assets/056/008/457/f6e7170baa660caf941b1ef420c11e84_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795599187&width=560&sig=rLi4yjnF4cN9y03%2F2wDnonplDoPTM3qKGu9IKO3VSw8%3D" alt="" width="360" />
 
-**SnowX** · HK · **5,793** watchers · 起步价 **暂无档位** · 已预热 74 天
+**SnowX** · HK · **5,874** watchers · 起步价 **暂无档位** · 已预热 75 天
 
 - ▸ SLM/LPBF Technology
 - ▸ 40μm Fine Laser Spot
@@ -75,7 +85,7 @@ _中国背景置信度高 · **1314** / 1316_
 
 <img src="https://i.kickstarter.com/assets/055/967/966/b253e9b03f21a3787e0e684754cb90c0_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795246211&width=560&sig=An6hjihv1u3huc7QZRKxZZwNZ%2FOzCOkDhnaESgGTy5U%3D" alt="" width="360" />
 
-**Phototag** · HK · **1,177** watchers · 起步价 **暂无档位** · 已预热 51 天
+**Phototag** · HK · **1,265** watchers · 起步价 **暂无档位** · 已预热 51 天
 
 - ▸ Voice Interactive Tarot
 - ▸ AI-Guided Readings
@@ -90,13 +100,13 @@ _中国背景置信度高 · **1314** / 1316_
 
 | # | 项目 / 一句话 | 公司 | 国家 | Followers | 时间 |
 | ---: | --- | --- | --- | ---: | --- |
-| 04 ✦ | [UGREEN HomeAgent: A Living Local Intelligence for Your Home](https://www.kickstarter.com/projects/ugreen/ugreen-homeagent-a-living-local-intelligence-for-your-home) | 绿联 | US | 1,139 | 已预热 102 天 |
-| 05 ✦ | [Tenniix OMNI:The World's First AI Multi-Racket Robot](https://www.kickstarter.com/projects/tenniix/tenniix-omni-the-worlds-first-ai-multi-racket-robot) | Tenniix | HK | 749 | 已预热 193 天 |
+| 04 ✦ | [UGREEN HomeAgent: A Living Local Intelligence for Your Home](https://www.kickstarter.com/projects/ugreen/ugreen-homeagent-a-living-local-intelligence-for-your-home) | 绿联 | US | 1,144 | 已预热 102 天 |
+| 05 ✦ | [Tenniix OMNI:The World's First AI Multi-Racket Robot](https://www.kickstarter.com/projects/tenniix/tenniix-omni-the-worlds-first-ai-multi-racket-robot) | Tenniix | HK | 750 | 已预热 193 天 |
 | 06 ✦ | [A Guidebook of Babel: An Afterlife Adventure — 蝴蝶效应主题点击式冒险解谜游戏](https://www.kickstarter.com/projects/aguidebookofbabel/a-guidebook-of-babel-an-afterlife-adventure) | StarryStarry | US | 513 | 已预热 1765 天 |
-| 07 ✦ | [Gweike B25: Compact 25-Ton CNC Press Brake for Workshop](https://www.kickstarter.com/projects/gweikelaser/gweike-b25-compact-25-ton-cnc-press-brake-for-workshop) | 光韵达激光 | SG | 117 | 已预热 9 天 |
-| 08 ✦ | [Oepicus: Patchable Guitar Pedals](https://www.kickstarter.com/projects/1voct/oepicus-patchable-guitar-pedals) | 1V/Oct | HK | 97 | 已预热 305 天 |
-| 09 ✦ | [Portal Nomis ONE™: Inflatable Rooftop Tent](https://www.kickstarter.com/projects/portaloutdoors/portal-nomis-onetm-inflatable-rooftop-tent) | Portal | HK | 未更新 | 已预热 142 天 |
-| 10  | [La Seine Espresso Machine: Complete Extraction Freedom — 便携全自动浓缩咖啡机（北京 Maxim's）](https://www.kickstarter.com/projects/336547084/la-seine-espresso-machine) | Maxims Espresso Machine | HK | 5,186 | 已预热 750 天 |
+| 07 ✦ | [Ready for Physical AI? Build with Mini Pupper 4.](https://www.kickstarter.com/projects/mdrobotkits/mini-pupper-4-from-learning-to-earning-with-3dof-motors) | MangDang | HK | 173 | 已预热 48 天 |
+| 08 ✦ | [Gweike B25: Compact 25-Ton CNC Press Brake for Workshop](https://www.kickstarter.com/projects/gweikelaser/gweike-b25-compact-25-ton-cnc-press-brake-for-workshop) | 光韵达激光 | SG | 126 | 已预热 9 天 |
+| 09 ✦ | [Oepicus: Patchable Guitar Pedals](https://www.kickstarter.com/projects/1voct/oepicus-patchable-guitar-pedals) | 1V/Oct | HK | 98 | 已预热 306 天 |
+| 10 ✦ | [Portal Nomis ONE™: Inflatable Rooftop Tent](https://www.kickstarter.com/projects/portaloutdoors/portal-nomis-onetm-inflatable-rooftop-tent) | Portal | HK | 未更新 | 已预热 142 天 |
 
 _…还有 274 个 prelaunch 项目，完整看板见 [Pages](https://chen17-sq.github.io/kickstarter-china-tracker/) 或 [JSON](../data/projects.json)_
 
@@ -123,7 +133,7 @@ _…还有 274 个 prelaunch 项目，完整看板见 [Pages](https://chen17-sq.
 
 <img src="https://i.kickstarter.com/assets/056/085/859/26434428ce067cb351e3b1c6159b7761_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796262867&width=560&sig=7%2BuXF0pRpsflGa6bicDRhoTf%2BOVuLooa%2Fu8DS9yfDew%3D" alt="" width="360" />
 
-**InfiMech** · HK · 已筹 **$2.52M** · 日增量 无法计算 · 3,335 backers · 完成率 **4,928%** · 起步价 **$299.83** · \$168/watcher · 预计总额 $3.15M · 上线 23 天 · 剩 6 天
+**InfiMech** · HK · 已筹 **$2.53M** · 日增量 无法计算 · 3,345 backers · 完成率 **4,946%** · 起步价 **$299.80** · \$169/watcher · 预计总额 $3.08M · 上线 24 天 · 剩 5 天
 
 - ▸ 8 Tools
 - ▸ Wireless Heating
@@ -138,7 +148,7 @@ _…还有 274 个 prelaunch 项目，完整看板见 [Pages](https://chen17-sq.
 
 <img src="https://i.kickstarter.com/assets/056/096/949/faed3f7d491d2f1fba1e0fade5db28ab_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796356449&width=560&sig=Hl0BaboaNoMdTNpe%2FVxCJO5Ovn42MMKS%2Bo21xBUbMr0%3D" alt="" width="360" />
 
-**Keychron** · US · 已筹 **$1.95M** · 日增量 无法计算 · 10,478 backers · 完成率 **6,514%** · 起步价 **$158.00** · \$662/watcher · 预计总额 $3.54M · 上线 16 天 · 剩 13 天
+**Keychron** · US · 已筹 **$1.97M** · 日增量 无法计算 · 10,563 backers · 完成率 **6,569%** · 起步价 **$158.00** · \$655/watcher · 预计总额 $3.44M · 上线 16 天 · 剩 12 天
 
 - ▸ Split Keyboard
 - ▸ Built-In Trackball, Scroll Wheel & Scroll Pads
@@ -153,15 +163,15 @@ _…还有 274 个 prelaunch 项目，完整看板见 [Pages](https://chen17-sq.
 
 | # | 项目 / 一句话 | 已筹 | Backers | 完成率 | 时间 |
 | ---: | --- | ---: | ---: | ---: | --- |
-| 04 ✦ | [Revopoint MIRACO 2 Standalone 3D Scanner](https://www.kickstarter.com/projects/revopoint3d/revopoint-miraco-2-standalone-3d-scanner) | $1.49M · 日增量 无法计算 | 805 | 2,488% | 上线 16 天 · 剩 34 天 |
-| 05 ✦ | [ARANIX — The World's First 4WD+4WS All-Terrain Robotic Mower](https://www.kickstarter.com/projects/airseekers/aranix-the-worlds-first-4wd-4ws-all-terrain-robotic-mower) | $1.29M · 日增量 无法计算 | 494 | 2,569% | 上线 17 天 · 剩 27 天 |
-| 06 ✦ | [ArcBlue C42: First Smart Full-Frame Astrophotography System](https://www.kickstarter.com/projects/arcblue/arcblue-c42-smart-full-frame-astrophotography-system) | $1.11M · 日增量 无法计算 | 284 | 2,179% | 上线 51 天 · 剩 8 天 |
-| 07 ✦ | [AXILOOP MC8 — 8 Independent Tool Head Multi-Color 3D Printer](https://www.kickstarter.com/projects/axiloop/axiloop-mc8-8-independent-tool-head-multi-color-3d-printer) | $707K · 日增量 无法计算 | 459 | 1,412% | 上线 21 天 · 剩 23 天 |
-| 08 ✦ | [ClearX: Fully Automated Shoe Care: Wash, Dry & Sanitize](https://www.kickstarter.com/projects/clearx/brolan-clearx-automated-shoe-care-wash-dry-and-sanitize) | $519K · 日增量 无法计算 | 853 | 2,031% | 上线 24 天 · 剩 35 天 |
-| 09 ✦ | [XAIStack: Modular AI Workstation NAS That Grows With You](https://www.kickstarter.com/projects/xaistack/xaistack) | $474K · 日增量 无法计算 | 203 | 4,763% | 上线 15 天 · 剩 14 天 |
-| 10 ✦ | [Fotorgear Campix: Look Down, Good Things Start with One Roll](https://www.kickstarter.com/projects/fotorgear/fotorgear-campix-look-down-good-things-start-with-one-roll) | $371K · 日增量 无法计算 | 1,489 | 7,421% | 上线 37 天 · 剩 8 天 |
+| 04 ✦ | [Revopoint MIRACO 2 Standalone 3D Scanner](https://www.kickstarter.com/projects/revopoint3d/revopoint-miraco-2-standalone-3d-scanner) | $1.50M · 日增量 无法计算 | 809 | 2,499% | 上线 16 天 · 剩 34 天 |
+| 05 ✦ | [ARANIX — The World's First 4WD+4WS All-Terrain Robotic Mower](https://www.kickstarter.com/projects/airseekers/aranix-the-worlds-first-4wd-4ws-all-terrain-robotic-mower) | $1.29M · 日增量 无法计算 | 496 | 2,581% | 上线 17 天 · 剩 27 天 |
+| 06 ✦ | [ArcBlue C42: First Smart Full-Frame Astrophotography System](https://www.kickstarter.com/projects/arcblue/arcblue-c42-smart-full-frame-astrophotography-system) | $1.12M · 日增量 无法计算 | 284 | 2,186% | 上线 52 天 · 剩 7 天 |
+| 07 ✦ | [AXILOOP MC8 — 8 Independent Tool Head Multi-Color 3D Printer](https://www.kickstarter.com/projects/axiloop/axiloop-mc8-8-independent-tool-head-multi-color-3d-printer) | $704K · 日增量 无法计算 | 457 | 1,407% | 上线 22 天 · 剩 22 天 |
+| 08 ✦ | [ClearX: Fully Automated Shoe Care: Wash, Dry & Sanitize](https://www.kickstarter.com/projects/clearx/brolan-clearx-automated-shoe-care-wash-dry-and-sanitize) | $520K · 日增量 无法计算 | 856 | 2,035% | 上线 24 天 · 剩 35 天 |
+| 09 ✦ | [XAIStack: Modular AI Workstation NAS That Grows With You](https://www.kickstarter.com/projects/xaistack/xaistack) | $479K · 日增量 无法计算 | 202 | 4,811% | 上线 15 天 · 剩 13 天 |
+| 10 ✦ | [Fotorgear Campix: Look Down, Good Things Start with One Roll](https://www.kickstarter.com/projects/fotorgear/fotorgear-campix-look-down-good-things-start-with-one-roll) | $372K · 日增量 无法计算 | 1,492 | 7,438% | 上线 37 天 · 剩 7 天 |
 
-_…还有 152 个 live 项目，完整看板见 [Pages](https://chen17-sq.github.io/kickstarter-china-tracker/) 或 [JSON](../data/projects.json)_
+_…还有 155 个 live 项目，完整看板见 [Pages](https://chen17-sq.github.io/kickstarter-china-tracker/) 或 [JSON](../data/projects.json)_
 
 ✦ &nbsp; ✦ &nbsp; ✦
 
@@ -175,10 +185,10 @@ _…还有 152 个 live 项目，完整看板见 [Pages](https://chen17-sq.githu
 | 04 | [xTool WonderPress: The Most Creative 3D Auto Heat Press Ever — 3D 升华 + 自动热转印模块化创作机](https://www.kickstarter.com/projects/makeblock/xtool-wonderpress-the-most-creative-3d-auto-heat-press-ever) | $5.19M | 9,251 | — | 5,191% | 结束于 2026-06-25 |
 | 05 | [Lumos Ultra World's First One-stop UV+MOPA Laser — UV + MOPA 双光路一体激光雕刻打标机](https://www.kickstarter.com/projects/wecreat/lumos-ultra-worlds-first-one-stop-uv-mopa-laser) | $4.99M | 701 | — | 4,989% | 结束于 2026-06-01 |
 | 06 | [InfiMaker K1: The Pro-Grade Desktop 5-Axis CNC](https://www.kickstarter.com/projects/infimaker/infimaker-k1-the-pro-grade-desktop-5-axis-cnc) | $4.88M | 866 | — | 9,765% | 结束于 2026-09-26 |
-| 07 | [Titan 2 Elite: The 5G Keyboard Phone You’ve Been Waiting For — QWERTY 实体键盘 + 5G 安卓 16 商务智能手机](https://www.kickstarter.com/projects/jellyphone/titan-2-elite-the-5g-keyboard-phone-youve-been-waiting-for) | $4.08M | 8,836 | — | 4,076% | 结束于 2026-05-13 |
+| 07 | [Titan 2 Elite: The 5G Keyboard Phone You’ve Been Waiting For — QWERTY 实体键盘 + 5G 安卓 16 商务智能手机](https://www.kickstarter.com/projects/jellyphone/titan-2-elite-the-5g-keyboard-phone-youve-been-waiting-for) | $4.08M | 8,836 | $667 | 4,076% | 结束于 2026-05-13 |
 | 08 | [Pongbot Aura-The First Ultralight AI Coach Multi-Sport Robot — 7kg 便携 AI 网球 / 匹克球训练机器人](https://www.kickstarter.com/projects/pongbot/aura-the-worlds-first-ultra-light-ai-multi-sport-robot) | $4.01M | 4,836 | — | 201× goal | 结束于 2026-07-03 |
 | 09 | [Gweike MCore Desktop 400W Fiber and 80W CO2 Laser Cutter — 桌面级 400W 光纤 + 80W CO₂ 双激光切割机](https://www.kickstarter.com/projects/gweikelaser/gweike-mcore-desktop-400w-fiber-and-80w-co2-laser-cutter) | $3.63M | 636 | — | 4,706% | 结束于 2026-06-25 |
-| 10 | [VIOLOOP - PLUG-IN AI FOR YOUR COMPUTER](https://www.kickstarter.com/projects/bvio/violoop-plug-in-ai-for-your-computer) | $3.50M | 5,981 | — | 350× goal | 34 天前结束 |
+| 10 | [VIOLOOP - PLUG-IN AI FOR YOUR COMPUTER](https://www.kickstarter.com/projects/bvio/violoop-plug-in-ai-for-your-computer) | $3.50M | 5,984 | — | 350× goal | 35 天前结束 |
 
 ✦ &nbsp; ✦ &nbsp; ✦
 
@@ -254,41 +264,40 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 
 *All the news that's fit to print, every morning at 08:00 Beijing.*
 
-<sub>Vol. 1 · No. 224 · Auto-generated by `scraper/report.py` · 中文一句话见 [`data/blurbs_zh.json`](../data/blurbs_zh.json)（欢迎 PR）· 架构见 [ARCHITECTURE.md](../ARCHITECTURE.md)</sub>
+<sub>Vol. 1 · No. 225 · Auto-generated by `scraper/report.py` · 中文一句话见 [`data/blurbs_zh.json`](../data/blurbs_zh.json)（欢迎 PR）· 架构见 [ARCHITECTURE.md](../ARCHITECTURE.md)</sub>
 
 ## 观测与可比增量
 
 | 项目 | 当前筹款 | 日增量 | 关注 | 关注日增量 |
 |---|---|---|---|---|
-| IDO-EVB1106 | $45 | 无法计算 | 3 | 无法计算 |
-| AGELOCER｜"Ice Never Melts" Manta Tourbillon Limited Watch | $62K | 无法计算 | 486 | 无法计算 |
-| Judge Judge Lawyer Lawyer | $1.5K | 无法计算 | 32 | 无法计算 |
-| Lynked | $253 | 无法计算 | 15 | 无法计算 |
+| IDO-EVB1106 | $255 | 无法计算 | 9 | 无法计算 |
+| AGELOCER｜"Ice Never Melts" Manta Tourbillon Limited Watch | $62K | 无法计算 | 492 | 无法计算 |
+| Judge Judge Lawyer Lawyer | $1.5K | 无法计算 | 34 | 无法计算 |
+| Lynked | $252 | 无法计算 | 18 | 无法计算 |
 | NoCatch: Save Turtles with Self-Charging Lights | $1.1K | 无法计算 | 23 | 无法计算 |
-| Off the Rails: A Card Game for Daily Commute Survivors | $9.0K | 无法计算 | 10 | 无法计算 |
-| PitchOff: The Party Game Where Talk Wins | $2.1K | 无法计算 | 13 | 无法计算 |
-| The Next Big Disaster: The Startup Card Game | $4.3K | 无法计算 | 11 | 无法计算 |
-| AMATERAZ: Wearable Sunscreen Bands for Every Adventure | $960 | 无法计算 | 37 | 无法计算 |
-| TOMI Cube: Your Physical AI Productivity Companion | $441 | 无法计算 | 26 | 无法计算 |
+| Off the Rails: A Card Game for Daily Commute Survivors | $9.0K | 无法计算 | 9 | 无法计算 |
+| PitchOff: The Party Game Where Talk Wins | $2.1K | 无法计算 | 14 | 无法计算 |
+| The Next Big Disaster: The Startup Card Game | $4.3K | 无法计算 | 12 | 无法计算 |
+| AMATERAZ: Wearable Sunscreen Bands for Every Adventure | $959 | 无法计算 | 39 | 无法计算 |
+| TOMI Cube: Your Physical AI Productivity Companion | $440 | 无法计算 | 29 | 无法计算 |
 | The Sweat Bag: Your Gym Bag Shouldn’t Smell Like Your Socks | $19K | 无法计算 | 9 | 无法计算 |
 | LOON: Modular Sunglasses, One Frame, Endless You | $1.0K | 无法计算 | 8 | 无法计算 |
-| NOVAIR: The Travel Folio That Keeps Every Paper in Order | $16K | 无法计算 | 64 | 无法计算 |
-| ShShShake: Make Something Worth Drinking, Anywhere | $1.4K | 无法计算 | 13 | 无法计算 |
+| NOVAIR: The Travel Folio That Keeps Every Paper in Order | $16K | 无法计算 | 69 | 无法计算 |
+| ShShShake: Make Something Worth Drinking, Anywhere | $1.5K | 无法计算 | 13 | 无法计算 |
 | Timi Robot: An Expressive AI Desktop Companion | $1.2K | 无法计算 | 22 | 无法计算 |
-| High Loft Side Sleeper Pillow for Fitness Professionals | $229 | 无法计算 | 19 | 无法计算 |
-| JETBeam E27: One Light. More Possibility. | $21K | 无法计算 | 373 | 无法计算 |
-| The ESP32 S31-TINY | $2.1K | 无法计算 | 71 | 无法计算 |
-| A White Drama:The Tale of an Imagined Kin-Killing | $311 | 无法计算 | 4 | 无法计算 |
-| Horror PC Game - Lunar Chrysalis | $495 | 无法计算 | 27 | 无法计算 |
-| UFO: The Front-Rotor Skeleton Automatic Watch | $10K | 无法计算 | 966 | 无法计算 |
+| High Loft Side Sleeper Pillow for Fitness Professionals | $229 | 无法计算 | 21 | 无法计算 |
+| JETBeam E27: One Light. More Possibility. | $22K | 无法计算 | 402 | 无法计算 |
+| The ESP32 S31-TINY | $2.2K | 无法计算 | 71 | 无法计算 |
+| A White Drama:The Tale of an Imagined Kin-Killing | $312 | 无法计算 | 4 | 无法计算 |
+| Horror PC Game - Lunar Chrysalis | $495 | 无法计算 | 28 | 无法计算 |
+| UFO: The Front-Rotor Skeleton Automatic Watch | $10K | 无法计算 | 972 | 无法计算 |
 | The Art of Slow Living: A Relaxed Linen-Cotton Coat | $111 | 无法计算 | 7 | 无法计算 |
-| ClearX: Fully Automated Shoe Care: Wash, Dry & Sanitize | $519K | 无法计算 | 1,900 | 无法计算 |
-| A1-Meet Your New Interactive Pet | $934 | 无法计算 | 98 | 无法计算 |
-| WǍN Silk Jewelry: Made by Hand, Petal by Petal | $110 | 无法计算 | 27 | 无法计算 |
-| Meet E-PUROS: 2-in-1 Oral Care Water Filter | $5.8K | 无法计算 | 345 | 无法计算 |
-| FANAUE: Magnetic Quick-Release Lanyard for Everyday Carry | $6.0K | 无法计算 | 283 | 无法计算 |
-| Tofu Shifu: Masters of Spices | Expansion & Base game | $28K | 无法计算 | 1,601 | 无法计算 |
-| iMicro XL15 - A pocket-sized micro exploration studio. | $109K | 无法计算 | 2,476 | 无法计算 |
+| ClearX: Fully Automated Shoe Care: Wash, Dry & Sanitize | $520K | 无法计算 | 1,917 | 无法计算 |
+| A1-Meet Your New Interactive Pet | $934 | 无法计算 | 99 | 无法计算 |
+| Meet E-PUROS: 2-in-1 Oral Care Water Filter | $5.8K | 无法计算 | 346 | 无法计算 |
+| FANAUE: Magnetic Quick-Release Lanyard for Everyday Carry | $6.2K | 无法计算 | 286 | 无法计算 |
+| Tofu Shifu: Masters of Spices | Expansion & Base game | $28K | 无法计算 | 1,615 | 无法计算 |
+| iMicro XL15 - A pocket-sized micro exploration studio. | $109K | 无法计算 | 2,495 | 无法计算 |
 | ZeroPlain: Mechanical Beetles, Built by You | $1.5K | 无法计算 | 83 | 无法计算 |
 | SoCopper Pen: Functional Art In Lost-Wax Cast Openwork Brass | $10K | 无法计算 | 168 | 无法计算 |
 | DetyX: Long-Range Digital Night Vision | $4.2K | 无法计算 | 92 | 无法计算 |
@@ -304,7 +313,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | μBible - Hold the Whole Bible in Your Hand | $19K | 无法计算 | 1,142 | 无法计算 |
 | Fu Lamp: Reviving 500 Years of Imperial Porcelain Craft | $11K | 无法计算 | 150 | 无法计算 |
 | Kamingo: Turn Your Bike into a 750W E-bike in 10 Sec | $1.81M | 无法计算 | 7,334 | 无法计算 |
-| iMicro Q3p: A 1200x Polarizing Fingertip Microscope | $270K | 无法计算 | 3,490 | 无法计算 |
+| iMicro Q3p: A 1200x Polarizing Fingertip Microscope | $270K | 无法计算 | 3,491 | 无法计算 |
 | Dear Kankan | Stop-Motion Animated Short Film | $10K | 无法计算 | 13 | 无法计算 |
 | Halopod: A Fresher Feeling for Your Fridge | 未更新 | 无法计算 | 0 | 无法计算 |
 | Twiddle ONE: Vibe-Build Your Own Effects Pedal | 未更新 | 无法计算 | 8 | 无法计算 |
@@ -313,9 +322,9 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Lumur LTF-1500: The New Five-In-One Tower Fan Experience | $0 | 无法计算 | 3 | 无法计算 |
 | Captain Keep Upright: A Pirate Push-Your-Luck Card Game | 未更新 | 无法计算 | 16 | 无法计算 |
 | The Artisan Mystery Box: Minimalist Merino Wool Sculptures | 未更新 | 无法计算 | 13 | 无法计算 |
-| Monster Fantasy – Action RPG, Cozy Life Sim & Taming | 未更新 | 无法计算 | 789 | 无法计算 |
+| Monster Fantasy – Action RPG, Cozy Life Sim & Taming | 未更新 | 无法计算 | 790 | 无法计算 |
 | Circle Mountain Circle Sea | $0 | 无法计算 | 5 | 无法计算 |
-| AYANEO Pocket Play：Mobile Phone and Gaming Handheld in One | 未更新 | 无法计算 | 9,573 | 无法计算 |
+| AYANEO Pocket Play：Mobile Phone and Gaming Handheld in One | 未更新 | 无法计算 | 9,578 | 无法计算 |
 | ApexNub: One Device. Unlimited Control. | 未更新 | 无法计算 | 45 | 无法计算 |
 | ELEGANCE RE-IMAGINED | 未更新 | 无法计算 | 510 | 无法计算 |
 | La Seine Espresso Machine: Complete Extraction Freedom | 未更新 | 无法计算 | 5,186 | 无法计算 |
@@ -332,304 +341,327 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | SEIVOID: via GENiEX, A Brand New Way to Experience the Story | $183K | 无法计算 | 4,178 | 无法计算 |
 | AGELOCER｜Aero Ti Grade 5 In-house Movement Tourbillon Watch | $176K | 无法计算 | 970 | 无法计算 |
 | IDO-EVB6208 | $1.7K | 无法计算 | 55 | 无法计算 |
-| Bronze Afterglow: A Bronze-Inspired Artistic Chef’s Knife | $2.1K | 无法计算 | 未更新 | 无法计算 |
-| The Door Gods Playing Cards | $29K | 无法计算 | 未更新 | 无法计算 |
-| The Office Workhorse Tarot | $1.0K | 无法计算 | 未更新 | 无法计算 |
-| RETRO BOY COLOR | $1.9K | 无法计算 | 未更新 | 无法计算 |
-| THE ESP32P4C61-TINY | $3.5K | 无法计算 | 未更新 | 无法计算 |
-| VEZERLEZER WK2: All in 1 Flashlight, Carry Less Do Better | $52K | 无法计算 | 未更新 | 无法计算 |
-| patpatpal electronic キラキラ | $169 | 无法计算 | 未更新 | 无法计算 |
-| POLA 115 Ultralight Infinite Scroll Silent Work/Game Mouse | $2.9K | 无法计算 | 未更新 | 无法计算 |
-| TiSnap: Nano-Hardened Titanium EDC Quick-Release Connector | $14K | 无法计算 | 未更新 | 无法计算 |
-| Kiwi Ears Halcyon: World’s First MEMS+1DD+3BA Tribrid IEM | $239K | 无法计算 | 未更新 | 无法计算 |
-| EVERKEY EDC: The TC4 Keychain Knife That Outlasts Your Keys | $3.6K | 无法计算 | 未更新 | 无法计算 |
-| AGELOCER | In-House Movement Premium Petite Seconde Watch | $144K | 无法计算 | 未更新 | 无法计算 |
-| Shark-Fin Blade EDC Pocket Knife in Titanium & Damascus | $16K | 无法计算 | 未更新 | 无法计算 |
-| Master Zhiyang:Ancient Xun Music for Inner Harmony | $15K | 无法计算 | 未更新 | 无法计算 |
-| Titan 2 Elite: The 5G Keyboard Phone You’ve Been Waiting For | $4.08M | 无法计算 | 未更新 | 无法计算 |
-| Catoptra EDC Knife - Mirror-Polished M398 Blade & TC4 Handle | $8.5K | 无法计算 | 未更新 | 无法计算 |
-| MANETTA：A 3-in-1 Modular Camera Bag | $2.0K | 无法计算 | 未更新 | 无法计算 |
-| CubeFIX: Unfold the All-in-One Home & Precision Toolkit | $110K | 无法计算 | 未更新 | 无法计算 |
-| eGryphon: Desktop Class Portable eGPU Thunderbolt 5+OCuLink | $363K | 无法计算 | 未更新 | 无法计算 |
-| South China Sea War: The War No One Should Want [Relaunch] | $505 | 无法计算 | 未更新 | 无法计算 |
-| THIEAUDIO Cypher | Flagship Dynamic Driver Headphones | $130K | 无法计算 | 未更新 | 无法计算 |
-| RetroVa: Turn Your iPhone Into a Vintage Camera System | $188K | 无法计算 | 未更新 | 无法计算 |
-| Chawke U2, 3-in-1 Ultrasonic Workstation for Precision Work | $191K | 无法计算 | 未更新 | 无法计算 |
-| MaixCAM2: Build Your Next-Gen 4K AI Camera | $55K | 无法计算 | 未更新 | 无法计算 |
-| SnowPod: Real Metal 3D Printing on Your Desktop | 未更新 | 无法计算 | 5,793 | 无法计算 |
-| SHADOW DANCE: Multi‑Scenario AI Exoskeleton That Learns You | 未更新 | 无法计算 | 770 | 无法计算 |
-| Gweike B25: Compact 25-Ton CNC Press Brake for Workshop | 未更新 | 无法计算 | 117 | 无法计算 |
-| Zorkeythos N96: Your All-in-One Control Console Keyboard | 未更新 | 无法计算 | 754 | 无法计算 |
-| AROTI R1: The Essential AI Glasses | 未更新 | 无法计算 | 1,258 | 无法计算 |
-| ChatField:Private Voice&Text Communicator, Online or Offline | 未更新 | 无法计算 | 112 | 无法计算 |
-| FA3D DIO X: The World's First Full-Color FDM+UV 3D Printer | 未更新 | 无法计算 | 539 | 无法计算 |
-| G12：Cordless Ultrasonic Precision Cutter | 未更新 | 无法计算 | 0 | 无法计算 |
-| G13: Compact by Design. Big on Creativity. | 未更新 | 无法计算 | 0 | 无法计算 |
-| MIraBox Ring 4 Ergonomic Wireless Mouse with Haptics | 未更新 | 无法计算 | 0 | 无法计算 |
-| AeroCable: 3.4mm Ultra-Slim 5ft USB5 Cable|80Gbps 240W | 未更新 | 无法计算 | 2 | 无法计算 |
-| TUGOLINK : Global Wi-Fi Meets USB-C Docking | 未更新 | 无法计算 | 1 | 无法计算 |
-| PeaceTag: Jade Design Find My & Android Item Finder | 未更新 | 无法计算 | 3 | 无法计算 |
+| Bronze Afterglow: A Bronze-Inspired Artistic Chef’s Knife | $2.1K | 无法计算 | 46 | 无法计算 |
+| The Door Gods Playing Cards | $29K | 无法计算 | 267 | 无法计算 |
+| The Office Workhorse Tarot | $1.0K | 无法计算 | 37 | 无法计算 |
+| RETRO BOY COLOR | $1.9K | 无法计算 | 78 | 无法计算 |
+| THE ESP32P4C61-TINY | $3.5K | 无法计算 | 111 | 无法计算 |
+| VEZERLEZER WK2: All in 1 Flashlight, Carry Less Do Better | $52K | 无法计算 | 844 | 无法计算 |
+| patpatpal electronic キラキラ | $169 | 无法计算 | 14 | 无法计算 |
+| POLA 115 Ultralight Infinite Scroll Silent Work/Game Mouse | $2.9K | 无法计算 | 152 | 无法计算 |
+| TiSnap: Nano-Hardened Titanium EDC Quick-Release Connector | $14K | 无法计算 | 406 | 无法计算 |
+| Kiwi Ears Halcyon: World’s First MEMS+1DD+3BA Tribrid IEM | $239K | 无法计算 | 1,643 | 无法计算 |
+| EVERKEY EDC: The TC4 Keychain Knife That Outlasts Your Keys | $3.6K | 无法计算 | 124 | 无法计算 |
+| AGELOCER | In-House Movement Premium Petite Seconde Watch | $144K | 无法计算 | 1,119 | 无法计算 |
+| Shark-Fin Blade EDC Pocket Knife in Titanium & Damascus | $16K | 无法计算 | 384 | 无法计算 |
+| Master Zhiyang:Ancient Xun Music for Inner Harmony | $15K | 无法计算 | 196 | 无法计算 |
+| Titan 2 Elite: The 5G Keyboard Phone You’ve Been Waiting For | $4.08M | 无法计算 | 6,115 | 无法计算 |
+| Catoptra EDC Knife - Mirror-Polished M398 Blade & TC4 Handle | $8.5K | 无法计算 | 178 | 无法计算 |
+| MANETTA：A 3-in-1 Modular Camera Bag | $2.0K | 无法计算 | 69 | 无法计算 |
+| CubeFIX: Unfold the All-in-One Home & Precision Toolkit | $110K | 无法计算 | 1,827 | 无法计算 |
+| eGryphon: Desktop Class Portable eGPU Thunderbolt 5+OCuLink | $363K | 无法计算 | 1,680 | 无法计算 |
+| South China Sea War: The War No One Should Want [Relaunch] | $505 | 无法计算 | 0 | 无法计算 |
+| THIEAUDIO Cypher | Flagship Dynamic Driver Headphones | $130K | 无法计算 | 1,169 | 无法计算 |
+| RetroVa: Turn Your iPhone Into a Vintage Camera System | $188K | 无法计算 | 2,341 | 无法计算 |
+| Chawke U2, 3-in-1 Ultrasonic Workstation for Precision Work | $191K | 无法计算 | 2,551 | 无法计算 |
+| MaixCAM2: Build Your Next-Gen 4K AI Camera | $55K | 无法计算 | 559 | 无法计算 |
+| Cyansky Hammer---Nail It Down With This Sure Flashlight | $3.5K | 无法计算 | 80 | 无法计算 |
+| SnowPod: Real Metal 3D Printing on Your Desktop | 未更新 | 无法计算 | 5,874 | 无法计算 |
+| SHADOW DANCE: Multi‑Scenario AI Exoskeleton That Learns You | 未更新 | 无法计算 | 816 | 无法计算 |
+| ChatField:Private Voice&Text Communicator, Online or Offline | 未更新 | 无法计算 | 148 | 无法计算 |
+| Zorkeythos N96: Your All-in-One Control Console Keyboard | 未更新 | 无法计算 | 774 | 无法计算 |
+| Gweike B25: Compact 25-Ton CNC Press Brake for Workshop | 未更新 | 无法计算 | 126 | 无法计算 |
+| Ready for Physical AI? Build with Mini Pupper 4. | 未更新 | 无法计算 | 173 | 无法计算 |
+| FA3D DIO X: The World's First Full-Color FDM+UV 3D Printer | 未更新 | 无法计算 | 542 | 无法计算 |
+| Nycto M6: First-Ever Dual-Lens Night Vision at 2,000m | 未更新 | 无法计算 | 232 | 无法计算 |
+| CORNMI R1: A Ring for Spatial Gesture Control Across Devices | 未更新 | 无法计算 | 429 | 无法计算 |
+| AROTI R1: The Essential AI Glasses | 未更新 | 无法计算 | 1,262 | 无法计算 |
+| Tokkey: The Smallest Key to Bigger Local AI Models. Boost PC | 未更新 | 无法计算 | 52 | 无法计算 |
+| AirGo Pulse X1: 1st Semi-Solid-State Jump Starter & Inflator | 未更新 | 无法计算 | 37 | 无法计算 |
+| UGREEN HomeAgent: A Living Local Intelligence for Your Home | $0 | 无法计算 | 1,144 | 无法计算 |
 | pip ink: A Pocket E-Reader | Read. Think. Talk. | 未更新 | 无法计算 | 39 | 无法计算 |
+| Guimeet GO3S: Redefining Action Cameras. Ultra-Compact. | 未更新 | 无法计算 | 38 | 无法计算 |
+| XPOLAR F1：Next-gen Recovery Hub | 未更新 | 无法计算 | 472 | 无法计算 |
+| JoneR Smart Home Alarm System & SOS Emergency Call Device | 未更新 | 无法计算 | 21 | 无法计算 |
+| Puddibear Box: The Story Console Built Justfor Kids | 未更新 | 无法计算 | 130 | 无法计算 |
+| Keysible 69: Every Key Is a Screen. Real Mechanical Keyboard | 未更新 | 无法计算 | 154 | 无法计算 |
+| hi-TATA: An AI Companion Robot That Reads for Mood and Cares | 未更新 | 无法计算 | 15 | 无法计算 |
+| Duoado: World's First AI-Powered Fitness System for Dogs | 未更新 | 无法计算 | 73 | 无法计算 |
+| Hanakuto: Open Smart Litter Box | 未更新 | 无法计算 | 224 | 无法计算 |
+| OUKITEL RG14-P: World's First Solar Rugged Laptop | 未更新 | 无法计算 | 13 | 无法计算 |
+| AISDA. Local AI for the computer you already own. | 未更新 | 无法计算 | 9 | 无法计算 |
+| G12：Cordless Ultrasonic Precision Cutter | 未更新 | 无法计算 | 2 | 无法计算 |
+| Cutesonic: A Smart Companion for Comfort & Wellness | 未更新 | 无法计算 | 127 | 无法计算 |
+| NDLT - Best E-Ink Display Of Unlimited Meditation Deck | 未更新 | 无法计算 | 51 | 无法计算 |
+| G13: Compact by Design. Big on Creativity. | 未更新 | 无法计算 | 1 | 无法计算 |
+| MIraBox Ring 4 Ergonomic Wireless Mouse with Haptics | 未更新 | 无法计算 | 0 | 无法计算 |
+| AeroCable: 3.4mm Ultra-Slim 5ft USB5 Cable|80Gbps & 240W | 未更新 | 无法计算 | 2 | 无法计算 |
+| TUGOLINK : Global Wi-Fi Meets USB-C Docking | 未更新 | 无法计算 | 1 | 无法计算 |
+| PeaceTag: Jade Design Find My & Android Item Finder | 未更新 | 无法计算 | 4 | 无法计算 |
 | H5:Light 3-Wheel Foldable E-Scooter | Stable Urban Short Com | 未更新 | 无法计算 | 3 | 无法计算 |
 | Ukiiepal: Your Expressive Digital Pet | 未更新 | 无法计算 | 2 | 无法计算 |
 | ETOE: A Dual-Screen Remote Workstation for Multi-Device Cont | 未更新 | 无法计算 | 4 | 无法计算 |
-| Puddibear Box: The Story Console Built Justfor Kids | 未更新 | 无法计算 | 126 | 无法计算 |
 | VYSLO Sense: The AI Voice Recorder That Knows Your Voice | 未更新 | 无法计算 | 9 | 无法计算 |
-| XGIMI AURA 3 Series: The Ultimate 4K RGB Laser TV | 未更新 | 无法计算 | 未更新 | 无法计算 |
-| InfiMech MX 3D Printer: 8X More Efficient. 8X Less Waste. | $2.52M | 无法计算 | 14,942 | 无法计算 |
-| Revopoint MIRACO 2 Standalone 3D Scanner | $1.49M | 无法计算 | 1,684 | 无法计算 |
-| ARANIX — The World's First 4WD+4WS All-Terrain Robotic Mower | $1.29M | 无法计算 | 1,148 | 无法计算 |
-| ArcBlue C42: First Smart Full-Frame Astrophotography System | $1.11M | 无法计算 | 1,363 | 无法计算 |
-| AXILOOP MC8 — 8 Independent Tool Head Multi-Color 3D Printer | $707K | 无法计算 | 2,415 | 无法计算 |
-| XAIStack: Modular AI Workstation NAS That Grows With You | $474K | 无法计算 | 4,179 | 无法计算 |
-| Fotorgear Campix: Look Down, Good Things Start with One Roll | $371K | 无法计算 | 2,491 | 无法计算 |
-| VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear | $268K | 无法计算 | 936 | 无法计算 |
-| Noetix Boomy: Your First Programmable Humanoid Robot | $260K | 无法计算 | 319 | 无法计算 |
-| RheoFit A1 Lite: The Hands-Free Automatic Foam Roller | $141K | 无法计算 | 2,030 | 无法计算 |
-| TurboX Pro: Cordless Smart Air Compressor | Only 3.9lbs | $131K | 无法计算 | 662 | 无法计算 |
-| WAVNEX: Next Gen Swappable Battery Foldable Pressure Washer | $3.1K | 无法计算 | 131 | 无法计算 |
-| AUKEY: Smart Battery Charger Station | $107K | 无法计算 | 794 | 无法计算 |
-| KRIYOVV：4-Axis-Ready Desktop CNC for Real Parts | $29K | 无法计算 | 127 | 无法计算 |
-| TaroTag: Pocket E-Ink Canvas Meets AI Tarot | 未更新 | 无法计算 | 1,177 | 无法计算 |
-| Eck Hammer 2.0 — One Hammer to Rule Them All | 未更新 | 无法计算 | 83 | 无法计算 |
-| Phantom, World's THINNEST titanium utility knife. No Really. | 未更新 | 无法计算 | 519 | 无法计算 |
-| Neon Phantom Multifaceted Crystal Flying Tourbillon Watch | 未更新 | 无法计算 | 63 | 无法计算 |
-| VixmiPrint S1: Your Portable Color Label Studio. | 未更新 | 无法计算 | 355 | 无法计算 |
-| ZERA Wave - The Everyday Razor Cleaning Center | 未更新 | 无法计算 | 28 | 无法计算 |
-| CIWETE TIARMOR™: Tested Beyond 2 Million Abrasion Cycles Pan | 未更新 | 无法计算 | 23 | 无法计算 |
-| KNURL — Titanium Pen with Fountain or Brush Head | 未更新 | 无法计算 | 20 | 无法计算 |
-| MEET THE KRONOZURI JUMPING HOUR WATCH | 未更新 | 无法计算 | 6 | 无法计算 |
-| DISC TWO Watch — by ANGLES | 未更新 | 无法计算 | 86 | 无法计算 |
-| EXO-Halo: The Invisible Edge Around Your Neck | 未更新 | 无法计算 | 14 | 无法计算 |
-| AKRY A02-Foldable yellow DuPont™ Tyvek® backpack | 未更新 | 无法计算 | 6 | 无法计算 |
-| EXO-Fang: The Aero Titanium EDC Folding Knife Pure Titanium | 未更新 | 无法计算 | 13 | 无法计算 |
-| EXO-Pearl: The Pearl Inlay Titanium Art Knife | 未更新 | 无法计算 | 9 | 无法计算 |
-| FirstEDC TRINITY-Reel: Release in a Single Motion | 未更新 | 无法计算 | 5 | 无法计算 |
+| Petaira: An AI Cat Collar That Reads Your Cat's Day | 未更新 | 无法计算 | 2 | 无法计算 |
+| Y2: 4-in-1 EMS Abdominal Trainer & Waist Massager | 未更新 | 无法计算 | 1 | 无法计算 |
+| AIDOPAI: 2-in-1 Height-Adjustable Desk with Treadmill | 未更新 | 无法计算 | 0 | 无法计算 |
+| An auto follow camera Robot-Guttenman | 未更新 | 无法计算 | 10 | 无法计算 |
+| Dooreemee DF01 AirTag Case - Enhanced Sound & LED Alerts | 未更新 | 无法计算 | 0 | 无法计算 |
+| Magic Creative Printer | 未更新 | 无法计算 | 59 | 无法计算 |
+| veydrio: A Smarter Dash Cam with Blind Spot Alerts | 未更新 | 无法计算 | 3 | 无法计算 |
+| Cirvuo : Our First Meeting Camera with Speaker Tracking | 未更新 | 无法计算 | 2 | 无法计算 |
+| M2 Portable Wind-Solar Power Station | 未更新 | 无法计算 | 2 | 无法计算 |
+| CIND Accounting - Game-Like Management & Bookkeeping Web App | 未更新 | 无法计算 | 1 | 无法计算 |
+| Etchmara A1: The Pocket Laser With Its Own Screen | 未更新 | 无法计算 | 20 | 无法计算 |
+| InfiMech MX 3D Printer: 8X More Efficient. 8X Less Waste. | $2.53M | 无法计算 | 14,962 | 无法计算 |
+| Revopoint MIRACO 2 Standalone 3D Scanner | $1.50M | 无法计算 | 1,706 | 无法计算 |
+| ARANIX — The World's First 4WD+4WS All-Terrain Robotic Mower | $1.29M | 无法计算 | 1,154 | 无法计算 |
+| ArcBlue C42: First Smart Full-Frame Astrophotography System | $1.12M | 无法计算 | 1,369 | 无法计算 |
+| AXILOOP MC8 — 8 Independent Tool Head Multi-Color 3D Printer | $704K | 无法计算 | 2,422 | 无法计算 |
+| XAIStack: Modular AI Workstation NAS That Grows With You | $479K | 无法计算 | 4,206 | 无法计算 |
+| Fotorgear Campix: Look Down, Good Things Start with One Roll | $372K | 无法计算 | 2,506 | 无法计算 |
+| VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear | $275K | 无法计算 | 962 | 无法计算 |
+| Noetix Boomy: Your First Programmable Humanoid Robot | $260K | 无法计算 | 321 | 无法计算 |
+| RheoFit A1 Lite: The Hands-Free Automatic Foam Roller | $143K | 无法计算 | 2,039 | 无法计算 |
+| TurboX Pro: Cordless Smart Air Compressor | Only 3.9lbs | $133K | 无法计算 | 670 | 无法计算 |
+| AUKEY: Smart Battery Charger Station | $122K | 无法计算 | 838 | 无法计算 |
+| GlowHint: 9-in-1 Foldable Keyboard with 4K Touchscreen | $77K | 无法计算 | 695 | 无法计算 |
+| EagleX, Your First Ready-to-fly Bionic Ornithopter | $67K | 无法计算 | 775 | 无法计算 |
+| Catsights: We Rethought the Keyboard | $64K | 无法计算 | 860 | 无法计算 |
+| CYBERBOARD AI: AI Mechanical Keyboard with Voice Control | $60K | 无法计算 | 342 | 无法计算 |
+| LITEFAR M1: The Remote-Controlled Wagon That Folds Small | $58K | 无法计算 | 699 | 无法计算 |
+| SilkyWave — Hands-Free Barista Microfoamer | $50K | 无法计算 | 2,620 | 无法计算 |
+| Arduview: the fully see-through retro game console | $42K | 无法计算 | 378 | 无法计算 |
+| PlugMate Pro: World's Smallest Portable Privacy Computer | $42K | 无法计算 | 1,747 | 无法计算 |
+| PILO: The AI Ring for Voice, Memory and Action | $35K | 无法计算 | 955 | 无法计算 |
+| KRIYOVV：4-Axis-Ready Desktop CNC for Real Parts | $29K | 无法计算 | 138 | 无法计算 |
+| Makvona™ ModelPop: Paint Markers Designed for 3D Prints | $29K | 无法计算 | 458 | 无法计算 |
+| Vanis: Breakthrough Insulin Cooler—No Charging. No Ice Packs | $23K | 无法计算 | 226 | 无法计算 |
+| THE WORLD'S FIRST ULTRA-LIGHT OFFLINE AI NIGHT VISION | $20K | 无法计算 | 425 | 无法计算 |
+| The First Smart Weighing Bowl for Birds | $18K | 无法计算 | 140 | 无法计算 |
+| WindAid:From Bike to E-Bike with Display&Throttle in Seconds | $17K | 无法计算 | 364 | 无法计算 |
+| NEXUS ONE: Your Private Android & Linux Pocket Computer | $17K | 无法计算 | 583 | 无法计算 |
+| Magic Ring: 10-in-1 AI Smart Ring for Work, Health & Control | $17K | 无法计算 | 259 | 无法计算 |
+| TadCALO G4: Compact 20Gbps Bidirectional USB-C KVM Switch | $16K | 无法计算 | 250 | 无法计算 |
+| UNISKY: Custom Virtual Fences That Help Guide Your Dog Back | $16K | 无法计算 | 213 | 无法计算 |
+| The electronic brain for 3D prints | $324 | 无法计算 | 24 | 无法计算 |
+| EmbNova S1 : Your Desktop Embroidery Workshop | $8.8K | 无法计算 | 267 | 无法计算 |
+| WAVNEX: Next Gen Swappable Battery Foldable Pressure Washer | $3.6K | 无法计算 | 152 | 无法计算 |
+| Sam&Johnny CDP 1: Frame Your CDs. Play Your Favorites. | $5.7K | 无法计算 | 189 | 无法计算 |
+| COKIMA: Quick-Release Phone Mount + Riding App | $2.3K | 无法计算 | 572 | 无法计算 |
+| SPixel Light : B1-TurnTail LED Smart Pixel Bike Taillight | $1.9K | 无法计算 | 39 | 无法计算 |
+| TRAKSIFY PACK: The GPS Tracker for Active Dogs | $2.3K | 无法计算 | 31 | 无法计算 |
+| HoneyEdge: A Smart Network Decoy & Security Monitor | $570 | 无法计算 | 48 | 无法计算 |
+| LDP System: Create and Control LED Performances | $5.8K | 无法计算 | 4 | 无法计算 |
+| TROZK ChargeWave Hub Power Strip | $2.7K | 无法计算 | 152 | 无法计算 |
+| MiraBox CC1: A Customizable Creative Controller | $3.6K | 无法计算 | 76 | 无法计算 |
+| iPulsefire Aura7 Gaming Headset | $799 | 无法计算 | 32 | 无法计算 |
+| TaroTag: Pocket E-Ink Canvas Meets AI Tarot | 未更新 | 无法计算 | 1,265 | 无法计算 |
+| Eck Hammer 2.0 — One Hammer to Rule Them All | 未更新 | 无法计算 | 103 | 无法计算 |
+| VixmiPrint S1: Your Portable Color Label Studio. | 未更新 | 无法计算 | 387 | 无法计算 |
+| Phantom, World's THINNEST titanium utility knife. No Really. | 未更新 | 无法计算 | 537 | 无法计算 |
+| ZERA Wave - The Everyday Razor Cleaning Center | 未更新 | 无法计算 | 29 | 无法计算 |
+| Neon Phantom Multifaceted Crystal Flying Tourbillon Watch | 未更新 | 无法计算 | 71 | 无法计算 |
+| CIWETE TIARMOR™: Tested Beyond 2 Million Abrasion Cycles Pan | 未更新 | 无法计算 | 27 | 无法计算 |
+| KNURL — Titanium Pen with Fountain or Brush Head | 未更新 | 无法计算 | 22 | 无法计算 |
+| MEET THE KRONOZURI JUMPING HOUR WATCH | 未更新 | 无法计算 | 7 | 无法计算 |
+| Panda Dorf: Celadon Bamboo Fountain Pen | Architect Nib | 未更新 | 无法计算 | 89 | 无法计算 |
+| D2D Horizon Pouch: Streamline Your Daily Carry | 未更新 | 无法计算 | 10 | 无法计算 |
 | AcePick Air: Titanium Quick-Release Toothpick—More Than Ever | 未更新 | 无法计算 | 11 | 无法计算 |
-| WeighMaster Mini: The Smallest Modular Coffee Scale | 未更新 | 无法计算 | 266 | 无法计算 |
-| EXO-Timascus The Timascus Titanium EDC Folding Knife | 未更新 | 无法计算 | 10 | 无法计算 |
-| EXO-Obsidian The Dark Damascus & Black Pearl EDC | 未更新 | 无法计算 | 10 | 无法计算 |
-| SOON: The Tuning Fork Knife — A Blade That Rings with Certai | 未更新 | 无法计算 | 33 | 无法计算 |
-| Panda Dorf: Celadon Bamboo Fountain Pen | Architect Nib | 未更新 | 无法计算 | 86 | 无法计算 |
-| Titanium Air Sunglasses: Perfect Vision, Engineered | 未更新 | 无法计算 | 11 | 无法计算 |
-| Powster X: Smart Sport Glasses with Dial-controlled Tint | 未更新 | 无法计算 | 29 | 无法计算 |
-| FurPro – Sleek, Smart & Powerful Air Purifier for Homes | 未更新 | 无法计算 | 105 | 无法计算 |
-| Zenith X VISE : Quick Adjustments, Stronger Clamping | 未更新 | 无法计算 | 1,014 | 无法计算 |
-| Titanium Key Carabiner-Dual Roller Latch EDC Key Holder | 未更新 | 无法计算 | 19 | 无法计算 |
-| Ti-Radish Mini: Pocket Mecha Fidget | 未更新 | 无法计算 | 17 | 无法计算 |
+| CAPSULE TITANIUM PRY RULER | 未更新 | 无法计算 | 21 | 无法计算 |
+| AKRY A02-Foldable yellow DuPont™ Tyvek® backpack | 未更新 | 无法计算 | 7 | 无法计算 |
+| EXO-Obsidian The Dark Damascus & Black Pearl EDC | 未更新 | 无法计算 | 11 | 无法计算 |
+| DISC TWO Watch — by ANGLES | 未更新 | 无法计算 | 87 | 无法计算 |
+| WonderFitter Home Stair Climber | 未更新 | 无法计算 | 4 | 无法计算 |
+| EXO-Pearl: The Pearl Inlay Titanium Art Knife | 未更新 | 无法计算 | 9 | 无法计算 |
+| EXO-Halo: The Invisible Edge Around Your Neck | 未更新 | 无法计算 | 14 | 无法计算 |
+| FirstEDC TRINITY-Reel: Release in a Single Motion | 未更新 | 无法计算 | 5 | 无法计算 |
+| TRINITY-QD Mini: The Purest Form of Quick Detach. | 未更新 | 无法计算 | 3 | 无法计算 |
+| Flashlight, Redefined. (EXOsc F01) | 未更新 | 无法计算 | 12 | 无法计算 |
+| Morphora: The iPad Folio That Adapts to You | 未更新 | 无法计算 | 32 | 无法计算 |
+| Flexifold 2.0 | Enjoy The Outdoor As Home With Lighter Gear | 未更新 | 无法计算 | 23 | 无法计算 |
+| EXO-Fang: The Aero Titanium EDC Folding Knife Pure Titanium | 未更新 | 无法计算 | 13 | 无法计算 |
+| fegve Titanium Multi-Tool Ruler / "Tiangong Scale" | 未更新 | 无法计算 | 18 | 无法计算 |
+| Titaner RatchetCard: World's Thinnest EDC Ratchet Tool | 未更新 | 无法计算 | 10 | 无法计算 |
+| SnackCoater: A New Spin on Chocolate Coating | 未更新 | 无法计算 | 0 | 无法计算 |
 | FEGVE-Razor: The Triple-Position Titanium EDC Cutter | 未更新 | 无法计算 | 1 | 无法计算 |
 | ArtFlex Miniature painting Rig | 未更新 | 无法计算 | 1 | 无法计算 |
 | RIPPER-The World’s First Dual-Action Blade & Saw EDC | 未更新 | 无法计算 | 1 | 无法计算 |
 | OZUNU MINI: A Smarter, Simpler Way to Upgrade Your Drive. | 未更新 | 无法计算 | 2 | 无法计算 |
-| TRINITY-QD Mini: The Purest Form of Quick Detach. | 未更新 | 无法计算 | 2 | 无法计算 |
 | SHARK-TUNE: The World's First Tuning Fork Mini Shark Flipper | 未更新 | 无法计算 | 1 | 无法计算 |
-| WonderFitter Home Stair Climber | 未更新 | 无法计算 | 4 | 无法计算 |
 | The Liberator Key：Magnetic Quick-Release Keychain | 未更新 | 无法计算 | 3 | 无法计算 |
 | COINAX TorqueShift: A Planetary Gear Ratcheting Screwdriver | 未更新 | 无法计算 | 10 | 无法计算 |
 | Warmth keeps hands ready. A pulse resets—flow unbroken | 未更新 | 无法计算 | 1 | 无法计算 |
-| Keychron Orca echo: Split Keyboard with Built-In Trackball | $1.95M | 无法计算 | 2,953 | 无法计算 |
-| EVA NIXIE WATCH: A Real Nixie Glow, Reimagined for the Wrist | $154K | 无法计算 | 1,339 | 无法计算 |
-| Titaner Monolith: Titanium & Meteorite Lighter | $99K | 无法计算 | 988 | 无法计算 |
-| Raya: Titanium & M390 EDC Folding Knife, Only the Essentials | $86K | 无法计算 | 629 | 无法计算 |
-| A Classic Vintage Hourly Chime Watch with Character | $58K | 无法计算 | 369 | 无法计算 |
-| ROCK—Double locking system, redefining the world of knives. | $50K | 无法计算 | 347 | 无法计算 |
-| Titaner Caracara: Titanium EDC Knife, Nothing Stops the Cut | $29K | 无法计算 | 240 | 无法计算 |
-| ST1- Titanium Safety Razor with Single Blade & Portable Case | $27K | 无法计算 | 197 | 无法计算 |
-| MetraTi: Titanium Folding Ruler. 40cm Extended. 11cm Carry. | $25K | 无法计算 | 174 | 无法计算 |
-| Orbit: The EDC Knife That Spins When Closed | $24K | 无法计算 | 473 | 无法计算 |
-| Petyfun JDB1: Smart Rolling Dog Ball for Interactive Play | $23K | 无法计算 | 284 | 无法计算 |
-| Ragnarok-The Last Hymn of Thunder 1:12 Norse Action Figures | $22K | 无法计算 | 226 | 无法计算 |
-| PRALOX: Modular Laptop Stand With Built‑In Docking Hub | $19K | 无法计算 | 326 | 无法计算 |
-| 3 Layers -13°F to +68°F All-year Adaptive Jacket System | $15K | 无法计算 | 146 | 无法计算 |
-| K10: The Last Bike Saddle You’ll Ever Buy | $14K | 无法计算 | 140 | 无法计算 |
-| BIRAIL: Dual Monitor Arm with a GaN 100W Fast-Charging Hub | $14K | 无法计算 | 141 | 无法计算 |
-| SpinDeck™: 3-in-1 EDC Fidget & Dice Spinner | $1.7K | 无法计算 | 50 | 无法计算 |
-| Saccater Moment 2: Dual-Membrane Noise-Reducing Earplugs | $6.9K | 无法计算 | 401 | 无法计算 |
-| Stealth Passport Pouch: Zero Bulk. Travel Lighter | $1.9K | 无法计算 | 53 | 无法计算 |
-| VEKTO-B01: One Sheet. Six Pockets. Endless Possibilities. | $449 | 无法计算 | 55 | 无法计算 |
-| EdgeForm Starfield:A Neat Damascus Knife For Every Home Chef | $1.4K | 无法计算 | 8 | 无法计算 |
-| "What does the coffee taste like?" Poster | $0 | 无法计算 | 1 | 无法计算 |
-| Bincoo PO01 Automatic Pourover Coffee Machine | $877 | 无法计算 | 20 | 无法计算 |
-| FORM 852 | $0 | 无法计算 | 4 | 无法计算 |
-| FACET: Modular Desk Organizer, 5 Swappable Modules | $3 | 无法计算 | 4 | 无法计算 |
-| TBK T1:Versatile Foldable Repair Desk for Multiple Workspace | $7.9K | 无法计算 | 105 | 无法计算 |
-| Cyansky Hammer---Nail It Down With This Sure Flashlight | $3.5K | 无法计算 | 未更新 | 无法计算 |
-| World's First AI Electric Screwdriver With Eyes And Brain | $373K | 无法计算 | 未更新 | 无法计算 |
-| 《The Women Who Halted the Rise of Empires》 | $10 | 无法计算 | 未更新 | 无法计算 |
-| Pagett VX-1: A Vacuum-Tube Speaker Shelf with Open Design | $5.5K | 无法计算 | 未更新 | 无法计算 |
-| GrafNoct 150mm F1.6 VSF 4x5Large Format Lens | $14K | 无法计算 | 未更新 | 无法计算 |
-| SPixel Light : B1-TurnTail LED Smart Pixel Bike Taillight | $1.4K | 无法计算 | 34 | 无法计算 |
-| COOLGEEK P1 — The Cassette Player, Reimagined | $332K | 无法计算 | 未更新 | 无法计算 |
-| EagleX, Your First Ready-to-fly Bionic Ornithopter | $66K | 无法计算 | 762 | 无法计算 |
-| PILO: The AI Ring for Voice, Memory and Action | $34K | 无法计算 | 935 | 无法计算 |
-| Petaira: An AI Cat Collar That Reads Your Cat's Day | 未更新 | 无法计算 | 1 | 无法计算 |
-| Y2: 4-in-1 EMS Abdominal Trainer & Waist Massager | 未更新 | 无法计算 | 1 | 无法计算 |
-| Hi-TATA: An AI Companion Robot That Reads for Mood and Cares | 未更新 | 无法计算 | 14 | 无法计算 |
-| ADOPAI: 2-in-1 Height-Adjustable Desk with Treadmill | 未更新 | 无法计算 | 0 | 无法计算 |
-| An auto follow camera Robot-Guttenman | 未更新 | 无法计算 | 10 | 无法计算 |
-| Dooreemee DF01 AirTag Case - Enhanced Sound & LED Alerts | 未更新 | 无法计算 | 0 | 无法计算 |
-| Tokkey: The Smallest Key to Bigger Local AI Models. Boost PC | 未更新 | 无法计算 | 50 | 无法计算 |
-| Magic Creative Printer | 未更新 | 无法计算 | 59 | 无法计算 |
-| veydrio: A Smarter Dash Cam with Blind Spot Alerts | 未更新 | 无法计算 | 3 | 无法计算 |
-| Cirvuo : Our First Meeting Camera with Speaker Tracking | 未更新 | 无法计算 | 2 | 无法计算 |
-| iPulsefire Aura7 Gaming Headset | $684 | 无法计算 | 32 | 无法计算 |
-| CYBERBOARD AI: AI Mechanical Keyboard with Voice Control | $60K | 无法计算 | 332 | 无法计算 |
-| G10：114-in-1 Precision Ratchet Screwdriver Kit—Product Page | $11K | 无法计算 | 161 | 无法计算 |
-| CAMPRAY: The All-in-One Light for Camping & Work | $1.2K | 无法计算 | 23 | 无法计算 |
-| Plidépli — Boost Your Indoor Cell Signal Instantly | $1.1K | 无法计算 | 24 | 无法计算 |
-| Ancient Relics Tarot by 52 MUSÉE & 无理生长 | $12K | 无法计算 | 183 | 无法计算 |
-| KRONOZURI HORA -The Art of Jumping Time | 未更新 | 无法计算 | 未更新 | 无法计算 |
-| Ukrainian Mariverse Plush - Wave 3 | $9.2K | 无法计算 | 54 | 无法计算 |
-| FEGVE EXO-Ruler: The Ultimate Titanium EDC Multi-Tool | 未更新 | 无法计算 | 8 | 无法计算 |
 | Terra-Gear Mechanical Trio. Weather at a Glance. | 未更新 | 无法计算 | 4 | 无法计算 |
 | FEGVE EXO-Pry: The Titanium Pocket Multi-Tool | 未更新 | 无法计算 | 4 | 无法计算 |
-| CUVIA: Hybrid Massage Cupping, Made Easier | $207 | 无法计算 | 9 | 无法计算 |
+| EXO-Timascus The Timascus Titanium EDC Folding Knife | 未更新 | 无法计算 | 10 | 无法计算 |
+| Titanium Air Sunglasses: Perfect Vision, Engineered | 未更新 | 无法计算 | 11 | 无法计算 |
+| FEGVE EXO-Ruler: The Ultimate Titanium EDC Multi-Tool | 未更新 | 无法计算 | 8 | 无法计算 |
 | Ember-Wearable Energy Vessel Carrying the Light of Embers | 未更新 | 无法计算 | 4 | 无法计算 |
 | FEGVE Blade-R TC4 Titanium Folding Utility Knife | 未更新 | 无法计算 | 2 | 无法计算 |
 | The Leaf Shield: Encrypted Memory Pendant & App | 未更新 | 无法计算 | 3 | 无法计算 |
 | CICADA-BLADE Break the soil. Meet by the fire. | 未更新 | 无法计算 | 5 | 无法计算 |
 | Bubble Blast: A Shower That Makes Foam for You | 未更新 | 无法计算 | 2 | 无法计算 |
-| FirePlace A9: Fire without the fireplace | 未更新 | 无法计算 | 3 | 无法计算 |
+| Keychron Orca echo: Split Keyboard with Built-In Trackball | $1.97M | 无法计算 | 3,007 | 无法计算 |
+| EVA NIXIE WATCH: A Real Nixie Glow, Reimagined for the Wrist | $155K | 无法计算 | 1,349 | 无法计算 |
+| Titaner Monolith: Titanium & Meteorite Lighter | $100K | 无法计算 | 993 | 无法计算 |
+| Raya: Titanium & M390 EDC Folding Knife, Only the Essentials | $86K | 无法计算 | 636 | 无法计算 |
+| A Classic Vintage Hourly Chime Watch with Character | $62K | 无法计算 | 374 | 无法计算 |
+| ROCK—Double locking system, redefining the world of knives. | $48K | 无法计算 | 352 | 无法计算 |
+| Titaner Caracara: Titanium EDC Knife, Nothing Stops the Cut | $33K | 无法计算 | 264 | 无法计算 |
+| MetraTi: Titanium Folding Ruler. 40cm Extended. 11cm Carry. | $29K | 无法计算 | 211 | 无法计算 |
+| ST1- Titanium Safety Razor with Single Blade & Portable Case | $27K | 无法计算 | 201 | 无法计算 |
+| Orbit: The EDC Knife That Spins When Closed | $25K | 无法计算 | 480 | 无法计算 |
+| Petyfun JDB1: Smart Rolling Dog Ball for Interactive Play | $25K | 无法计算 | 287 | 无法计算 |
+| Ragnarok-The Last Hymn of Thunder 1:12 Norse Action Figures | $23K | 无法计算 | 232 | 无法计算 |
+| PRALOX: Modular Laptop Stand With Built‑In Docking Hub | $19K | 无法计算 | 340 | 无法计算 |
+| 3 Layers -13°F to +68°F All-year Adaptive Jacket System | $15K | 无法计算 | 151 | 无法计算 |
+| BIRAIL: Dual Monitor Arm with a GaN 100W Fast-Charging Hub | $14K | 无法计算 | 154 | 无法计算 |
+| K10: The Last Bike Saddle You’ll Ever Buy | $14K | 无法计算 | 143 | 无法计算 |
+| Goodbye Cold Feet:Original-Design Wireless Foot Massager | $13K | 无法计算 | 478 | 无法计算 |
+| SpinDeck™: 3-in-1 EDC Fidget & Dice Spinner | $2.4K | 无法计算 | 59 | 无法计算 |
+| Saccater Moment 2: Dual-Membrane Noise-Reducing Earplugs | $8.6K | 无法计算 | 417 | 无法计算 |
+| Stealth Passport Pouch: Zero Bulk. Travel Lighter | $2.2K | 无法计算 | 58 | 无法计算 |
+| VEKTO-B01: One Sheet. Six Pockets. Endless Possibilities. | $449 | 无法计算 | 58 | 无法计算 |
+| EdgeForm Starfield:A Neat Damascus Knife For Every Home Chef | $1.7K | 无法计算 | 15 | 无法计算 |
+| "What does the coffee taste like?" Poster | $0 | 无法计算 | 1 | 无法计算 |
+| Bincoo PO01 Automatic Pourover Coffee Machine | $877 | 无法计算 | 22 | 无法计算 |
+| FORM 852 | $0 | 无法计算 | 5 | 无法计算 |
+| FACET: Modular Desk Organizer, 5 Swappable Modules | $3 | 无法计算 | 4 | 无法计算 |
+| TBK T1:Versatile Foldable Repair Desk for Multiple Workspace | $7.9K | 无法计算 | 109 | 无法计算 |
+| CUVIA: Hybrid Massage Cupping, Made Easier | $205 | 无法计算 | 9 | 无法计算 |
+| Ukrainian Mariverse Plush - Wave 3 | $9.5K | 无法计算 | 54 | 无法计算 |
+| ENORVI: The Cat Climber That Blends Into Your Home | $1.3K | 无法计算 | 13 | 无法计算 |
+| KeyLatch: Titanium Quick-Release Keychain with Secure Lock | $12K | 无法计算 | 695 | 无法计算 |
 | PODOO: Folding Electric Utility Wagon with Swappable Battery | $5.6K | 无法计算 | 40 | 无法计算 |
-| Starlight Crown Aromatherapy Sleep Mask | $306 | 无法计算 | 1 | 无法计算 |
-| Heated Sleep Pillow | Multi‑Channel Audio Pillow with Remote | $485 | 无法计算 | 29 | 无法计算 |
+| Starlight Crown Aromatherapy Sleep Mask | $475 | 无法计算 | 1 | 无法计算 |
+| Heated Sleep Pillow | Multi‑Channel Audio Pillow with Remote | $484 | 无法计算 | 29 | 无法计算 |
 | HoliPan 10.25" Cast Iron Deep Skillet | $164 | 无法计算 | 45 | 无法计算 |
-| The Cosmic Archer Jumping Hour Watch | $9.9K | 无法计算 | 118 | 无法计算 |
+| The Cosmic Archer Jumping Hour Watch | $9.6K | 无法计算 | 121 | 无法计算 |
 | LUMVERTH: The Glowing Magic Staff Lamp for Little Wizards | $343 | 无法计算 | 11 | 无法计算 |
+| WǍN Silk Jewelry: Made by Hand, Petal by Petal | $115 | 无法计算 | 27 | 无法计算 |
+| XGIMI AURA 3 Series: The Ultimate 4K RGB Laser TV | 未更新 | 无法计算 | 未更新 | 无法计算 |
+| WeighMaster Mini: The Smallest Modular Coffee Scale | 未更新 | 无法计算 | 266 | 无法计算 |
+| SOON: The Tuning Fork Knife — A Blade That Rings with Certai | 未更新 | 无法计算 | 33 | 无法计算 |
+| Powster X: Smart Sport Glasses with Dial-controlled Tint | 未更新 | 无法计算 | 29 | 无法计算 |
+| FurPro – Sleek, Smart & Powerful Air Purifier for Homes | 未更新 | 无法计算 | 105 | 无法计算 |
+| Zenith X VISE : Quick Adjustments, Stronger Clamping | 未更新 | 无法计算 | 1,014 | 无法计算 |
+| Titanium Key Carabiner-Dual Roller Latch EDC Key Holder | 未更新 | 无法计算 | 19 | 无法计算 |
+| Ti-Radish Mini: Pocket Mecha Fidget | 未更新 | 无法计算 | 17 | 无法计算 |
+| World's First AI Electric Screwdriver With Eyes And Brain | $373K | 无法计算 | 未更新 | 无法计算 |
+| 《The Women Who Halted the Rise of Empires》 | $10 | 无法计算 | 未更新 | 无法计算 |
+| Pagett VX-1: A Vacuum-Tube Speaker Shelf with Open Design | $5.5K | 无法计算 | 未更新 | 无法计算 |
+| GrafNoct 150mm F1.6 VSF 4x5Large Format Lens | $14K | 无法计算 | 未更新 | 无法计算 |
+| COOLGEEK P1 — The Cassette Player, Reimagined | $332K | 无法计算 | 未更新 | 无法计算 |
+| G10：114-in-1 Precision Ratchet Screwdriver Kit—Product Page | $11K | 无法计算 | 165 | 无法计算 |
+| CAMPRAY: The All-in-One Light for Camping & Work | $1.2K | 无法计算 | 24 | 无法计算 |
+| Plidépli — Boost Your Indoor Cell Signal Instantly | $1.1K | 无法计算 | 25 | 无法计算 |
+| Ancient Relics Tarot by 52 MUSÉE & 无理生长 | $13K | 无法计算 | 203 | 无法计算 |
+| KRONOZURI HORA -The Art of Jumping Time | 未更新 | 无法计算 | 未更新 | 无法计算 |
+| FirePlace A9: Fire without the fireplace | 未更新 | 无法计算 | 3 | 无法计算 |
 | YK ULTRA 120 | Hand-Built Flat Burr Coffee Grinder | $3.3K | 无法计算 | 4 | 无法计算 |
-| FOLDR: Every Feature Kept. And It Still Folds | $4.5K | 无法计算 | 77 | 无法计算 |
+| FOLDR: Every Feature Kept. And It Still Folds | $4.5K | 无法计算 | 79 | 无法计算 |
 | Master Craft: Intertwined Vine Pattern Thin-Walled Jade Pot | $0 | 无法计算 | 26 | 无法计算 |
 | Noty slim : RFID travel canvas minimal slim passport wallet | $4.8K | 无法计算 | 82 | 无法计算 |
-| Zlim | Credit Card & ID Carrier | $2.9K | 无法计算 | 139 | 无法计算 |
-| PyroDock: Your 9-in-1 Desktop Soldering Workstation | $7.9K | 无法计算 | 270 | 无法计算 |
+| Zlim | Credit Card & ID Carrier | $2.9K | 无法计算 | 141 | 无法计算 |
+| PyroDock: Your 9-in-1 Desktop Soldering Workstation | $8.2K | 无法计算 | 278 | 无法计算 |
 | Turret 361 | $2.6K | 无法计算 | 未更新 | 无法计算 |
-| Mlertom: Next-Gen 80Gbps Transparent Magnetic SSD Enclosure | $2.3K | 无法计算 | 95 | 无法计算 |
+| Mlertom: Next-Gen 80Gbps Transparent Magnetic SSD Enclosure | $2.9K | 无法计算 | 100 | 无法计算 |
 | BAANFOTO: 3-in-1 Travel Tripod with Hidden Mini-Tripod | 未更新 | 无法计算 | 61 | 无法计算 |
 | Moera Smart Climate Mattress Cover: Fast Cooling. Zero Fees. | $1.99M | 无法计算 | 未更新 | 无法计算 |
 | UniFormation S10: First Automated Desktop Resin 3D Printer | $644K | 无法计算 | 未更新 | 无法计算 |
 | COMAN T1 MINI: World’s First One-Click Travel Tripod | $402K | 无法计算 | 未更新 | 无法计算 |
 | TyreSpin Tunnel Display | $197 | 无法计算 | 未更新 | 无法计算 |
 | The ESP32-Cx TINY | $2.7K | 无法计算 | 未更新 | 无法计算 |
-| M2 Portable Wind-Solar Power Station | 未更新 | 无法计算 | 1 | 无法计算 |
-| CIND Accounting - Game-Like Management & Bookkeeping Web App | 未更新 | 无法计算 | 1 | 无法计算 |
-| NDLT - Best E-Ink Display Of Unlimited Meditation Deck | 未更新 | 无法计算 | 51 | 无法计算 |
-| TROZK ChargeWave Hub Power Strip | $2.7K | 无法计算 | 148 | 无法计算 |
-| Guimeet GO3S: Redefining Action Cameras. Ultra-Compact. | 未更新 | 无法计算 | 36 | 无法计算 |
-| Etchmara A1: The Pocket Laser With Its Own Screen | 未更新 | 无法计算 | 20 | 无法计算 |
 | Kora Saddle | Sit-On Kegel Trainer | 未更新 | 无法计算 | 24 | 无法计算 |
-| OUKITEL RG14-P: World's First Solar Rugged Laptop | 未更新 | 无法计算 | 13 | 无法计算 |
 | ArcLock: Titanium Zipper Lock — Boundary Made Visible | 未更新 | 无法计算 | 12 | 无法计算 |
-| AISDA. Local AI for the computer you already own. | 未更新 | 无法计算 | 8 | 无法计算 |
 | Aotorobo A1 Dash: CarPlay Screen & 4K Dash Cam, All in One | 未更新 | 无法计算 | 37 | 无法计算 |
 | HiBREW H4C Pro:Portable Espresso Machine for Home & Outdoors | 未更新 | 无法计算 | 21 | 无法计算 |
 | MiaoLab RadarGuard: Two Layers of Wall Outlet Protection | $776 | 无法计算 | 61 | 无法计算 |
-| AI Suit: The iPhone Case with AI Control. Just say the word. | $1.1K | 无法计算 | 62 | 无法计算 |
-| Navio: Your Mouse & Remote in One Handheld Touchpad | $5.0K | 无法计算 | 74 | 无法计算 |
-| LITEFAR M1: The Remote-Controlled Wagon That Folds Small | $56K | 无法计算 | 681 | 无法计算 |
-| FurFlow : Cordless Pet Grooming Vacuum. Less Brush Cleaning | $6.7K | 无法计算 | 99 | 无法计算 |
-| GlowHint: 9-in-1 Foldable Keyboard with 4K Touchscreen | $72K | 无法计算 | 659 | 无法计算 |
-| NIVO — Mini Folding Knife with Titanium & Damascus Steel | $4.0K | 无法计算 | 73 | 无法计算 |
+| AI Suit: The iPhone Case with AI Control. Just say the word. | $1.1K | 无法计算 | 63 | 无法计算 |
+| Navio: Your Mouse & Remote in One Handheld Touchpad | $5.1K | 无法计算 | 未更新 | 无法计算 |
+| FurFlow : Cordless Pet Grooming Vacuum. Less Brush Cleaning | $6.8K | 无法计算 | 101 | 无法计算 |
+| NIVO — Mini Folding Knife with Titanium & Damascus Steel | $4.3K | 无法计算 | 76 | 无法计算 |
 | QuadCreate15: Four Screens. One Foldable Workspac | $3.6K | 无法计算 | 112 | 无法计算 |
 | LifeChair —3-Zone Adaptive Lumbar 105°–165° | AllDay Comfort | $6.8K | 无法计算 | 46 | 无法计算 |
 | The Genesis Framework 1.0: 2.5-Hour Cognitive Activation | $0 | 无法计算 | 0 | 无法计算 |
-| 13mm Bone Sleep Speaker, Leak-Free Private Audio | $3.9K | 无法计算 | 104 | 无法计算 |
-| PlugMate Pro: World's Smallest Portable Privacy Computer | $38K | 无法计算 | 1,711 | 无法计算 |
-| EYVORIQ: Spy-Inspired AI Recording Glasses | $3.2K | 无法计算 | 144 | 无法计算 |
+| 13mm Bone Sleep Speaker, Leak-Free Private Audio | $3.9K | 无法计算 | 106 | 无法计算 |
+| EYVORIQ: Spy-Inspired AI Recording Glasses | $3.3K | 无法计算 | 145 | 无法计算 |
 | MAX VACUUM: Two Dedicated Modules for Cleaning & Compression | 未更新 | 无法计算 | 159 | 无法计算 |
 | Glimmer in the Mud:Guarding Ukraine’s Legendary Baltic Amber | 未更新 | 无法计算 | 9 | 无法计算 |
-| GRASSHOPPER Masterclass || RHINO 3D | 未更新 | 无法计算 | 300 | 无法计算 |
-| ODYSSEY : TriGear Router Table | 未更新 | 无法计算 | 408 | 无法计算 |
+| GRASSHOPPER Masterclass || RHINO 3D | 未更新 | 无法计算 | 301 | 无法计算 |
+| ODYSSEY : TriGear Router Table | 未更新 | 无法计算 | 409 | 无法计算 |
 | World’s First Jacket Made with Polyimide PIP95 Super Aerogel | 未更新 | 无法计算 | 225 | 无法计算 |
 | Ignis- The ember that never dies. Titanium Glow Pendant | 未更新 | 无法计算 | 33 | 无法计算 |
 | WT1 - Tiny Titanium Whistle Pendant with Screwdriver | 未更新 | 无法计算 | 11 | 无法计算 |
 | Titaner Vesta: One Titanium Pot for Every Way You Cook | $53K | 无法计算 | 未更新 | 无法计算 |
 | Edge of The North: CNC Machined Titanium Folding Fan | $51K | 无法计算 | 未更新 | 无法计算 |
 | L2 — Waterproof Wick Lighter. 20 Days per Fill. | $39K | 无法计算 | 未更新 | 无法计算 |
-| ROUTEPACK — Modular Denim Travel Bags for Family Road Trips | $3.1K | 无法计算 | 297 | 无法计算 |
-| QOi X1: 3-Light EDC Flashlight — White, UV & Green Light | $823 | 无法计算 | 76 | 无法计算 |
+| ROUTEPACK — Modular Denim Travel Bags for Family Road Trips | $2.9K | 无法计算 | 297 | 无法计算 |
+| QOi X1: 3-Light EDC Flashlight — White, UV & Green Light | $823 | 无法计算 | 75 | 无法计算 |
 | DWSTN CERATOPS: M390 & TC4 Titanium EDC Pocket Littel Knife | $12K | 无法计算 | 未更新 | 无法计算 |
 | JOJO Chibi Rubber Charm Keychain Collection | $0 | 无法计算 | 6 | 无法计算 |
 | U Stand | Silicone MagSafe iPhone Stand | $92 | 无法计算 | 未更新 | 无法计算 |
 | Pulsar Folding Knife —ZircuTi Damascus & M390 EDC by MOROX | $9.3K | 无法计算 | 未更新 | 无法计算 |
 | GW-B1: Industrial Power for Everyday Use | $1.4K | 无法计算 | 未更新 | 无法计算 |
 | Vacuum & Blower in One — Balanced Massive Suction & Airflow | $8.0K | 无法计算 | 未更新 | 无法计算 |
-| XPOLAR F1：Next-gen Recovery Hub | 未更新 | 无法计算 | 470 | 无法计算 |
 | Dooreemee DF01 AirTag Enhancer – Upgrade for Your AirTag | 未更新 | 无法计算 | 未更新 | 无法计算 |
 | Ringpo: The AI Device That Makes and Takes Your Calls | 未更新 | 无法计算 | 18 | 无法计算 |
-| INNOGOGGLE SG-V10: Smart HUD Ski Goggles with Group Talk | 未更新 | 无法计算 | 42 | 无法计算 |
+| INNOGOGGLE SG-V10: Smart HUD Ski Goggles with Group Talk | 未更新 | 无法计算 | 41 | 无法计算 |
 | Lucy AI Studio: A Dedicated Computer for Your AI Agents | $526K | 无法计算 | 未更新 | 无法计算 |
 | CalmNook: Compact 10‑in‑1 Multi‑Function BluRay Drive Hub | $55K | 无法计算 | 未更新 | 无法计算 |
-| SilkyWave — Hands-Free Barista Microfoamer | $49K | 无法计算 | 2,595 | 无法计算 |
-| Arduview: the fully see-through retro game console | $42K | 无法计算 | 370 | 无法计算 |
 | TonoCard: The AI Card That Picks Up Calls While You're Busy | $36K | 无法计算 | 未更新 | 无法计算 |
 | ORIONER M-Grip: Palm-Sized Aluminum EDC Magnetic Mount | $29K | 无法计算 | 未更新 | 无法计算 |
-| Magic Ring: 10-in-1 AI Smart Ring for Work, Health & Control | $16K | 无法计算 | 256 | 无法计算 |
 | JollyNet: AI-Powered 3D Video Projection Light | $22K | 无法计算 | 未更新 | 无法计算 |
-| Vanis: Breakthrough Insulin Cooler—No Charging. No Ice Packs | $23K | 无法计算 | 224 | 无法计算 |
-| TadCALO G4: Compact 20Gbps Bidirectional USB-C KVM Switch | $16K | 无法计算 | 245 | 无法计算 |
 | DWSTN XENCORE: M390 Powder Steel Blade / TC4 Titanium Handle | 未更新 | 无法计算 | 56 | 无法计算 |
-| Flashlight, Redefined. (EXOsc F01) | 未更新 | 无法计算 | 11 | 无法计算 |
 | NEXUS-9: Star Track Tactical Multi functional Wrench Tool | 未更新 | 无法计算 | 6 | 无法计算 |
 | ASTRAL-Push, Reveal, Conquer.The Morphing Tarot Coin Knife | 未更新 | 无法计算 | 18 | 无法计算 |
 | Bloom Reaper: Artisan Foldable Cigar Cutter | 未更新 | 无法计算 | 8 | 无法计算 |
 | STELLAR: Precision Mechanical EDC Folder Sleek profile | 未更新 | 无法计算 | 6 | 无法计算 |
 | VORTEX Carbon Folder-The Carbon Fiber Precision Folder | 未更新 | 无法计算 | 5 | 无法计算 |
 | Aquarise NestPure — The First-Ever Nested RO Water System | $0 | 无法计算 | 10 | 无法计算 |
-| Titaner RatchetCard: World's Thinnest EDC Ratchet Tool | 未更新 | 无法计算 | 9 | 无法计算 |
-| HT"Dual-Sphere Mechanical Fidget Toy with Tactile Feedback | $641 | 无法计算 | 35 | 无法计算 |
-| Philips Swivel: Aim the light. Keep both hands free. | $2.0K | 无法计算 | 150 | 无法计算 |
-| NoirKar Duet XL: 27° Multi-Position Memory Foam Wedge Pillow | $4.5K | 无法计算 | 144 | 无法计算 |
+| HT"Dual-Sphere Mechanical Fidget Toy with Tactile Feedback | $641 | 无法计算 | 36 | 无法计算 |
+| Philips Swivel: Aim the light. Keep both hands free. | $2.0K | 无法计算 | 153 | 无法计算 |
+| NoirKar Duet XL: 27° Multi-Position Memory Foam Wedge Pillow | $4.5K | 无法计算 | 150 | 无法计算 |
 | ACCK ErgoFlow: Next-Gen Posture Support — All Day Comfort | $651 | 无法计算 | 21 | 无法计算 |
-| SONOMER: The World's First 2-in-1 Home Ultrasonic Marinator | $8.8K | 无法计算 | 91 | 无法计算 |
-| TiPlect: Titanium Guitar Pick, Reimagined | $9.5K | 无法计算 | 150 | 无法计算 |
+| SONOMER: The World's First 2-in-1 Home Ultrasonic Marinator | $9.0K | 无法计算 | 91 | 无法计算 |
+| TiPlect: Titanium Guitar Pick, Reimagined | $9.5K | 无法计算 | 151 | 无法计算 |
 | Passionhold Castle | $2.0K | 无法计算 | 未更新 | 无法计算 |
-| XK01 Clean the Air. Light Up the Night. | $2.4K | 无法计算 | 87 | 无法计算 |
+| XK01 Clean the Air. Light Up the Night. | $2.4K | 无法计算 | 86 | 无法计算 |
 | MAGTECS：Two Tech Gadgets, One Snap | $1.3K | 无法计算 | 47 | 无法计算 |
 | Keebmon : Powerful Core + Touch Screen + Mechanical Keyboard | $851K | 无法计算 | 未更新 | 无法计算 |
 | SnakeSword Ti Utility Knife, Your One and Only Utility Knife | $1.4K | 无法计算 | 未更新 | 无法计算 |
 | Vtiger S2--Compact and lightweight EDC Flat Flashlight | $22K | 无法计算 | 未更新 | 无法计算 |
 | AGELOCER｜Free-sprung Balance Manta Tourbillon Watch | $306K | 无法计算 | 未更新 | 无法计算 |
-| CORNMI R1: A Ring for Spatial Gesture Control Across Devices | 未更新 | 无法计算 | 422 | 无法计算 |
 | The Ascendant Loong Tourbillon — The Art of Power in Motion | $0 | 无法计算 | 未更新 | 无法计算 |
-| Hanakuto: Open Smart Litter Box | 未更新 | 无法计算 | 223 | 无法计算 |
-| Nycto M6: First-Ever Dual-Lens Night Vision at 2,000m | 未更新 | 无法计算 | 220 | 无法计算 |
-| Keysible 69: Every Key Is a Screen. Real Mechanical Keyboard | 未更新 | 无法计算 | 153 | 无法计算 |
-| Unisky: World’s First 3-in-1 Smart Dog Collar, $0 GPS Fees | $15K | 无法计算 | 208 | 无法计算 |
-| Sam&Johnny CDP 1: Frame Your CDs. Play Your Favorites. | $5.0K | 无法计算 | 159 | 无法计算 |
-| TOP.E R1 - The 5-Axis 3D Printer That Understands You | 未更新 | 无法计算 | 1,180 | 无法计算 |
-| UGREEN HomeAgent: A Living Local Intelligence for Your Home | $0 | 无法计算 | 1,139 | 无法计算 |
+| TOP.E R1 - The 5-Axis 3D Printer That Understands You | 未更新 | 无法计算 | 1,179 | 无法计算 |
 | Intiwave, Haptic Renderer That Turns Sound Into Touch | 未更新 | 无法计算 | 92 | 无法计算 |
 | GoLight AI Sports Glasses for Cycling、Running and more | 未更新 | 无法计算 | 89 | 无法计算 |
 | MASS X: A Modular Interactive Terminal for the AI Era | 未更新 | 无法计算 | 40 | 无法计算 |
 | XDen: The All-in-One Climate Habitat for Reptiles | 未更新 | 无法计算 | 1,872 | 无法计算 |
-| The electronic brain for 3D prints | 未更新 | 无法计算 | 18 | 无法计算 |
 | Cozy Pea Lamp: Transform Room Vibe in One Second | 未更新 | 无法计算 | 4 | 无法计算 |
-| D2D Horizon Pouch: Streamline Your Daily Carry | 未更新 | 无法计算 | 8 | 无法计算 |
 | FORTUNA N06: First Spherical Wandering Hour Watch | $84K | 无法计算 | 未更新 | 无法计算 |
 | Merino Wool x Lyocell Reversible Waterproof Windbreak Jacket | $40K | 无法计算 | 未更新 | 无法计算 |
 | RAVEN-T: Precision-Machined Titanium EDC Knife-Built to Last | $20K | 无法计算 | 未更新 | 无法计算 |
-| One Thing Club — Focus Today, Freedom Tomorrow | $17K | 无法计算 | 238 | 无法计算 |
-| KeyLatch: Titanium Quick-Release Keychain with Secure Lock | $12K | 无法计算 | 672 | 无法计算 |
+| One Thing Club — Focus Today, Freedom Tomorrow | $18K | 无法计算 | 243 | 无法计算 |
 | Fu Lu in Pocket, — Ice Crystal & Bronze Inlay Mini Lighter | 未更新 | 无法计算 | 20 | 无法计算 |
 | All-Titanium Bolt Action Pen | 未更新 | 无法计算 | 14 | 无法计算 |
 | Apex-Bite: The Flagship Tactical Folder | 未更新 | 无法计算 | 10 | 无法计算 |
 | Latch-Glow：Bolt-Action Toothpick. Hidden Blade. 25-Year Trit | 未更新 | 无法计算 | 12 | 无法计算 |
 | The Capsule Tool: Big Utility in a Tiny Shell. | 未更新 | 无法计算 | 12 | 无法计算 |
-| PREDATOR ：Zero Point Hand Warmer — Heavyweight Warmth | $5.9K | 无法计算 | 118 | 无法计算 |
-| Ultra-Light Foldable 4-Wheel Scooter | Redefine Urban Trips | $7.2K | 无法计算 | 397 | 无法计算 |
+| PREDATOR ：Zero Point Hand Warmer — Heavyweight Warmth | $5.9K | 无法计算 | 123 | 无法计算 |
+| Ultra-Light Foldable 4-Wheel Scooter | Redefine Urban Trips | $7.2K | 无法计算 | 399 | 无法计算 |
 | VibroShield: Shock-Isolated Armor Sapphire Mechanical Watch | $5.8K | 无法计算 | 未更新 | 无法计算 |
 | Domobi Plush Car Toy | $42 | 无法计算 | 4 | 无法计算 |
 | Walking Perfume: Millennia-Buried Sandalwood | $2.3K | 无法计算 | 未更新 | 无法计算 |
-| KittyBOT: Automatic Can-Opening Wet Food Feeder for Cats | $5.7K | 无法计算 | 220 | 无法计算 |
+| KittyBOT: Automatic Can-Opening Wet Food Feeder for Cats | $5.7K | 无法计算 | 221 | 无法计算 |
 | LifeSmart VECTOR: Motorized Auto-Fold Smart Home Gym Trainer | 未更新 | 无法计算 | 92 | 无法计算 |
 | World's First 6.13" Color E‑ink Phone Monitor | 未更新 | 无法计算 | 77 | 无法计算 |
 | SmartClaw Digital Employee | 未更新 | 无法计算 | 29 | 无法计算 |
 | PomTum Pal 1: A Pocket Computer You Can Rebuild | 未更新 | 无法计算 | 226 | 无法计算 |
-| Panda.MoRE: The World's Softest Robot, an Panda Companion | 未更新 | 无法计算 | 98 | 无法计算 |
-| JOULE: World's 1st EDC Crank Light — Endless Light in Dark | 未更新 | 无法计算 | 23 | 无法计算 |
-| MiraBox CC1: A Customizable Creative Controller | $3.6K | 无法计算 | 75 | 无法计算 |
+| Panda.MoRE: The World's Softest Robot, an Panda Companion | 未更新 | 无法计算 | 99 | 无法计算 |
+| JOULE: World's 1st EDC Crank Light — Endless Light in Dark | 未更新 | 无法计算 | 24 | 无法计算 |
 | Nori: A Screen You Wear | 未更新 | 无法计算 | 10 | 无法计算 |
-| TRAKSIFY PACK: The GPS Tracker for Active Dogs | $2.3K | 无法计算 | 31 | 无法计算 |
 | The World’s First Desktop Robotic Terminal | $1.46M | 无法计算 | 未更新 | 无法计算 |
 | AREX | AR Dive Computer Mask & AI Marine Life Identification | $1.14M | 无法计算 | 未更新 | 无法计算 |
 | WUBEN G6 | Ultra Slim Multi-Use Keychain Light | $246K | 无法计算 | 未更新 | 无法计算 |
@@ -637,20 +669,17 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Memdock: Revive Your Music Ritual with a Portable CD Player | $44K | 无法计算 | 未更新 | 无法计算 |
 | Weld Navigator: Anti-Glare Handheld Weld Pool Camera | $0 | 无法计算 | 8 | 无法计算 |
 | L1：Create Coffee Art in Just 2 Seconds | $291 | 无法计算 | 未更新 | 无法计算 |
-| 3D Holographic Bladeless Heating & Cooling Fan | $995 | 无法计算 | 48 | 无法计算 |
+| 3D Holographic Bladeless Heating & Cooling Fan | $995 | 无法计算 | 49 | 无法计算 |
 | BOOSTER TF64 A7: A New Twist on the Handheld Blower | $1.1K | 无法计算 | 15 | 无法计算 |
 | GmTron X1 — Your Personal Gym Studio, Anywhere | $71K | 无法计算 | 未更新 | 无法计算 |
 | PiLY – The Wrist-Worn AI Notetaker with 24/7 Health Tracking | $45K | 无法计算 | 未更新 | 无法计算 |
 | BERNY Automatic Diver Watch: Domed Two-Tone Ceramic Bezel | $23K | 无法计算 | 未更新 | 无法计算 |
 | Off the Rails: A Card Game for Daily Commute Survivors | $50 | 无法计算 | 未更新 | 无法计算 |
 | A Painting Puzzle——A Concerto of Human Creativity and AI | $17 | 无法计算 | 未更新 | 无法计算 |
-| WindAid:From Bike to E-Bike with Display&Throttle in Seconds | $17K | 无法计算 | 362 | 无法计算 |
-| THE WORLD'S FIRST ULTRA-LIGHT OFFLINE AI NIGHT VISION | $20K | 无法计算 | 420 | 无法计算 |
 | Aurora 03-MEMS +1DD +3BA TribridIn-Ear Monitors | $18K | 无法计算 | 未更新 | 无法计算 |
-| LumiPure:The Portable Travel Dryer for Wrinkle‑Free Clothes. | $8.8K | 无法计算 | 202 | 无法计算 |
-| Makvona™ ModelPop: Paint Markers Designed for 3D Prints | $29K | 无法计算 | 440 | 无法计算 |
+| LumiPure:The Portable Travel Dryer for Wrinkle‑Free Clothes. | $8.9K | 无法计算 | 205 | 无法计算 |
 | Fixora XF10: 3-in-1 DIY Electric Multi-Tool with 170 Bits | $9.8K | 无法计算 | 未更新 | 无法计算 |
-| LAVISILK—A Reversible Lavender Silk Cooling Blanket for Summ | $490 | 无法计算 | 23 | 无法计算 |
+| LAVISILK—A Reversible Lavender Silk Cooling Blanket for Summ | $489 | 无法计算 | 22 | 无法计算 |
 | LUNAR WITCH - A Magical Wooden Music Box | $470 | 无法计算 | 40 | 无法计算 |
 | GAMU® — The world looks better different | $0 | 无法计算 | 2 | 无法计算 |
 | Nibbles Fish~Always Hungry. Always Clicking.Feed your finger | $3.3K | 无法计算 | 190 | 无法计算 |
@@ -661,46 +690,40 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | OSIMT: A Kitchen Knife Honed by 1200 Years of Craftsmanship | $7.5K | 无法计算 | 未更新 | 无法计算 |
 | All-in-One Blower & Vacuum with 19,800Pa Suction Power | $17K | 无法计算 | 未更新 | 无法计算 |
 | Kernelcom: Type, Touch, Compute All-in-One Smart Keyboard | $173K | 无法计算 | 未更新 | 无法计算 |
-| Duoado: World's First AI-Powered Fitness System for Dogs | 未更新 | 无法计算 | 70 | 无法计算 |
 | Skincare Faucet Filter: Cleaner Water for Your Daily Routine | 未更新 | 无法计算 | 142 | 无法计算 |
-| JoneR Smart Home Alarm System & SOS Emergency Call Device | 未更新 | 无法计算 | 20 | 无法计算 |
 | Inkanva: The World's First Self-Charging E-Ink Canvas | $524K | 无法计算 | 未更新 | 无法计算 |
 | abxylute M6/M5: Rethinking Mobile Gaming Controllers | $265K | 无法计算 | 未更新 | 无法计算 |
-| FlexiFold 2.0 | Easily Enjoy Life In Wild With Lighter Gear | 未更新 | 无法计算 | 22 | 无法计算 |
 | TITAN HIVE"The 3-Gram Titanium Keychain That Redefines EDC." | 未更新 | 无法计算 | 32 | 无法计算 |
-| fegve Titanium Multi-Tool Ruler / "Tiangong Scale" | 未更新 | 无法计算 | 17 | 无法计算 |
 | Vulcan | Forged in Fire, Balanced in Hand | $56K | 无法计算 | 未更新 | 无法计算 |
 | SUPERBANK 15 - Best Buddy for your Daily Shoot | $43K | 无法计算 | 未更新 | 无法计算 |
 | TitanBolt — Titanium, Brass & Zirconium Bolt Action Pen | $34K | 无法计算 | 未更新 | 无法计算 |
 | Nexra: Turn Your C40 Coffee Grinder Electric | $28K | 无法计算 | 未更新 | 无法计算 |
 | RainLoop: A Home for Wet Umbrellas, Rain for Plants | $158 | 无法计算 | 未更新 | 无法计算 |
-| MecArmy CMP3 — A Compass Worth Carrying | $3.7K | 无法计算 | 178 | 无法计算 |
+| MecArmy CMP3 — A Compass Worth Carrying | $3.7K | 无法计算 | 180 | 无法计算 |
 | iLM. — The Minimalist Felt Cat Scratch Mat | $95 | 无法计算 | 1 | 无法计算 |
-| WayLithe : The 3-in-1 Modular Travel Bag | $1.4K | 无法计算 | 203 | 无法计算 |
+| WayLithe : The 3-in-1 Modular Travel Bag | $1.4K | 无法计算 | 202 | 无法计算 |
 | TrailPact P01 Solar Picnic Cooler Bag | Built-in Speaker | $979 | 无法计算 | 未更新 | 无法计算 |
 | Reven: Copper Damascus Kitchen Knives | $1.4K | 无法计算 | 64 | 无法计算 |
 | Cerafang Necklace — Fire Starter & Line Cutter Pendant | $209 | 无法计算 | 未更新 | 无法计算 |
 | Twelvetooo:FHD immersive 3D scene projector | $165K | 无法计算 | 未更新 | 无法计算 |
 | StepTimer: A walking timer buddy for your desk | $119K | 无法计算 | 未更新 | 无法计算 |
-| Lumi 1 AI: A Safer, Distraction-Free First Phone for Kids | $4.5K | 无法计算 | 218 | 无法计算 |
-| NEXUS ONE: Your Private Android & Linux Pocket Computer | $16K | 无法计算 | 574 | 无法计算 |
+| Lumi 1 AI: A Safer, Distraction-Free First Phone for Kids | $4.3K | 无法计算 | 223 | 无法计算 |
 | HOZO Hobby Knife — A Classic, Reinvented for Makers | $545K | 无法计算 | 未更新 | 无法计算 |
 | BangBang VPR8: Feel Every Shot. Real Recoil. Real Immersion. | $61K | 无法计算 | 未更新 | 无法计算 |
 | Smart Auto-Eject Charger: Disconnects When Fully Charged | $506 | 无法计算 | 未更新 | 无法计算 |
 | GHome Smart KD10F: 3D Face Recognition Smart Lock | $15K | 无法计算 | 未更新 | 无法计算 |
-| Umitec — The First 4-in-1 Red Light Therapy Massage Belt | $702 | 无法计算 | 42 | 无法计算 |
+| Umitec — The First 4-in-1 Red Light Therapy Massage Belt | $702 | 无法计算 | 未更新 | 无法计算 |
 | BAIKANG: Cooling & Warming Wet Food Feeder for Cats & Dogs | $1.7K | 无法计算 | 未更新 | 无法计算 |
 | The World’s First Foldable Guitar Amp with Pedal Storage | $8.3K | 无法计算 | 未更新 | 无法计算 |
 | iPulsefire Aura7 Headset | $413 | 无法计算 | 未更新 | 无法计算 |
-| ZH Smoker: Instantly Infuse Whiskey & Food with Rich Smoke | $17K | 无法计算 | 225 | 无法计算 |
-| A|P THE LEGEND AFFORDABLE SWISS AUTOMATIC A CLASS A PART | 未更新 | 无法计算 | 100 | 无法计算 |
+| ZH Smoker: Instantly Infuse Whiskey & Food with Rich Smoke | $17K | 无法计算 | 227 | 无法计算 |
+| A|P THE LEGEND AFFORDABLE SWISS AUTOMATIC A CLASS A PART | 未更新 | 无法计算 | 102 | 无法计算 |
 | Legends of Tibet： Tibetan Beads | 未更新 | 无法计算 | 49 | 无法计算 |
 | HOHOTIME - The 4-Arm Smart Home Gym for Full-Body Training | $31K | 无法计算 | 未更新 | 无法计算 |
 | Coffee Knock Box: Knock. Close. Keep It Clean. | $234 | 无法计算 | 未更新 | 无法计算 |
-| Preso slim : Minimalist wallet automatically fan out cards ! | $5.6K | 无法计算 | 220 | 无法计算 |
+| Preso slim : Minimalist wallet automatically fan out cards ! | $5.7K | 无法计算 | 226 | 无法计算 |
 | FOSA VacGlass: The All-Glass Vacuum Food Storage System | $5.3K | 无法计算 | 未更新 | 无法计算 |
 | NEXTSolid: 25W MagSafe solid-state power bank with Qi2.2 | 未更新 | 无法计算 | 401 | 无法计算 |
-| The First Smart Weighing Bowl for Birds | $17K | 无法计算 | 140 | 无法计算 |
 | iGOREST CF688: AI 8-Electrode Body Composition Scale | $4.8K | 无法计算 | 未更新 | 无法计算 |
 | Dap — Post. Like. Play. Unlock Gear. | $625 | 无法计算 | 未更新 | 无法计算 |
 | EmberRelief: EMS Wrist Massager with Heat & Cooling | $8.0K | 无法计算 | 未更新 | 无法计算 |
@@ -711,9 +734,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | MakerPi Tiruler 2.0: Do More, Carry Less | $263K | 无法计算 | 未更新 | 无法计算 |
 | Cordless Boil & Brew - A Café On The Go. | $1.2K | 无法计算 | 未更新 | 无法计算 |
 | ZAVAZAMOO: The Heated Meditation Cushion, Reengineered | $297 | 无法计算 | 未更新 | 无法计算 |
-| Ready for Physical AI? Build with Mini Pupper 4. | 未更新 | 无法计算 | 163 | 无法计算 |
-| EmbNova S1 : Your Desktop Embroidery Workshop | 未更新 | 无法计算 | 259 | 无法计算 |
-| Sanvive S1: World's 1st Smart Towel Capsule Machine | 未更新 | 无法计算 | 959 | 无法计算 |
+| Sanvive S1: World's 1st Smart Towel Capsule Machine | 未更新 | 无法计算 | 960 | 无法计算 |
 | PexarBolt: The Thunderbolt 5 Dock that Shows Your Workflow | $754K | 无法计算 | 未更新 | 无法计算 |
 | SLogic32U3 – The World's First 10Gbps USB3.2 Logic Analyzer | $353K | 无法计算 | 未更新 | 无法计算 |
 | DSPIXELKEY:Your Keyboard Becomes the AI Command Center. | $111K | 无法计算 | 未更新 | 无法计算 |
@@ -737,14 +758,14 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | The Case of the Celadon Jade | $54 | 无法计算 | 未更新 | 无法计算 |
 | LetPot LPH-Home: 2-Tier Smart Indoor Garden | $61K | 无法计算 | 未更新 | 无法计算 |
 | VIOLOOP - PLUG-IN AI FOR YOUR COMPUTER | $3.50M | 无法计算 | 未更新 | 无法计算 |
-| QIVIKA: Turn Your Phone Into a Smart Scope | $691K | 无法计算 | 未更新 | 无法计算 |
+| QIVIKA: Turn Your Phone Into a Smart Scope | $724K | 无法计算 | 未更新 | 无法计算 |
 | AI WUKONG: Your First AI Humanoid Robot That Does It All | $36K | 无法计算 | 未更新 | 无法计算 |
 | Equora RC1 AI Monitor: Stay Ahead of Horse Health Risks | $13K | 无法计算 | 未更新 | 无法计算 |
 | POQ01: Your Water Flosser, Minus the Bulk | $2.9K | 无法计算 | 未更新 | 无法计算 |
 | MagPro:25W Qi2.2 3-in-1 Foldable Wireless Charger for Duo | $2.4K | 无法计算 | 未更新 | 无法计算 |
 | Full-Surface Standing Desk with 148 Wireless Charging Zones | $12K | 无法计算 | 未更新 | 无法计算 |
 | MELTORA: Your All-in-One Homemade Gummy & Drink Maker | $760 | 无法计算 | 未更新 | 无法计算 |
-| ResQNet - Safety Internet for No-Signal Zones | $1.1K | 无法计算 | 71 | 无法计算 |
+| ResQNet - Safety Internet for No-Signal Zones | $1.1K | 无法计算 | 72 | 无法计算 |
 | TET Portable Power Cooking Station | $1.2K | 无法计算 | 未更新 | 无法计算 |
 | First L-Shaped Precision Driver: Corners. Deep. One Tool | $3.3K | 无法计算 | 未更新 | 无法计算 |
 | AESISENSE | Men’s Sensory Calibration Device | $535 | 无法计算 | 未更新 | 无法计算 |
@@ -762,7 +783,6 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Pen L-01 - a minimalist pen, physics-inspired. | $32K | 无法计算 | 未更新 | 无法计算 |
 | IDEAEDC LockClip: A Powerful Clip keychain, Locks Tight | $31K | 无法计算 | 未更新 | 无法计算 |
 | AttaEle A02: The Smart Fan-Assisted Candle Warmer Lamp | $6.4K | 无法计算 | 未更新 | 无法计算 |
-| Goodbye Cold Feet:Original-Design Wireless Foot Massager | $13K | 无法计算 | 472 | 无法计算 |
 | Ocean Fantasy — Larimar: The Incomparable Blue | $1 | 无法计算 | 未更新 | 无法计算 |
 | BONESONG — A Magnetic EDC Slider with a Brass Voice. | $1.5K | 无法计算 | 未更新 | 无法计算 |
 | Bincoo DM11：Smart Electric Coffee Grinder | $720 | 无法计算 | 未更新 | 无法计算 |
@@ -774,7 +794,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Makera Z1 Desktop CNC: Entry-level CNC, Pro-level Power | $12.41M | 无法计算 | 未更新 | 无法计算 |
 | Palatti Gooseneck Electric Kettle | $210K | 无法计算 | 未更新 | 无法计算 |
 | Xhorse3D Xmachine WM-100 Desktop Simultaneous 5-Axis CNC | $2.96M | 无法计算 | 未更新 | 无法计算 |
-| NEX1.0-Built by subtraction. A knife for subtraction | 未更新 | 无法计算 | 23 | 无法计算 |
+| NEX1.0-Built by subtraction. A knife for subtraction | 未更新 | 无法计算 | 22 | 无法计算 |
 | SONOMER: The World's First 2-in-1 Home Ultrasonic Marinator | $33K | 无法计算 | 未更新 | 无法计算 |
 | GLINT: A Wearable Magic Device for Instant Card Changes | $531 | 无法计算 | 未更新 | 无法计算 |
 | The Chef Knife Woven with Copper & Damascus | $299 | 无法计算 | 未更新 | 无法计算 |
@@ -807,7 +827,6 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | "Titan Pulse" Mastery in Miniature: Where Edge Meets Zen | 未更新 | 无法计算 | 14 | 无法计算 |
 | "Swoosh" — insert, roller locks. "Swoosh" — pull, release. | 未更新 | 无法计算 | 11 | 无法计算 |
 | GIMBAL KEY-Split. Release. Snap Back. Better.Zero Drop Risk. | 未更新 | 无法计算 | 10 | 无法计算 |
-| CAPSULE TITANIUM PRY RULER | 未更新 | 无法计算 | 19 | 无法计算 |
 | Rollsmith V2: The 2-in-1 Mechanical Metal Dice | 未更新 | 无法计算 | 8 | 无法计算 |
 | SYNCBUFF Node: A Desk Companion for Style & Hand Comfort | 未更新 | 无法计算 | 5 | 无法计算 |
 | Nexdualsync: The USB4 80Gbps Cable with Dual Power Display | $10K | 无法计算 | 未更新 | 无法计算 |
@@ -835,22 +854,21 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | The Smart Titanium Tumbler That Keeps Your Drink at 140°F. | $2.9K | 无法计算 | 未更新 | 无法计算 |
 | FLY-T-Mini Land-Air Bounce Car: Land & Air RC | $27K | 无法计算 | 未更新 | 无法计算 |
 | YIMO Flex: 270° Rotating 1080P Portable LED Smart Projector | 未更新 | 无法计算 | 401 | 无法计算 |
-| CK2-MX1: Quick-Release Motorcycle Phone Mount | $2.2K | 无法计算 | 572 | 无法计算 |
 | I-Revive: EMS + TENS Active Recovery Footwear | 未更新 | 无法计算 | 24 | 无法计算 |
 | Jitrainno:E-Ink Canvas Breathes Living Art from Whispers | $300K | 无法计算 | 未更新 | 无法计算 |
 | FURVUE X2 Pro:2.7K Stable Pet Camera Built for How Pets Move | $13K | 无法计算 | 未更新 | 无法计算 |
 | NiniQuu: Living Plush Pet | $4.8K | 无法计算 | 未更新 | 无法计算 |
 | KR-S MARK: Retro Suitcase-Style All-In-One CD Music Player | $2.0K | 无法计算 | 未更新 | 无法计算 |
 | Weekly Pill Organizer V2: Bigger, Bolder, Built to last | $121K | 无法计算 | 未更新 | 无法计算 |
-| NIMO Holo-Optical Glasses.Truly great eyewear. Truly useful. | 未更新 | 无法计算 | 226 | 无法计算 |
+| NIMO Holo-Optical Glasses.Truly great eyewear. Truly useful. | 未更新 | 无法计算 | 225 | 无法计算 |
 | ARKSOLDIER Bionic Fire Tongs: Master Your Campfire | 未更新 | 无法计算 | 2 | 无法计算 |
 | TiForge: Heavy-Duty Titanium Modular Quick-Release System | $41K | 无法计算 | 未更新 | 无法计算 |
-| LunaWake: An adaptive sleep coach that learns how you sleep | 未更新 | 无法计算 | 670 | 无法计算 |
+| LunaWake: An adaptive sleep coach that learns how you sleep | 未更新 | 无法计算 | 669 | 无法计算 |
 | WISP NOOK | Your Pet's Moments, Connected to You | 未更新 | 无法计算 | 9 | 无法计算 |
 | X1 LITE: World's First Home Use Pen & Torch Laser Machine | $1.30M | 无法计算 | 未更新 | 无法计算 |
 | Vision Master: One Scope for All Your Birding Needs | $232K | 无法计算 | 未更新 | 无法计算 |
 | Atlas - E-ink Smart Chessboard for Online & Offline Play | $221K | 无法计算 | 未更新 | 无法计算 |
-| CWNAS Pocket AI NAS: The All-Flash Portable AI NAS | $4.1K | 无法计算 | 294 | 无法计算 |
+| CWNAS Pocket AI NAS: The All-Flash Portable AI NAS | $4.1K | 无法计算 | 298 | 无法计算 |
 | Exsoul｜The Portable See-Through Chain-Driven Herb Grinder | 未更新 | 无法计算 | 7 | 无法计算 |
 | ZENORA G8: TESLA NCM+1100°C Fireproof & Soundproof Armor Mat | 未更新 | 无法计算 | 21 | 无法计算 |
 | VAULT: modular stacking toolbox system | $803K | 无法计算 | 未更新 | 无法计算 |
@@ -867,10 +885,10 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Cinomadist Cadence: Other Bags Say No, We Say Pack It All. | $61K | 无法计算 | 未更新 | 无法计算 |
 | MESTOV PrepTop: Less Prep, Less Mess, Dinner Easier | $18K | 无法计算 | 未更新 | 无法计算 |
 | DAYCUBE — A Transformable Pill Organizer | $2.2K | 无法计算 | 未更新 | 无法计算 |
-| Titaner Voyager: Waterproof Titanium Carry-On System | $549K | 无法计算 | 未更新 | 无法计算 |
+| Titaner Voyager: Waterproof Titanium Carry-On System | $550K | 无法计算 | 未更新 | 无法计算 |
 | DREAMING OF NOTHING: Inside China’s Working Class | $3.8K | 无法计算 | 未更新 | 无法计算 |
 | Jugfellow: Turn a Water Container into a Dispenser & Faucet | 未更新 | 无法计算 | 377 | 无法计算 |
-| Tenniix OMNI:The World's First AI Multi-Racket Robot | 未更新 | 无法计算 | 749 | 无法计算 |
+| Tenniix OMNI:The World's First AI Multi-Racket Robot | 未更新 | 无法计算 | 750 | 无法计算 |
 | Apanmeker: DL-210 Industrial CNC Power in a Desktop Lathe | $251K | 无法计算 | 未更新 | 无法计算 |
 | Hildors 3D Holographic Fan| POV LED Floating Display | $26K | 无法计算 | 未更新 | 无法计算 |
 | FernSnap: AI Plant Time-Lapse Camera | $24K | 无法计算 | 未更新 | 无法计算 |
@@ -892,11 +910,9 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Boss Chair - The Prefect Adaptive Support Home Office Chair | $188 | 无法计算 | 未更新 | 无法计算 |
 | Wee Beastie : 4.75L Super Mini Fishtank Gaming & Ai PC | $209K | 无法计算 | 未更新 | 无法计算 |
 | AGELOCER | Rare Space Meteorite: 29.51-day Moon Phase Watch | $78K | 无法计算 | 未更新 | 无法计算 |
-| Cutesonic: A Smart Companion for Comfort & Wellness | 未更新 | 无法计算 | 126 | 无法计算 |
 | TiNova U: A Titanium EDC Cutting Tool That Keeps You Playing | 未更新 | 无法计算 | 34 | 无法计算 |
 | OSIMT: The Microwave-Safe Titanium Storage System | $475K | 无法计算 | 未更新 | 无法计算 |
 | SpeeDisk C2: 18‑in‑1 Docking Station-Up to 5‑Monitor Support | $10K | 无法计算 | 未更新 | 无法计算 |
-| Morpho: The iPad Folio That Adapts to You | 未更新 | 无法计算 | 31 | 无法计算 |
 | DeskON | A Connected 3D-Printable Desktop Workshop Ecosystem | 未更新 | 无法计算 | 75 | 无法计算 |
 | LaserCyber L1 Series & C1 CNC: Intelligent Metal Workshop | $1.26M | 无法计算 | 未更新 | 无法计算 |
 | Wooask TransNote:World's 1st Dual-Screen AI Translation Hub | $21K | 无法计算 | 未更新 | 无法计算 |
@@ -907,7 +923,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Xone — Smart Sleep Mask with AI Insights, Audio & Auto Stop | $17K | 无法计算 | 未更新 | 无法计算 |
 | FluxPin Portable Precision Soldering Tweezers | $8.6K | 无法计算 | 未更新 | 无法计算 |
 | The ESP32-P461-S1 | $3.7K | 无法计算 | 未更新 | 无法计算 |
-| Prism | The First Light Through the Dark. | 未更新 | 无法计算 | 41 | 无法计算 |
+| Prism | The First Light Through the Dark. | 未更新 | 无法计算 | 40 | 无法计算 |
 | Portable Dice Spinner EDC | $1.9K | 无法计算 | 未更新 | 无法计算 |
 | Where Architecture Meets Sound: AA01 Concrete Speaker | $69K | 无法计算 | 未更新 | 无法计算 |
 | KRONOSTI STRATA GMT – Titanium Natural Stone Dial Watch | $74K | 无法计算 | 未更新 | 无法计算 |
@@ -936,7 +952,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | The World's Smallest AI Calorie Scale in Your Pocket | $14K | 无法计算 | 未更新 | 无法计算 |
 | RocXZoom, World's First Robotic Extreme Zoom Camera | $470K | 无法计算 | 未更新 | 无法计算 |
 | TBK N1: The 6-in-1 Touchscreen Soldering & Repair Station | $145K | 无法计算 | 未更新 | 无法计算 |
-| Wokyis G7&G5, Most Powerful Dock for Your Mac Studio & mini | $91K | 无法计算 | 未更新 | 无法计算 |
+| Wokyis G7&G5, Most Powerful Dock for Your Mac Studio & mini | $92K | 无法计算 | 未更新 | 无法计算 |
 | Pixie: A Speaker That Turns Your Desk Into Pixel Art | $203 | 无法计算 | 未更新 | 无法计算 |
 | ScanMax 320: The Portable A2 Scanner Reinvented | $220K | 无法计算 | 未更新 | 无法计算 |
 | Outdoor Adventure Multitool Set | 未更新 | 无法计算 | 655 | 无法计算 |
@@ -973,7 +989,6 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | HubKey: 16-in-1 Dual 4K Docking Station with 2" Touchscreen | $36K | 无法计算 | 未更新 | 无法计算 |
 | TiTern: A Titanium & Carbon Guitar Pick, Your Grip Redefined | $19K | 无法计算 | 未更新 | 无法计算 |
 | SecHeal: World’s First Four-Motion Real-Time AI Companion | 未更新 | 无法计算 | 未更新 | 无法计算 |
-| HoneyEdge — A Cybersecurity Decoy for Your Network | $571 | 无法计算 | 48 | 无法计算 |
 | Safesight: The World's First Privacy Protection Camera | 未更新 | 无法计算 | 108 | 无法计算 |
 | BSCOBBER OmniPump: Lightweight Portable outdoor Pump 10-in-1 | $12K | 无法计算 | 未更新 | 无法计算 |
 | AeroVox: The Titanium Tool That Doesn't Look Like One | $0 | 无法计算 | 26 | 无法计算 |
@@ -1001,7 +1016,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | MetaBunny Y1: Your Ideas, Running on Your Desk | 未更新 | 无法计算 | 138 | 无法计算 |
 | ARDIX: 7 mm Card-Thin Foldable Mouse | 未更新 | 无法计算 | 34 | 无法计算 |
 | Diiwell:19” 4K 144Hz Monitors–Two Models,One Powerful Screen | $17K | 无法计算 | 未更新 | 无法计算 |
-| DOWELTRON: Ultimate cabinet builder | 未更新 | 无法计算 | 197 | 无法计算 |
+| DOWELTRON: Ultimate cabinet builder | 未更新 | 无法计算 | 198 | 无法计算 |
 | Raven: Minimalist folding knife. | 未更新 | 无法计算 | 未更新 | 无法计算 |
 | The World's First Retro Water Drop Ambient Player | $39K | 无法计算 | 未更新 | 无法计算 |
 | WoodNFC Design: Crafted by Nature. Made to Connect. | $306 | 无法计算 | 未更新 | 无法计算 |
@@ -1052,7 +1067,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | TECHING V8 Engine Mug — A V8 You Can Hold | $266 | 无法计算 | 未更新 | 无法计算 |
 | NENEXS X1: The Camera Backpack That Lightens Your Load | $428 | 无法计算 | 未更新 | 无法计算 |
 | Relics of the Snow Land | $236 | 无法计算 | 未更新 | 无法计算 |
-| Oepicus: Patchable Guitar Pedals | 未更新 | 无法计算 | 97 | 无法计算 |
+| Oepicus: Patchable Guitar Pedals | 未更新 | 无法计算 | 98 | 无法计算 |
 | XtraMaker M1&M1 Pro: Your 5-in-1 Automated DTF Studio | $540K | 无法计算 | 未更新 | 无法计算 |
 | FROZUO F1:World 1 st 3-in-1 Mini Ice Maker & Cooling Fan | $35K | 无法计算 | 未更新 | 无法计算 |
 | Todoo Card | $15K | 无法计算 | 未更新 | 无法计算 |
@@ -1251,7 +1266,7 @@ _AI / 机器人 / 全球首款 / 新材料 / 单日 momentum — 命中任意一
 | Jetro: Keep Freshness Longer | $89K | 无法计算 | 未更新 | 无法计算 |
 | XBAND: Smart Innovation, Timeless Elegance | $44K | 无法计算 | 未更新 | 无法计算 |
 | CtrlVibe: AI Workflow Console for Coders & Creators | $10K | 无法计算 | 未更新 | 无法计算 |
-| EXPOXE | a self-modifiable Titanium watch for all adventures | 未更新 | 无法计算 | 2,519 | 无法计算 |
+| EXPOXE | a self-modifiable Titanium watch for all adventures | 未更新 | 无法计算 | 2,520 | 无法计算 |
 | A Lock Watch, 5 Ways To Wear It - Multi-Scene Fine Jewelry | 未更新 | 无法计算 | 4 | 无法计算 |
 | OUROPROXY: CYBORG SOUL│ EXO | $26K | 无法计算 | 未更新 | 无法计算 |
 | Starry Sky SM100-50 Years of Rust Free Cutting Tool EDCknife | $3.0K | 无法计算 | 未更新 | 无法计算 |
