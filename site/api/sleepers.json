@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T11:30:19Z",
-  "edition": 228,
+  "generated_at": "2026-12-09T08:43:38Z",
+  "edition": 229,
   "count": 5,
   "projects": [
     {
@@ -20,7 +20,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
@@ -30,7 +30,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "backers",
@@ -40,7 +40,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -56,7 +56,7 @@
         "min_pledge_usd": {
           "status": "failed",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -67,7 +67,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -84,7 +84,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "percent_funded",
@@ -94,7 +94,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "HKD",
           "basis": "native_pledged:HKD",
@@ -105,37 +105,37 @@
         "delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:17Z",
+          "from": "2026-12-08T09:12:43Z",
           "to": "2026-12-08T09:12:43Z"
         },
         "delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:17Z",
+          "from": "2026-12-08T09:12:43Z",
           "to": "2026-12-08T09:12:43Z"
         },
         "delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:17Z",
+          "from": "2026-12-08T09:12:43Z",
           "to": "2026-12-08T09:12:43Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:54Z",
+          "from": "2026-12-02T19:19:29Z",
           "to": "2026-12-08T09:12:43Z"
         },
         "weekly_delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:54Z",
+          "from": "2026-12-02T19:19:29Z",
           "to": "2026-12-08T09:12:43Z"
         },
         "weekly_delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:54Z",
+          "from": "2026-12-02T19:19:29Z",
           "to": "2026-12-08T09:12:43Z"
         }
       },
@@ -185,7 +185,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
@@ -195,7 +195,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "backers",
@@ -205,7 +205,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -221,7 +221,7 @@
         "min_pledge_usd": {
           "status": "stale",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -232,7 +232,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -249,7 +249,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "percent_funded",
@@ -259,7 +259,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "HKD",
           "basis": "native_pledged:HKD",
@@ -270,37 +270,37 @@
         "delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:02Z",
+          "from": "2026-12-08T09:12:29Z",
           "to": "2026-12-08T09:12:29Z"
         },
         "delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:02Z",
+          "from": "2026-12-08T09:12:29Z",
           "to": "2026-12-08T09:12:29Z"
         },
         "delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:02Z",
+          "from": "2026-12-08T09:12:29Z",
           "to": "2026-12-08T09:12:29Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:42Z",
+          "from": "2026-12-02T19:19:16Z",
           "to": "2026-12-08T09:12:29Z"
         },
         "weekly_delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:42Z",
+          "from": "2026-12-02T19:19:16Z",
           "to": "2026-12-08T09:12:29Z"
         },
         "weekly_delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:42Z",
+          "from": "2026-12-02T19:19:16Z",
           "to": "2026-12-08T09:12:29Z"
         }
       },
@@ -350,7 +350,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
@@ -360,7 +360,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "backers",
@@ -370,7 +370,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -386,7 +386,7 @@
         "min_pledge_usd": {
           "status": "stale",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -397,7 +397,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -414,7 +414,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "percent_funded",
@@ -424,7 +424,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "HKD",
           "basis": "native_pledged:HKD",
@@ -435,37 +435,37 @@
         "delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:53Z",
+          "from": "2026-12-08T09:13:20Z",
           "to": "2026-12-08T09:13:20Z"
         },
         "delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:53Z",
+          "from": "2026-12-08T09:13:20Z",
           "to": "2026-12-08T09:13:20Z"
         },
         "delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:21:53Z",
+          "from": "2026-12-08T09:13:20Z",
           "to": "2026-12-08T09:13:20Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:13:25Z",
+          "from": "2026-12-02T19:19:57Z",
           "to": "2026-12-08T09:13:20Z"
         },
         "weekly_delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:13:25Z",
+          "from": "2026-12-02T19:19:57Z",
           "to": "2026-12-08T09:13:20Z"
         },
         "weekly_delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:13:25Z",
+          "from": "2026-12-02T19:19:57Z",
           "to": "2026-12-08T09:13:20Z"
         }
       },
@@ -515,7 +515,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
@@ -525,7 +525,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "backers",
@@ -535,7 +535,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -551,7 +551,7 @@
         "min_pledge_usd": {
           "status": "failed",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -562,7 +562,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -579,7 +579,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "percent_funded",
@@ -589,7 +589,7 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:08Z",
           "source": "ks_graphql",
           "unit": "HKD",
           "basis": "native_pledged:HKD",
@@ -600,37 +600,37 @@
         "delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:20:55Z",
+          "from": "2026-12-08T09:12:22Z",
           "to": "2026-12-08T09:12:22Z"
         },
         "delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:20:55Z",
+          "from": "2026-12-08T09:12:22Z",
           "to": "2026-12-08T09:12:22Z"
         },
         "delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:20:55Z",
+          "from": "2026-12-08T09:12:22Z",
           "to": "2026-12-08T09:12:22Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:34Z",
+          "from": "2026-12-02T19:19:04Z",
           "to": "2026-12-08T09:12:22Z"
         },
         "weekly_delta_backers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:34Z",
+          "from": "2026-12-02T19:19:04Z",
           "to": "2026-12-08T09:12:22Z"
         },
         "weekly_delta_pledged_usd": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:12:34Z",
+          "from": "2026-12-02T19:19:04Z",
           "to": "2026-12-08T09:12:22Z"
         }
       },
@@ -670,8 +670,8 @@
       "project_id": 2053975022,
       "identity_observation": {
         "project_id": 2053975022,
-        "source": "ks_graphql",
-        "observed_at": "2026-12-08T09:11:04Z",
+        "source": "ks_discover",
+        "observed_at": "2026-12-09T08:35:42Z",
         "canonical_pathname": "/projects/timitobot/timi-robot-an-expressive-ai-desktop-companion-0"
       },
       "aliases": [],
@@ -680,44 +680,35 @@
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:11:04Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
           "reason": "fetch_failed"
         },
         "backers": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:11:04Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
-          "source": "ks_graphql",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T08:35:42Z",
+          "attempted_at": "2026-12-09T08:35:42Z",
+          "source": "ks_discover",
           "unit": "count",
-          "basis": "backers",
-          "reason": "fetch_failed"
+          "basis": "backers"
         },
         "pledged_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:11:04Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
-          "source": "ks_graphql",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T08:35:42Z",
+          "attempted_at": "2026-12-09T08:35:42Z",
+          "source": "ks_discover",
           "unit": "USD",
-          "basis": "native_usd",
-          "conversion": {
-            "native_amount": 1552.0,
-            "currency": "USD",
-            "rate": 1.0,
-            "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:11:04Z"
-          },
-          "reason": "fetch_failed"
+          "basis": "native_usd"
         },
         "min_pledge_usd": {
           "status": "stale",
           "attempt_status": "failed",
           "observed_at": "2026-12-08T09:13:37Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
+          "attempted_at": "2026-12-09T08:43:09Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "native_usd",
@@ -731,86 +722,79 @@
           "reason": "fetch_failed"
         },
         "goal_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:11:04Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
-          "source": "ks_graphql",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T08:35:42Z",
+          "attempted_at": "2026-12-09T08:35:42Z",
+          "source": "ks_discover",
           "unit": "USD",
-          "basis": "native_usd",
-          "conversion": {
-            "native_amount": 1200.0,
-            "currency": "USD",
-            "rate": 1.0,
-            "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:11:04Z"
-          },
-          "reason": "fetch_failed"
+          "basis": "goal_usd"
         },
         "percent_funded": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:11:04Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
-          "source": "ks_graphql",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T08:35:42Z",
+          "attempted_at": "2026-12-09T08:35:42Z",
+          "source": "ks_discover",
           "unit": "count",
-          "basis": "percent_funded",
-          "reason": "fetch_failed"
+          "basis": "percent_funded"
         },
         "pledged_native": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:11:04Z",
-          "attempted_at": "2026-12-08T11:29:42Z",
-          "source": "ks_graphql",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T08:35:42Z",
+          "attempted_at": "2026-12-09T08:35:42Z",
+          "source": "ks_discover",
           "unit": "USD",
-          "basis": "native_pledged:USD",
-          "reason": "fetch_failed"
+          "basis": "native_pledged:USD"
         }
       },
       "delta_meta": {
         "delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-07T05:19:30Z",
+          "from": "2026-12-08T09:11:04Z",
           "to": "2026-12-08T09:11:04Z"
         },
         "delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
-          "from": "2026-12-07T05:19:30Z",
-          "to": "2026-12-08T09:11:04Z"
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-08T09:11:04Z",
+          "to": "2026-12-09T08:35:42Z",
+          "seconds": 84278.0
         },
         "delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
-          "from": "2026-12-07T05:19:30Z",
-          "to": "2026-12-08T09:11:04Z"
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-08T09:11:04Z",
+          "to": "2026-12-09T08:35:42Z",
+          "seconds": 84278.0
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
-          "from": "2026-12-01T13:11:11Z",
+          "from": "2026-12-02T19:17:46Z",
           "to": "2026-12-08T09:11:04Z"
         },
         "weekly_delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
-          "from": "2026-12-01T13:11:11Z",
-          "to": "2026-12-08T09:11:04Z"
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-02T19:17:46Z",
+          "to": "2026-12-09T08:35:42Z",
+          "seconds": 566276.0
         },
         "weekly_delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
-          "from": "2026-12-01T13:11:11Z",
-          "to": "2026-12-08T09:11:04Z"
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-02T19:17:46Z",
+          "to": "2026-12-09T08:35:42Z",
+          "seconds": 566276.0
         }
       },
       "status_observation": {
-        "status": "stale",
-        "observed_at": "2026-12-08T09:11:04Z",
-        "source": "ks_graphql",
-        "raw_state": "LIVE"
+        "status": "fresh",
+        "observed_at": "2026-12-09T08:35:42Z",
+        "source": "ks_discover"
       },
       "native_currency": "USD",
       "static_usd_rate": 1.0,
@@ -822,21 +806,21 @@
       "country": "US",
       "creator": "TimiRobo",
       "followers": 27,
-      "backers": 8,
-      "pledged_usd": 1552.0,
+      "backers": 7,
+      "pledged_usd": 1393.0,
       "goal_usd": 1200.0,
-      "percent_funded": 129.0,
+      "percent_funded": 116.08333333333334,
       "deadline": 1798286430,
       "launched_at": 1796126430,
       "project_we_love": false,
       "china_confidence": "高",
       "delta_followers": null,
-      "delta_backers": null,
-      "delta_pledged_usd": null,
+      "delta_backers": -1,
+      "delta_pledged_usd": -159.0,
       "weekly_delta_followers": null,
-      "weekly_delta_backers": null,
-      "weekly_delta_pledged_usd": null,
-      "_sleeper_reason": "机器人 · 达成临界点 · 129% · 连续 2 天上榜",
+      "weekly_delta_backers": 2,
+      "weekly_delta_pledged_usd": 318.0,
+      "_sleeper_reason": "机器人 · 达成临界点 · 116% · 连续 2 天上榜",
       "_sleeper_score": 290
     }
   ]
