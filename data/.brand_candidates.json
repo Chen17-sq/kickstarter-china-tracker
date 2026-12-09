@@ -16,6 +16,21 @@
       ]
     },
     {
+      "creator_slug": "geekgearedc",
+      "title": "TacticalGeek: S2 Flex – Magnetic Phone Mount for Straps",
+      "location": "Tokyo, Japan",
+      "country": "HK",
+      "status": "live",
+      "followers": 0,
+      "pledged_usd": 43852.85815064,
+      "project_we_love": false,
+      "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
+      "china_confidence": "未知",
+      "reasons": [
+        "pledged >= $5,000"
+      ]
+    },
+    {
       "creator_slug": "lairedc",
       "title": "S2 Module Sling System: A Modular Bag for Tech, Tools & EDC",
       "location": "San Francisco, CA",
@@ -31,15 +46,45 @@
       ]
     },
     {
-      "creator_slug": "geekgearedc",
-      "title": "TacticalGeek: S2 Flex – Magnetic Phone Mount for Straps",
-      "location": "Tokyo, Japan",
+      "creator_slug": "1516711080",
+      "title": "Lumink Flow：The Pocket-to-Full-Size Titanium Ballpoint Pen",
+      "location": "Chicago, IL",
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 43682.03533276,
+      "pledged_usd": 23146.47812975,
       "project_we_love": false,
-      "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
+      "url": "https://www.kickstarter.com/projects/1516711080/lumink-flow-the-pocket-to-full-size-titanium-ballpoint-pen",
+      "china_confidence": "未知",
+      "reasons": [
+        "pledged >= $5,000"
+      ]
+    },
+    {
+      "creator_slug": "zh-design",
+      "title": "ZH Smoker: Instantly Infuse Whiskey & Food with Rich Smoke",
+      "location": "New York, NY",
+      "country": "HK",
+      "status": "live",
+      "followers": 0,
+      "pledged_usd": 17440.29764712,
+      "project_we_love": false,
+      "url": "https://www.kickstarter.com/projects/zh-design/zh-smoker-instantly-infuse-whiskey-and-food-with-rich-smoke",
+      "china_confidence": "未知",
+      "reasons": [
+        "pledged >= $5,000"
+      ]
+    },
+    {
+      "creator_slug": "1271610889",
+      "title": "VOA: A Titanium EDC Highlighter Built To Mark A Lifetime",
+      "location": "Redwood City, CA",
+      "country": "HK",
+      "status": "live",
+      "followers": 0,
+      "pledged_usd": 14605.52600771,
+      "project_we_love": false,
+      "url": "https://www.kickstarter.com/projects/1271610889/voa-a-titanium-edc-highlighter-built-to-mark-a-lifetime",
       "china_confidence": "未知",
       "reasons": [
         "pledged >= $5,000"
@@ -47,7 +92,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-09T08:43:57.281331+00:00",
+    "generated_at": "2026-12-09T11:00:46.790056+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000

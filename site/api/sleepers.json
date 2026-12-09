@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T08:43:38Z",
+  "generated_at": "2026-12-09T11:00:26Z",
   "edition": 229,
   "count": 5,
   "projects": [
@@ -9,7 +9,7 @@
       "identity_observation": {
         "project_id": 2030323937,
         "source": "ks_graphql",
-        "observed_at": "2026-12-08T09:12:43Z",
+        "observed_at": "2026-12-09T10:58:17Z",
         "canonical_pathname": "/projects/koibot/worlds-first-lifelike-robot-for-personal-bonds"
       },
       "aliases": [
@@ -19,28 +19,27 @@
         "followers": {
           "status": "stale",
           "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "observed_at": "2026-12-09T10:58:17Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
           "reason": "fetch_failed"
         },
         "backers": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:17Z",
+          "attempted_at": "2026-12-09T10:58:17Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "backers",
-          "reason": "fetch_failed"
+          "basis": "backers"
         },
         "pledged_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:17Z",
+          "attempted_at": "2026-12-09T10:58:17Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -49,14 +48,13 @@
             "currency": "HKD",
             "rate": 0.1274348,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:12:43Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:58:17Z"
+          }
         },
         "min_pledge_usd": {
           "status": "failed",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -64,10 +62,10 @@
           "basis": null
         },
         "goal_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:17Z",
+          "attempted_at": "2026-12-09T10:58:17Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -76,29 +74,26 @@
             "currency": "HKD",
             "rate": 0.1274348,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:12:43Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:58:17Z"
+          }
         },
         "percent_funded": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:17Z",
+          "attempted_at": "2026-12-09T10:58:17Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "percent_funded",
-          "reason": "fetch_failed"
+          "basis": "percent_funded"
         },
         "pledged_native": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:43Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:17Z",
+          "attempted_at": "2026-12-09T10:58:17Z",
           "source": "ks_graphql",
           "unit": "HKD",
-          "basis": "native_pledged:HKD",
-          "reason": "fetch_failed"
+          "basis": "native_pledged:HKD"
         }
       },
       "delta_meta": {
@@ -106,42 +101,54 @@
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-08T09:12:43Z",
-          "to": "2026-12-08T09:12:43Z"
+          "to": "2026-12-09T10:58:17Z"
         },
         "delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:12:43Z",
-          "to": "2026-12-08T09:12:43Z"
+          "to": "2026-12-09T10:58:17Z",
+          "seconds": 92734.0
         },
         "delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:12:43Z",
-          "to": "2026-12-08T09:12:43Z"
+          "to": "2026-12-09T10:58:17Z",
+          "seconds": 92734.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.1274348,
+          "rate_observed_at": "2026-12-09T10:58:17Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-02T19:19:29Z",
-          "to": "2026-12-08T09:12:43Z"
+          "to": "2026-12-09T10:58:17Z"
         },
         "weekly_delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:29Z",
-          "to": "2026-12-08T09:12:43Z"
+          "to": "2026-12-09T10:58:17Z",
+          "seconds": 574728.0
         },
         "weekly_delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:29Z",
-          "to": "2026-12-08T09:12:43Z"
+          "to": "2026-12-09T10:58:17Z",
+          "seconds": 574728.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.1274348,
+          "rate_observed_at": "2026-12-09T10:58:17Z"
         }
       },
       "status_observation": {
-        "status": "stale",
-        "observed_at": "2026-12-08T09:12:43Z",
+        "status": "fresh",
+        "observed_at": "2026-12-09T10:58:17Z",
         "source": "ks_graphql",
         "raw_state": "SUCCESSFUL"
       },
@@ -163,11 +170,11 @@
       "project_we_love": false,
       "china_confidence": "高",
       "delta_followers": null,
-      "delta_backers": null,
-      "delta_pledged_usd": null,
+      "delta_backers": 0,
+      "delta_pledged_usd": 0.0,
       "weekly_delta_followers": null,
-      "weekly_delta_backers": null,
-      "weekly_delta_pledged_usd": null,
+      "weekly_delta_backers": 0,
+      "weekly_delta_pledged_usd": 0.0,
       "_sleeper_reason": "AI 硬件 · 超募 5× · 小众粉丝盘 $26K · 连续 2 天上榜",
       "_sleeper_score": 590
     },
@@ -176,7 +183,7 @@
       "identity_observation": {
         "project_id": 2082308953,
         "source": "ks_graphql",
-        "observed_at": "2026-12-08T09:12:29Z",
+        "observed_at": "2026-12-09T10:58:05Z",
         "canonical_pathname": "/projects/kitto/kitto-true-ai-agent-toy"
       },
       "aliases": [],
@@ -184,28 +191,27 @@
         "followers": {
           "status": "stale",
           "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "observed_at": "2026-12-09T10:58:05Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
           "reason": "fetch_failed"
         },
         "backers": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:05Z",
+          "attempted_at": "2026-12-09T10:58:05Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "backers",
-          "reason": "fetch_failed"
+          "basis": "backers"
         },
         "pledged_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:05Z",
+          "attempted_at": "2026-12-09T10:58:05Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -214,14 +220,13 @@
             "currency": "HKD",
             "rate": 0.12754533,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:12:29Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:58:05Z"
+          }
         },
         "min_pledge_usd": {
           "status": "stale",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -229,10 +234,10 @@
           "basis": null
         },
         "goal_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:05Z",
+          "attempted_at": "2026-12-09T10:58:05Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -241,29 +246,26 @@
             "currency": "HKD",
             "rate": 0.12754533,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:12:29Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:58:05Z"
+          }
         },
         "percent_funded": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:05Z",
+          "attempted_at": "2026-12-09T10:58:05Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "percent_funded",
-          "reason": "fetch_failed"
+          "basis": "percent_funded"
         },
         "pledged_native": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:29Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:05Z",
+          "attempted_at": "2026-12-09T10:58:05Z",
           "source": "ks_graphql",
           "unit": "HKD",
-          "basis": "native_pledged:HKD",
-          "reason": "fetch_failed"
+          "basis": "native_pledged:HKD"
         }
       },
       "delta_meta": {
@@ -271,42 +273,54 @@
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-08T09:12:29Z",
-          "to": "2026-12-08T09:12:29Z"
+          "to": "2026-12-09T10:58:05Z"
         },
         "delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:12:29Z",
-          "to": "2026-12-08T09:12:29Z"
+          "to": "2026-12-09T10:58:05Z",
+          "seconds": 92736.0
         },
         "delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:12:29Z",
-          "to": "2026-12-08T09:12:29Z"
+          "to": "2026-12-09T10:58:05Z",
+          "seconds": 92736.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.12754533,
+          "rate_observed_at": "2026-12-09T10:58:05Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-02T19:19:16Z",
-          "to": "2026-12-08T09:12:29Z"
+          "to": "2026-12-09T10:58:05Z"
         },
         "weekly_delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:16Z",
-          "to": "2026-12-08T09:12:29Z"
+          "to": "2026-12-09T10:58:05Z",
+          "seconds": 574729.0
         },
         "weekly_delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:16Z",
-          "to": "2026-12-08T09:12:29Z"
+          "to": "2026-12-09T10:58:05Z",
+          "seconds": 574729.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.12754533,
+          "rate_observed_at": "2026-12-09T10:58:05Z"
         }
       },
       "status_observation": {
-        "status": "stale",
-        "observed_at": "2026-12-08T09:12:29Z",
+        "status": "fresh",
+        "observed_at": "2026-12-09T10:58:05Z",
         "source": "ks_graphql",
         "raw_state": "SUCCESSFUL"
       },
@@ -328,11 +342,11 @@
       "project_we_love": false,
       "china_confidence": "高",
       "delta_followers": null,
-      "delta_backers": null,
-      "delta_pledged_usd": null,
+      "delta_backers": 0,
+      "delta_pledged_usd": 0.0,
       "weekly_delta_followers": null,
-      "weekly_delta_backers": null,
-      "weekly_delta_pledged_usd": null,
+      "weekly_delta_backers": 0,
+      "weekly_delta_pledged_usd": 0.0,
       "_sleeper_reason": "AI 硬件 · 小盘高溢价 · 19× / $24K · 连续 2 天上榜",
       "_sleeper_score": 490
     },
@@ -341,7 +355,7 @@
       "identity_observation": {
         "project_id": 614837227,
         "source": "ks_graphql",
-        "observed_at": "2026-12-08T09:13:20Z",
+        "observed_at": "2026-12-09T10:58:47Z",
         "canonical_pathname": "/projects/vastnaut/vastnaut-one-worlds-first-ai-powered-4x4-exoskeleton"
       },
       "aliases": [],
@@ -349,28 +363,27 @@
         "followers": {
           "status": "stale",
           "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "observed_at": "2026-12-09T10:58:47Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
           "reason": "fetch_failed"
         },
         "backers": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:47Z",
+          "attempted_at": "2026-12-09T10:58:47Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "backers",
-          "reason": "fetch_failed"
+          "basis": "backers"
         },
         "pledged_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:47Z",
+          "attempted_at": "2026-12-09T10:58:47Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -379,14 +392,13 @@
             "currency": "HKD",
             "rate": 0.1276211,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:13:20Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:58:47Z"
+          }
         },
         "min_pledge_usd": {
           "status": "stale",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -394,10 +406,10 @@
           "basis": null
         },
         "goal_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:47Z",
+          "attempted_at": "2026-12-09T10:58:47Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -406,29 +418,26 @@
             "currency": "HKD",
             "rate": 0.1276211,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:13:20Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:58:47Z"
+          }
         },
         "percent_funded": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:47Z",
+          "attempted_at": "2026-12-09T10:58:47Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "percent_funded",
-          "reason": "fetch_failed"
+          "basis": "percent_funded"
         },
         "pledged_native": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:13:20Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:58:47Z",
+          "attempted_at": "2026-12-09T10:58:47Z",
           "source": "ks_graphql",
           "unit": "HKD",
-          "basis": "native_pledged:HKD",
-          "reason": "fetch_failed"
+          "basis": "native_pledged:HKD"
         }
       },
       "delta_meta": {
@@ -436,42 +445,54 @@
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-08T09:13:20Z",
-          "to": "2026-12-08T09:13:20Z"
+          "to": "2026-12-09T10:58:47Z"
         },
         "delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:13:20Z",
-          "to": "2026-12-08T09:13:20Z"
+          "to": "2026-12-09T10:58:47Z",
+          "seconds": 92727.0
         },
         "delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:13:20Z",
-          "to": "2026-12-08T09:13:20Z"
+          "to": "2026-12-09T10:58:47Z",
+          "seconds": 92727.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.1276211,
+          "rate_observed_at": "2026-12-09T10:58:47Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-02T19:19:57Z",
-          "to": "2026-12-08T09:13:20Z"
+          "to": "2026-12-09T10:58:47Z"
         },
         "weekly_delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:57Z",
-          "to": "2026-12-08T09:13:20Z"
+          "to": "2026-12-09T10:58:47Z",
+          "seconds": 574730.0
         },
         "weekly_delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:57Z",
-          "to": "2026-12-08T09:13:20Z"
+          "to": "2026-12-09T10:58:47Z",
+          "seconds": 574730.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.1276211,
+          "rate_observed_at": "2026-12-09T10:58:47Z"
         }
       },
       "status_observation": {
-        "status": "stale",
-        "observed_at": "2026-12-08T09:13:20Z",
+        "status": "fresh",
+        "observed_at": "2026-12-09T10:58:47Z",
         "source": "ks_graphql",
         "raw_state": "SUCCESSFUL"
       },
@@ -493,20 +514,200 @@
       "project_we_love": true,
       "china_confidence": "高",
       "delta_followers": null,
-      "delta_backers": null,
-      "delta_pledged_usd": null,
+      "delta_backers": 0,
+      "delta_pledged_usd": 0.0,
       "weekly_delta_followers": null,
-      "weekly_delta_backers": null,
-      "weekly_delta_pledged_usd": null,
+      "weekly_delta_backers": 0,
+      "weekly_delta_pledged_usd": 0.0,
       "_sleeper_reason": "AI 硬件 · 连续 2 天上榜",
       "_sleeper_score": 460
+    },
+    {
+      "project_id": 107581811,
+      "identity_observation": {
+        "project_id": 107581811,
+        "source": "ks_graphql",
+        "observed_at": "2026-12-09T10:56:56Z",
+        "canonical_pathname": "/projects/metaxring/memo-the-next-gen-ai-recording-ring"
+      },
+      "aliases": [],
+      "observations": {
+        "followers": {
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:56:56Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
+          "source": "ks_graphql",
+          "unit": "count",
+          "basis": "followers"
+        },
+        "backers": {
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:56:56Z",
+          "attempted_at": "2026-12-09T10:56:56Z",
+          "source": "ks_graphql",
+          "unit": "count",
+          "basis": "backers"
+        },
+        "pledged_usd": {
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:56:56Z",
+          "attempted_at": "2026-12-09T10:56:56Z",
+          "source": "ks_graphql",
+          "unit": "USD",
+          "basis": "ks_project_usd:HKD",
+          "conversion": {
+            "native_amount": 213431.0,
+            "currency": "HKD",
+            "rate": 0.12772288,
+            "source": "ks_project_usd_exchange_rate",
+            "observed_at": "2026-12-09T10:56:56Z"
+          }
+        },
+        "min_pledge_usd": {
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:59:21Z",
+          "attempted_at": "2026-12-09T10:59:21Z",
+          "source": "ks_graphql",
+          "unit": "USD",
+          "basis": "ks_project_usd:HKD",
+          "conversion": {
+            "native_amount": 1480.0,
+            "currency": "HKD",
+            "rate": 0.12772288,
+            "source": "ks_project_usd_exchange_rate",
+            "observed_at": "2026-12-09T10:59:21Z"
+          }
+        },
+        "goal_usd": {
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:56:56Z",
+          "attempted_at": "2026-12-09T10:56:56Z",
+          "source": "ks_graphql",
+          "unit": "USD",
+          "basis": "ks_project_usd:HKD",
+          "conversion": {
+            "native_amount": 10000.0,
+            "currency": "HKD",
+            "rate": 0.12772288,
+            "source": "ks_project_usd_exchange_rate",
+            "observed_at": "2026-12-09T10:56:56Z"
+          }
+        },
+        "percent_funded": {
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:56:56Z",
+          "attempted_at": "2026-12-09T10:56:56Z",
+          "source": "ks_graphql",
+          "unit": "count",
+          "basis": "percent_funded"
+        },
+        "pledged_native": {
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:56:56Z",
+          "attempted_at": "2026-12-09T10:56:56Z",
+          "source": "ks_graphql",
+          "unit": "HKD",
+          "basis": "native_pledged:HKD"
+        }
+      },
+      "delta_meta": {
+        "delta_followers": {
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-08T09:11:21Z",
+          "to": "2026-12-09T10:56:56Z",
+          "seconds": 92735.0
+        },
+        "delta_backers": {
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-08T09:11:21Z",
+          "to": "2026-12-09T10:56:56Z",
+          "seconds": 92735.0
+        },
+        "delta_pledged_usd": {
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-08T09:11:21Z",
+          "to": "2026-12-09T10:56:56Z",
+          "seconds": 92735.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.12772288,
+          "rate_observed_at": "2026-12-09T10:56:56Z"
+        },
+        "weekly_delta_followers": {
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-02T19:18:16Z",
+          "to": "2026-12-09T10:56:56Z",
+          "seconds": 574720.0
+        },
+        "weekly_delta_backers": {
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-02T19:18:16Z",
+          "to": "2026-12-09T10:56:56Z",
+          "seconds": 574720.0
+        },
+        "weekly_delta_pledged_usd": {
+          "status": "valid",
+          "reason": null,
+          "from": "2026-12-02T19:18:16Z",
+          "to": "2026-12-09T10:56:56Z",
+          "seconds": 574720.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.12772288,
+          "rate_observed_at": "2026-12-09T10:56:56Z"
+        }
+      },
+      "status_observation": {
+        "status": "fresh",
+        "observed_at": "2026-12-09T10:56:56Z",
+        "source": "ks_graphql",
+        "raw_state": "LIVE"
+      },
+      "native_currency": "HKD",
+      "static_usd_rate": 0.12749874,
+      "pathname": "/projects/metaxring/memo-the-next-gen-ai-recording-ring",
+      "title": "Magic Ring: 10-in-1 AI Smart Ring for Work, Health & Control",
+      "blurb_zh": null,
+      "status": "live",
+      "url": "https://www.kickstarter.com/projects/metaxring/memo-the-next-gen-ai-recording-ring",
+      "country": "HK",
+      "creator": "metaXring",
+      "followers": 279,
+      "backers": 72,
+      "pledged_usd": 27260.022001280002,
+      "goal_usd": 1277.2288,
+      "percent_funded": 2134.0,
+      "deadline": 1797426675,
+      "launched_at": 1794402675,
+      "project_we_love": false,
+      "china_confidence": "高",
+      "delta_followers": 5,
+      "delta_backers": 5,
+      "delta_pledged_usd": 10556.04058624,
+      "weekly_delta_followers": 34,
+      "weekly_delta_backers": 6,
+      "weekly_delta_pledged_usd": 10842.139837440001,
+      "_sleeper_reason": "AI 标签 · 21 倍超募 · 总盘仅 $27K · 连续 2 天上榜",
+      "_sleeper_score": 370
     },
     {
       "project_id": 123376257,
       "identity_observation": {
         "project_id": 123376257,
         "source": "ks_graphql",
-        "observed_at": "2026-12-08T09:12:22Z",
+        "observed_at": "2026-12-09T10:57:52Z",
         "canonical_pathname": "/projects/piteam/pily"
       },
       "aliases": [],
@@ -514,28 +715,27 @@
         "followers": {
           "status": "stale",
           "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "observed_at": "2026-12-09T10:57:52Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "source": "ks_graphql",
           "unit": "count",
           "basis": "followers",
           "reason": "fetch_failed"
         },
         "backers": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:57:52Z",
+          "attempted_at": "2026-12-09T10:57:52Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "backers",
-          "reason": "fetch_failed"
+          "basis": "backers"
         },
         "pledged_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:57:52Z",
+          "attempted_at": "2026-12-09T10:57:52Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -544,14 +744,13 @@
             "currency": "HKD",
             "rate": 0.12747197,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:12:22Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:57:52Z"
+          }
         },
         "min_pledge_usd": {
           "status": "failed",
           "attempt_status": "failed",
-          "attempted_at": "2026-12-09T08:43:09Z",
+          "attempted_at": "2026-12-09T10:59:54Z",
           "reason": "fetch_failed",
           "observed_at": null,
           "source": "legacy_unknown",
@@ -559,10 +758,10 @@
           "basis": null
         },
         "goal_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:57:52Z",
+          "attempted_at": "2026-12-09T10:57:52Z",
           "source": "ks_graphql",
           "unit": "USD",
           "basis": "ks_project_usd:HKD",
@@ -571,29 +770,26 @@
             "currency": "HKD",
             "rate": 0.12747197,
             "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:12:22Z"
-          },
-          "reason": "fetch_failed"
+            "observed_at": "2026-12-09T10:57:52Z"
+          }
         },
         "percent_funded": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:57:52Z",
+          "attempted_at": "2026-12-09T10:57:52Z",
           "source": "ks_graphql",
           "unit": "count",
-          "basis": "percent_funded",
-          "reason": "fetch_failed"
+          "basis": "percent_funded"
         },
         "pledged_native": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:12:22Z",
-          "attempted_at": "2026-12-09T08:43:08Z",
+          "status": "fresh",
+          "attempt_status": "success",
+          "observed_at": "2026-12-09T10:57:52Z",
+          "attempted_at": "2026-12-09T10:57:52Z",
           "source": "ks_graphql",
           "unit": "HKD",
-          "basis": "native_pledged:HKD",
-          "reason": "fetch_failed"
+          "basis": "native_pledged:HKD"
         }
       },
       "delta_meta": {
@@ -601,42 +797,54 @@
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-08T09:12:22Z",
-          "to": "2026-12-08T09:12:22Z"
+          "to": "2026-12-09T10:57:52Z"
         },
         "delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:12:22Z",
-          "to": "2026-12-08T09:12:22Z"
+          "to": "2026-12-09T10:57:52Z",
+          "seconds": 92730.0
         },
         "delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-08T09:12:22Z",
-          "to": "2026-12-08T09:12:22Z"
+          "to": "2026-12-09T10:57:52Z",
+          "seconds": 92730.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.12747197,
+          "rate_observed_at": "2026-12-09T10:57:52Z"
         },
         "weekly_delta_followers": {
           "status": "unavailable",
           "reason": "current_not_fresh",
           "from": "2026-12-02T19:19:04Z",
-          "to": "2026-12-08T09:12:22Z"
+          "to": "2026-12-09T10:57:52Z"
         },
         "weekly_delta_backers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:04Z",
-          "to": "2026-12-08T09:12:22Z"
+          "to": "2026-12-09T10:57:52Z",
+          "seconds": 574728.0
         },
         "weekly_delta_pledged_usd": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
+          "status": "valid",
+          "reason": null,
           "from": "2026-12-02T19:19:04Z",
-          "to": "2026-12-08T09:12:22Z"
+          "to": "2026-12-09T10:57:52Z",
+          "seconds": 574728.0,
+          "method": "constant_currency",
+          "currency": "HKD",
+          "usd_rate": 0.12747197,
+          "rate_observed_at": "2026-12-09T10:57:52Z"
         }
       },
       "status_observation": {
-        "status": "stale",
-        "observed_at": "2026-12-08T09:12:22Z",
+        "status": "fresh",
+        "observed_at": "2026-12-09T10:57:52Z",
         "source": "ks_graphql",
         "raw_state": "CANCELED"
       },
@@ -658,170 +866,13 @@
       "project_we_love": false,
       "china_confidence": "高",
       "delta_followers": null,
-      "delta_backers": null,
-      "delta_pledged_usd": null,
+      "delta_backers": 0,
+      "delta_pledged_usd": 0.0,
       "weekly_delta_followers": null,
-      "weekly_delta_backers": null,
-      "weekly_delta_pledged_usd": null,
+      "weekly_delta_backers": 0,
+      "weekly_delta_pledged_usd": 0.0,
       "_sleeper_reason": "AI 标签 · 超募 5× · 小众粉丝盘 $20K · 连续 2 天上榜",
       "_sleeper_score": 340
-    },
-    {
-      "project_id": 2053975022,
-      "identity_observation": {
-        "project_id": 2053975022,
-        "source": "ks_discover",
-        "observed_at": "2026-12-09T08:35:42Z",
-        "canonical_pathname": "/projects/timitobot/timi-robot-an-expressive-ai-desktop-companion-0"
-      },
-      "aliases": [],
-      "observations": {
-        "followers": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:11:04Z",
-          "attempted_at": "2026-12-09T08:43:09Z",
-          "source": "ks_graphql",
-          "unit": "count",
-          "basis": "followers",
-          "reason": "fetch_failed"
-        },
-        "backers": {
-          "status": "fresh",
-          "attempt_status": "success",
-          "observed_at": "2026-12-09T08:35:42Z",
-          "attempted_at": "2026-12-09T08:35:42Z",
-          "source": "ks_discover",
-          "unit": "count",
-          "basis": "backers"
-        },
-        "pledged_usd": {
-          "status": "fresh",
-          "attempt_status": "success",
-          "observed_at": "2026-12-09T08:35:42Z",
-          "attempted_at": "2026-12-09T08:35:42Z",
-          "source": "ks_discover",
-          "unit": "USD",
-          "basis": "native_usd"
-        },
-        "min_pledge_usd": {
-          "status": "stale",
-          "attempt_status": "failed",
-          "observed_at": "2026-12-08T09:13:37Z",
-          "attempted_at": "2026-12-09T08:43:09Z",
-          "source": "ks_graphql",
-          "unit": "USD",
-          "basis": "native_usd",
-          "conversion": {
-            "native_amount": 159.0,
-            "currency": "USD",
-            "rate": 1.0,
-            "source": "ks_project_usd_exchange_rate",
-            "observed_at": "2026-12-08T09:13:37Z"
-          },
-          "reason": "fetch_failed"
-        },
-        "goal_usd": {
-          "status": "fresh",
-          "attempt_status": "success",
-          "observed_at": "2026-12-09T08:35:42Z",
-          "attempted_at": "2026-12-09T08:35:42Z",
-          "source": "ks_discover",
-          "unit": "USD",
-          "basis": "goal_usd"
-        },
-        "percent_funded": {
-          "status": "fresh",
-          "attempt_status": "success",
-          "observed_at": "2026-12-09T08:35:42Z",
-          "attempted_at": "2026-12-09T08:35:42Z",
-          "source": "ks_discover",
-          "unit": "count",
-          "basis": "percent_funded"
-        },
-        "pledged_native": {
-          "status": "fresh",
-          "attempt_status": "success",
-          "observed_at": "2026-12-09T08:35:42Z",
-          "attempted_at": "2026-12-09T08:35:42Z",
-          "source": "ks_discover",
-          "unit": "USD",
-          "basis": "native_pledged:USD"
-        }
-      },
-      "delta_meta": {
-        "delta_followers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
-          "from": "2026-12-08T09:11:04Z",
-          "to": "2026-12-08T09:11:04Z"
-        },
-        "delta_backers": {
-          "status": "valid",
-          "reason": null,
-          "from": "2026-12-08T09:11:04Z",
-          "to": "2026-12-09T08:35:42Z",
-          "seconds": 84278.0
-        },
-        "delta_pledged_usd": {
-          "status": "valid",
-          "reason": null,
-          "from": "2026-12-08T09:11:04Z",
-          "to": "2026-12-09T08:35:42Z",
-          "seconds": 84278.0
-        },
-        "weekly_delta_followers": {
-          "status": "unavailable",
-          "reason": "current_not_fresh",
-          "from": "2026-12-02T19:17:46Z",
-          "to": "2026-12-08T09:11:04Z"
-        },
-        "weekly_delta_backers": {
-          "status": "valid",
-          "reason": null,
-          "from": "2026-12-02T19:17:46Z",
-          "to": "2026-12-09T08:35:42Z",
-          "seconds": 566276.0
-        },
-        "weekly_delta_pledged_usd": {
-          "status": "valid",
-          "reason": null,
-          "from": "2026-12-02T19:17:46Z",
-          "to": "2026-12-09T08:35:42Z",
-          "seconds": 566276.0
-        }
-      },
-      "status_observation": {
-        "status": "fresh",
-        "observed_at": "2026-12-09T08:35:42Z",
-        "source": "ks_discover"
-      },
-      "native_currency": "USD",
-      "static_usd_rate": 1.0,
-      "pathname": "/projects/timitobot/timi-robot-an-expressive-ai-desktop-companion-0",
-      "title": "Timi Robot: An Expressive AI Desktop Companion",
-      "blurb_zh": null,
-      "status": "live",
-      "url": "https://www.kickstarter.com/projects/timitobot/timi-robot-an-expressive-ai-desktop-companion-0",
-      "country": "US",
-      "creator": "TimiRobo",
-      "followers": 27,
-      "backers": 7,
-      "pledged_usd": 1393.0,
-      "goal_usd": 1200.0,
-      "percent_funded": 116.08333333333334,
-      "deadline": 1798286430,
-      "launched_at": 1796126430,
-      "project_we_love": false,
-      "china_confidence": "高",
-      "delta_followers": null,
-      "delta_backers": -1,
-      "delta_pledged_usd": -159.0,
-      "weekly_delta_followers": null,
-      "weekly_delta_backers": 2,
-      "weekly_delta_pledged_usd": 318.0,
-      "_sleeper_reason": "机器人 · 达成临界点 · 116% · 连续 2 天上榜",
-      "_sleeper_score": 290
     }
   ]
 }
