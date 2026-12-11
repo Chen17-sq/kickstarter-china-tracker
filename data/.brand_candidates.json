@@ -1,7 +1,23 @@
 {
-  "candidates": [],
+  "candidates": [
+    {
+      "creator_slug": "rokkoyo",
+      "title": "Rokkoyo Sei: Iced Coffee That Keeps Full Flavor",
+      "location": "Tokoname-shi, Japan",
+      "country": "HK",
+      "status": "live",
+      "followers": 0,
+      "pledged_usd": 52518.0059934,
+      "project_we_love": false,
+      "url": "https://www.kickstarter.com/projects/rokkoyo/rokkoyo-sei-extract-chilling-reimagined-in-barista-kyusu",
+      "china_confidence": "未知",
+      "reasons": [
+        "pledged >= $5,000"
+      ]
+    }
+  ],
   "_meta": {
-    "generated_at": "2026-12-11T12:59:50.483307+00:00",
+    "generated_at": "2026-12-11T15:21:51.554780+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000
