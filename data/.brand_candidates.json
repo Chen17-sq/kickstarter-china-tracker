@@ -22,7 +22,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 50718.0473206,
+      "pledged_usd": 50868.71330112,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
       "china_confidence": "未知",
@@ -37,7 +37,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 15413.25479292,
+      "pledged_usd": 15483.10414976,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/1271610889/voa-a-titanium-edc-highlighter-built-to-mark-a-lifetime",
       "china_confidence": "未知",
@@ -47,7 +47,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-13T10:54:13.289045+00:00",
+    "generated_at": "2026-12-13T13:15:39.304277+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000
