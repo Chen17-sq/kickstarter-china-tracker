@@ -244,7 +244,7 @@ def test_anomaly_window_uses_days_not_number_of_files(tmp_path, monkeypatch):
     monkeypatch.setattr(anomalies, "HISTORY", tmp_path)
     for days in (0, 1, 2, 3, 4, 5, 6, 7):
         at = (NOW - dt.timedelta(days=days)).isoformat()
-        (tmp_path / f"{days}.json").write_text(json.dumps({"generated_at": at, "days": days}))
+        (tmp_path / f"{days}.json").write_text(json.dumps({"generated_at": at, "days": days, "projects": [row()]}))
     assert anomalies._load_history_snapshot(7)["days"] == 7
 
 

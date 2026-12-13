@@ -22,23 +22,15 @@ The two global category seeds matter because **many Chinese brands register thei
 
 We grab the first 4 pages of each seed → ~200-300 unique pathnames.
 
-### 2. Project page parse (`scraper/project.py`)
-For each pathname, do a single GET (USD currency forced via cookie), parse with `selectolax`. Fields extracted:
+### 2. Catalog refresh and reconciliation
 
-| Field | Where |
-|---|---|
-| `title` | `<h1>` |
-| `status` | `"Launching soon"` text → prelaunch; "days to go" → live; "Funding successful" → successful |
-| `project_we_love` | "Project We Love" string presence |
-| `followers` | regex `(\d+) followers` (prelaunch only) |
-| `backers` | regex `(\d+) backers` |
-| `pledged / goal` | regex `S?$ X pledged of S?$ Y goal` |
-| `funded_pct` | regex `(\d+)% funded` |
-| `days_to_go` | regex `(\d+) days to go` |
-| `deadline` | regex `by Sun, June 21 2026 1:02 AM AWST` |
-| `location, category` | text positional heuristic |
-
-These regexes target the **visible text**, not React state, so they survive markup changes well.
+The daily runner selects one accepted catalog before discovery. A partial
+discovery can still refresh existing projects. `scraper/refresh.py` applies
+GraphQL observations and normalizes deadlines to epoch seconds.
+`scraper/catalog.py` merges each field with its observation time, including
+watch counts and reward minimums for known projects absent from discovery.
+Missing observations retain the previous value and timestamp as stale data.
+Verified project IDs determine which URL aliases can be grouped.
 
 ### 3. China classification (`scraper/classify.py`)
 Three-tier rules, in order:
@@ -55,7 +47,14 @@ Three-tier rules, in order:
 - `data/projects.json` — full latest snapshot (web frontend reads this)
 - `data/prelaunch.json` / `data/live.json` — pre-sliced for quick consumption
 - `data/history/<UTC-iso>.json` — full snapshot at this run; never overwritten
-- `CHANGELOG.md` — diff vs previous snapshot, used by `notify.py`
+- `CHANGELOG.md` — diff against the catalog selected before collection
+
+`scraper/history.py` keeps same-second retries in separate files. An attempt
+below `KS_MIN_KEPT` is saved with `publication_status: rejected` for diagnosis.
+Readers skip those attempts and unreadable files. Observation quality and
+email delivery remain separate decisions. Daily and weekly deltas share one
+bounded history scan and compare the actual timestamps of each metric.
+The report, changes and anomaly checks use the same pre-run catalog.
 
 ### 5. Diff (`scraper/diff.py`)
 Compare current and previous snapshot. Emit Change events for:

@@ -6,17 +6,15 @@ Catalog queries use conservative batches; GraphQL errors remain diagnosable.
 from __future__ import annotations
 
 import datetime as dt
-import json
 from pathlib import Path
 
 from . import health
 from .graphql import CATALOG_BATCH_SIZE, fetch_projects
+from .history import recent_catalogs
 from .identity import observe_identity
 from .money import observe_money, to_usd
-from .observations import carry_row, number, observe, timestamp
-from .project import (
-    _open_transport,
-)
+from .observations import carry_row, number, observe, parse_time, timestamp
+from .project import _open_transport, slug_from_pathname
 
 _AUTO_TRANSPORT = object()
 
@@ -54,24 +52,18 @@ FAT_QUERY_FIELDS = """
 
 
 def latest_history_snapshot() -> dict | None:
-    """Most recent history snapshot (not necessarily yesterday — could be
-    any prior day if cron skipped some). Returns None if no history."""
-    if not HISTORY_DIR.exists():
+    """Newest accepted catalog, including a successful same-day retry."""
+    return next(recent_catalogs(HISTORY_DIR), None)
+
+
+def _deadline_seconds(value) -> int | None:
+    """Normalize GraphQL timestamps to the epoch seconds used by Discover."""
+    instant = parse_time(value)
+    seconds = number(int(instant.timestamp())) if instant else number(value)
+    # Reject millisecond values and dates beyond the supported calendar.
+    if seconds is None or not 0 < seconds < 253_402_300_800 or not seconds.is_integer():
         return None
-    snaps = sorted(HISTORY_DIR.glob("*.json"))
-    if not snaps:
-        return None
-    now = timestamp()
-    # Include same-day successful observations when recovering; never invent
-    # a timestamp from the enclosing snapshot for legacy carried values.
-    for p in reversed(snaps):
-        try:
-            snapshot = json.loads(p.read_text(encoding="utf-8"))
-            if snapshot.get("generated_at", "") <= now:
-                return snapshot
-        except (ValueError, OSError):
-            continue
-    return None
+    return int(seconds)
 
 
 def fetch_fat_graphql(
@@ -149,8 +141,6 @@ def apply_refresh(
     Returns (new_records, summary) where summary is:
         {refreshed: N, carried_over: N, state_changes: N, total_usd_delta: float}
     """
-    from .project import slug_from_pathname
-
     new_records: list[dict] = []
     refreshed = state_changes = 0
     total_usd_delta = None  # computed exclusively by momentum with validated baselines
@@ -179,6 +169,9 @@ def apply_refresh(
         any_fresh |= observe_money(new, "goal_usd", to_usd(
             fresh.get("goal_amt"), fresh.get("goal_currency"), fresh.get("currency"),
             fresh.get("usd_exchange_rate")), at=at, source="ks_graphql")
+        deadline = _deadline_seconds(fresh.get("deadlineAt"))
+        if deadline is not None:
+            new["deadline"] = deadline
         if fresh.get("state") in STATE_MAP:
             mapped = STATE_MAP[fresh["state"]]
             state_changes += mapped != orig.get("status")
@@ -215,9 +208,13 @@ def refresh_from_history(
     The summary dict includes a `_meta` block ready to slot into
     today's projects.json under a top-level `_refresh` key.
     """
-    from .project import slug_from_pathname
+    return refresh_catalog(latest_history_snapshot(), transport=transport, verbose=verbose)
 
-    prev = latest_history_snapshot()
+
+def refresh_catalog(
+    prev: dict | None, *, transport=_AUTO_TRANSPORT, verbose: bool = True
+) -> tuple[list[dict], dict] | None:
+    """Refresh a pinned baseline so a retry cannot change projects mid-run."""
     if prev is None:
         if verbose:
             print("  refresh: no history snapshot — first run, skipping")
@@ -278,4 +275,4 @@ if __name__ == "__main__":
         sys.exit(1)
     projects, summary = out
     print(f"\nrefreshed {summary['refreshed']} projects, {summary['state_changes']} state changes")
-    print(f"total live USD delta: +${summary['total_usd_delta']:,.0f}")
+    print("Live USD deltas are computed by the daily pipeline.")
