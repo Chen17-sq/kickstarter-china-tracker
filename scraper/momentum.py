@@ -4,6 +4,7 @@ from __future__ import annotations
 import datetime as dt
 from pathlib import Path
 
+from .follower_intervals import HISTORY_SPAN, annotate_intervals
 from .history import iter_snapshots
 from .identity import verified_id
 from .observations import DELTA_METRICS, clear_deltas, comparable_delta, is_fresh
@@ -83,12 +84,15 @@ def _compute_window(rows, days, now, history=None):
     now = now or dt.datetime.now(dt.UTC)
     earliest = _earliest(days, now)
     if history is None:
-        history = list(iter_snapshots(HISTORY, earliest=earliest, before=now))
+        history = list(iter_snapshots(HISTORY, earliest=min(earliest, now - HISTORY_SPAN), before=now))
     ref, ts = _nearest(days, now, history=history)
     # Even when the nearest attempt failed, another run can have a valid
     # observation for the same field. Never count the reference twice.
     alternatives = (snap for at, snap in history if at >= earliest and snap is not ref)
-    return _compute(rows, ref, ts, days, now, alternatives=alternatives)
+    summary = _compute(rows, ref, ts, days, now, alternatives=alternatives)
+    if days == 1:
+        annotate_intervals(rows, history, now=now)
+    return summary
 
 
 def compute_deltas(rows, *, now=None):

@@ -15,8 +15,9 @@ import json
 from pathlib import Path
 
 from .atomic import write_text_atomic, write_versioned_text
+from .follower_intervals import reading_time
 from .history import recent_catalogs
-from .observations import delta_text, is_fresh, metric_text
+from .observations import delta_text, is_fresh, metric_text, parse_time
 from .quality import quality_lines
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -103,6 +104,41 @@ def find_prev_snapshot() -> dict | None:
     catalogs = recent_catalogs(HISTORY)
     next(catalogs, None)  # skip the current edition
     return next(catalogs, None)
+
+
+def _interval_table(prelaunch, as_of):
+    """Keep the gap supplement visibly separate from all daily rankings."""
+    if not as_of:
+        return []
+    pairs = []
+    for row in prelaunch:
+        meta = row.get("delta_meta", {})
+        interval = meta.get("follower_interval")
+        if (interval and row.get("delta_followers") is None
+                and meta.get("delta_followers", {}).get("status") == "unavailable"
+                and reading_time(row, as_of) == parse_time(interval["to"])
+                and row.get("followers") == interval["to_value"]):
+            pairs.append((interval, row))
+    if not pairs:
+        return []
+    pairs.sort(key=lambda pair: -pair[0]["change"])
+    total = sum(item["change"] for item, _ in pairs)
+    out = [
+        "### 预热关注补充 · 距上次有效实测的变化",
+        "",
+        f"缺少日增量的项目中，有 {len(pairs)} 个可以比较两次实测，合计变化 {total:+,} 次关注。"
+        f"下表按区间净增列出前 {min(len(pairs), 10)} 项，不计入日增量。",
+        "",
+        "| 项目 | 实测间隔 | 上次关注数 | 本次关注数 | 区间净增 |",
+        "| --- | ---: | ---: | ---: | ---: |",
+    ]
+    for item, row in pairs[:10]:
+        title = project_link(row).replace("|", "\\|").replace("\n", " ")
+        out.append(
+            f"| {title} | {item['seconds'] / 3600:.1f} 小时 | "
+            f"{item['from_value']:,} | {item['to_value']:,} | {item['change']:+,} |"
+        )
+    return [*out, ""]
 
 
 def make_report(curr: dict, prev: dict | None) -> str:
@@ -279,6 +315,8 @@ def make_report(curr: dict, prev: dict | None) -> str:
             if len(prelaunch) > 10:
                 out.append(f"_…还有 {len(prelaunch)-10} 个 prelaunch 项目，完整看板见 [Pages](https://chen17-sq.github.io/kickstarter-china-tracker/) 或 [JSON](../data/projects.json)_")
                 out.append("")
+
+    out.extend(_interval_table(prelaunch, parse_time(curr.get("generated_at"))))
 
     live = sorted(
         [p for p in projects if p.get("status") == "live"],
