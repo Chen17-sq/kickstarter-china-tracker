@@ -2,10 +2,13 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
+from pathlib import Path
 
 import pytest
 
 from scraper.momentum import (
+    compute_all_deltas,
     compute_deltas,
     compute_weekly_deltas,
     conversion_per_backer,
@@ -16,9 +19,11 @@ from scraper.momentum import (
 )
 from scraper.observations import observe
 
+NOW = dt.datetime.now(dt.UTC).replace(microsecond=0)
+
 
 def verified(rows, days=0):
-    at = (dt.datetime.now(dt.UTC) - dt.timedelta(days=days)).isoformat()
+    at = (NOW - dt.timedelta(days=days)).isoformat()
     for row in rows:
         for key in ("followers", "backers", "pledged_usd"):
             observe(row, key, row.get(key), at=at, source="fixture")
@@ -128,120 +133,159 @@ def test_projected_total_invalid_dates_returns_none():
     assert projected_total(p) is None
 
 
-# ── compute_deltas (in-memory, no fs) ─────────────────────────────
+# ── history-backed deltas ─────────────────────────────────────────
 
-def test_compute_deltas_no_prev_returns_empty(monkeypatch):
-    """If no prev snapshot exists, no deltas are computed and rows are unchanged."""
-    monkeypatch.setattr("scraper.momentum.find_prev_snapshot", lambda: (None, None))
+@pytest.fixture
+def history(tmp_path, monkeypatch):
+    monkeypatch.setattr("scraper.momentum.HISTORY", tmp_path)
+    return tmp_path
+
+
+def write_snapshot(history, days, rows, *, suffix="", **metadata):
+    at = NOW - dt.timedelta(days=days)
+    path = history / f"{at:%Y-%m-%dT%H-%M-%SZ}{suffix}.json"
+    snapshot = {"generated_at": at.isoformat(), "projects": rows, **metadata}
+    path.write_text(json.dumps(snapshot), encoding="utf-8")
+    return path
+
+
+def test_compute_deltas_no_prev_returns_empty(history):
     rows = [{"pathname": "/a", "followers": 100}]
-    summary = compute_deltas(rows)
+    summary = compute_deltas(rows, now=NOW)
     assert summary["prev_at"] is None
     assert summary["top_followers"] == []
     assert rows[0].get("delta_followers") is None
 
 
-def test_compute_deltas_basic(monkeypatch):
+def test_compute_deltas_basic(history):
     """Two projects, one with +50 followers, one with +10 backers."""
-    prev_snap = {
-        "generated_at": "2026-05-14T02:00:00Z",
-        "projects": [
-            {"pathname": "/a", "followers": 100, "backers": 0, "pledged_usd": 0},
-            {"pathname": "/b", "followers": 200, "backers": 5, "pledged_usd": 100.0},
-        ],
-    }
-    prev_ts = dt.datetime(2026, 5, 14, 2, 0, 0, tzinfo=dt.UTC)
-    monkeypatch.setattr("scraper.momentum.find_prev_snapshot", lambda: (prev_snap, prev_ts))
-    rows = [
-        {"pathname": "/a", "followers": 150, "backers": 0, "pledged_usd": 0},  # +50 followers
-        {"pathname": "/b", "followers": 200, "backers": 15, "pledged_usd": 250.0},  # +10 backers, +$150
+    previous = [
+        {"pathname": "/a", "followers": 100, "backers": 0, "pledged_usd": 0},
+        {"pathname": "/b", "followers": 200, "backers": 5, "pledged_usd": 100.0},
     ]
-    verified(prev_snap["projects"], days=1)
-    verified(rows)
-    summary = compute_deltas(rows)
+    write_snapshot(history, 1, verified(previous, days=1))
+    rows = verified([
+        {"pathname": "/a", "followers": 150, "backers": 0, "pledged_usd": 0},
+        {"pathname": "/b", "followers": 200, "backers": 15, "pledged_usd": 250.0},
+    ])
+    summary = compute_deltas(rows, now=NOW)
     assert rows[0]["delta_followers"] == 50
     assert rows[1]["delta_backers"] == 10
     assert rows[1]["delta_pledged_usd"] == pytest.approx(150.0)
-    # Top followers ranking
     assert summary["top_followers"][0] == ("/a", 50)
     assert summary["top_backers"][0] == ("/b", 10)
 
 
-def test_compute_deltas_new_project_no_delta(monkeypatch):
-    """Project not in prev → no delta fields added (graceful skip)."""
-    prev_snap = {"generated_at": "2026-05-14T02:00:00Z", "projects": []}
-    prev_ts = dt.datetime(2026, 5, 14, 2, 0, 0, tzinfo=dt.UTC)
-    monkeypatch.setattr("scraper.momentum.find_prev_snapshot", lambda: (prev_snap, prev_ts))
+@pytest.mark.parametrize("days", [1, 7])
+def test_new_project_no_delta(history, days):
+    write_snapshot(history, days, [])
     rows = [{"pathname": "/new", "followers": 50}]
-    summary = compute_deltas(rows)
-    assert rows[0].get("delta_followers") is None
-    assert summary["top_followers"] == []
+    daily, weekly = compute_all_deltas(rows, now=NOW)
+    assert rows[0]["delta_followers"] is None
+    assert rows[0]["weekly_delta_followers"] is None
+    assert daily["top_followers"] == weekly["top_weekly_followers"] == []
 
 
-def test_compute_deltas_handles_bad_types(monkeypatch):
-    """Non-numeric fields shouldn't crash."""
-    prev_snap = {
-        "generated_at": "2026-05-14T02:00:00Z",
-        "projects": [{"pathname": "/a", "followers": "n/a", "pledged_usd": "—"}],
-    }
-    prev_ts = dt.datetime(2026, 5, 14, 2, 0, 0, tzinfo=dt.UTC)
-    monkeypatch.setattr("scraper.momentum.find_prev_snapshot", lambda: (prev_snap, prev_ts))
+def test_compute_deltas_handles_bad_types(history):
+    write_snapshot(history, 1, [{"pathname": "/a", "followers": "n/a", "pledged_usd": "—"}])
     rows = [{"pathname": "/a", "followers": "weird", "pledged_usd": None}]
-    # Should not raise
-    summary = compute_deltas(rows)
-    assert summary["prev_at"] == "2026-05-14T02:00:00Z"
+    summary = compute_deltas(rows, now=NOW)
+    assert summary["prev_at"] == (NOW - dt.timedelta(days=1)).isoformat()
+    assert rows[0]["delta_followers"] is None
 
 
-# ── compute_weekly_deltas ─────────────────────────────────────────
-
-def test_weekly_no_ref_snapshot_returns_empty(monkeypatch):
-    """No snapshot at least 5 days old → graceful empty result, no row mutation."""
-    monkeypatch.setattr("scraper.momentum.find_week_ago_snapshot", lambda: (None, None))
+def test_weekly_no_ref_snapshot_returns_empty(history):
     rows = [{"pathname": "/a", "followers": 100, "pledged_usd": 1000.0}]
-    summary = compute_weekly_deltas(rows)
+    summary = compute_weekly_deltas(rows, now=NOW)
     assert summary["ref_at"] is None
     assert summary["age_days"] is None
     assert rows[0].get("weekly_delta_followers") is None
 
 
-def test_weekly_computes_followers_pledged_backers_delta(monkeypatch):
-    """A project with all 3 fields gets all 3 weekly deltas annotated."""
-    ref = {
-        "generated_at": "2026-05-09T02:00:00Z",
-        "projects": [
-            {"pathname": "/a", "followers": 100, "backers": 50, "pledged_usd": 1000.0},
-        ],
-    }
-    ref_ts = dt.datetime.now(dt.UTC) - dt.timedelta(days=7)
-    monkeypatch.setattr("scraper.momentum.find_week_ago_snapshot", lambda: (ref, ref_ts))
-    rows = [
-        {"pathname": "/a", "followers": 300, "backers": 75, "pledged_usd": 1500.0},
+def test_weekly_computes_followers_pledged_backers_delta(history):
+    previous = [
+        {"pathname": "/a", "followers": 100, "backers": 50, "pledged_usd": 1000.0},
+        {"pathname": "/b", "followers": 80, "backers": 20},
     ]
-    verified(ref["projects"], days=7)
-    verified(rows)
-    summary = compute_weekly_deltas(rows)
+    write_snapshot(history, 7, verified(previous, days=7))
+    rows = verified([
+        {"pathname": "/a", "followers": 300, "backers": 75, "pledged_usd": 1500.0},
+        {"pathname": "/b", "followers": 60, "backers": 20},
+    ])
+    summary = compute_weekly_deltas(rows, now=NOW)
     assert rows[0]["weekly_delta_followers"] == 200
     assert rows[0]["weekly_delta_backers"] == 25
     assert rows[0]["weekly_delta_pledged_usd"] == pytest.approx(500.0)
-    assert summary["age_days"] is not None
-    # Top mover ranking
-    assert summary["top_weekly_followers"][0] == ("/a", 200)
-    assert summary["top_weekly_pledged"][0] == ("/a", pytest.approx(500.0))
+    assert rows[1]["weekly_delta_followers"] == -20
+    assert rows[1]["weekly_delta_backers"] == 0
+    assert summary["age_days"] == 7
+    assert summary["top_weekly_followers"] == [("/a", 200)]
+    assert summary["top_weekly_backers"] == [("/a", 25)]
+    assert summary["top_weekly_pledged"] == [("/a", pytest.approx(500.0))]
 
 
-def test_weekly_new_project_gets_no_delta(monkeypatch):
-    """A project that didn't exist 7 days ago — silent skip, no weekly fields."""
-    ref = {"generated_at": "2026-05-09T02:00:00Z", "projects": []}
-    ref_ts = dt.datetime.now(dt.UTC) - dt.timedelta(days=7)
-    monkeypatch.setattr("scraper.momentum.find_week_ago_snapshot", lambda: (ref, ref_ts))
-    rows = [{"pathname": "/new", "followers": 50}]
-    compute_weekly_deltas(rows)
-    assert rows[0].get("weekly_delta_followers") is None
+def test_joint_deltas_read_each_relevant_snapshot_once(history, monkeypatch):
+    for days in range(8, 40):
+        write_snapshot(history, days, [])
+    write_snapshot(history, 20, [], suffix="_attempt002")
+    recent = [
+        write_snapshot(history, days, verified([{"pathname": "/old", "followers": 90 - days}], days))
+        for days in (1, 7)
+    ]
+    rows = verified([{"pathname": "/new", "aliases": ["/old"], "followers": 100}])
+    separate = verified([{"pathname": "/new", "aliases": ["/old"], "followers": 100}])
+    daily = compute_deltas(separate, now=NOW)
+    weekly = compute_weekly_deltas(separate, now=NOW)
+
+    reads = []
+    original = Path.read_text
+
+    def record_read(path, *args, **kwargs):
+        if path.parent == history:
+            reads.append(path)
+        return original(path, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "read_text", record_read)
+    assert compute_all_deltas(rows, now=NOW) == (daily, weekly)
+    assert sorted(reads) == sorted(recent)
+    assert rows == separate
+    assert rows[0]["delta_followers"] == 11
+    assert rows[0]["weekly_delta_followers"] == 17
 
 
-def test_weekly_only_positive_movers_in_top():
-    """top_weekly_followers ranks ONLY growth (positive delta), not loss."""
-    # Direct test of compute_weekly_deltas via monkeypatch
-    pass  # Covered in test_weekly_computes_* — positive-only is in the impl
+def test_rejected_or_corrupt_attempt_never_becomes_a_baseline(history):
+    bad = verified([{"pathname": "/a", "followers": 999}], days=1)
+    write_snapshot(history, 1, bad, publication_status="rejected")
+    for index, broken in enumerate(["{", "[]", '{"projects":[null]}', '{"projects":{}}']):
+        path = write_snapshot(history, 1, [], suffix=f"_attempt{index:03d}")
+        path.write_text(broken, encoding="utf-8")
+
+    rows = verified([{"pathname": "/a", "followers": 110}])
+    daily, _ = compute_all_deltas(rows, now=NOW)
+    assert daily["prev_at"] is None
+    assert daily["delta_seconds"] is None
+    assert rows[0]["delta_followers"] is None
+
+    # Legacy attempt with only a filename timestamp and metric evidence.
+    good = verified([{"pathname": "/a", "followers": 100}], days=1)
+    retry = write_snapshot(history, 1, good, suffix="_attempt004")
+    retry.write_text(json.dumps({"projects": good}), encoding="utf-8")
+    daily, _ = compute_all_deltas(rows, now=NOW)
+    assert daily["delta_seconds"] == 86400
+    assert rows[0]["delta_followers"] == 10
+
+
+def test_retries_supply_independent_fields_without_borrowing_snapshot_time(history):
+    previous = verified([{"pathname": "/a", "followers": 80}], days=1)
+    write_snapshot(history, 1, previous)
+    # The later snapshot retains the original timestamp for the backer count.
+    recovered = verified([{"pathname": "/a", "backers": 50}], days=1)
+    write_snapshot(history, 0.25, recovered)
+    rows = verified([{"pathname": "/a", "followers": 100, "backers": 55}])
+    compute_all_deltas(rows, now=NOW)
+    assert rows[0]["delta_followers"] == 20
+    assert rows[0]["delta_backers"] == 5
+    assert rows[0]["delta_meta"]["delta_backers"]["seconds"] == 86400
 
 
 def test_find_week_ago_returns_none_for_recent_only(monkeypatch, tmp_path):

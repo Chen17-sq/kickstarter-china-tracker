@@ -15,6 +15,7 @@ import json
 from pathlib import Path
 
 from .atomic import write_text_atomic, write_versioned_text
+from .history import recent_catalogs
 from .observations import delta_text, is_fresh, metric_text
 from .quality import quality_lines
 
@@ -99,15 +100,9 @@ def find_prev_snapshot() -> dict | None:
     Under daily cron this is yesterday's. Under more frequent cron it is
     the immediately previous run — still useful for diff signals.
     """
-    if not HISTORY.exists():
-        return None
-    snaps = sorted(HISTORY.glob("*.json"))
-    if len(snaps) < 2:
-        return None
-    try:
-        return json.loads(snaps[-2].read_text(encoding="utf-8"))
-    except Exception:
-        return None
+    catalogs = recent_catalogs(HISTORY)
+    next(catalogs, None)  # skip the current edition
+    return next(catalogs, None)
 
 
 def make_report(curr: dict, prev: dict | None) -> str:

@@ -2,34 +2,30 @@
 from __future__ import annotations
 
 import datetime as dt
-import json
 from pathlib import Path
 
+from .history import iter_snapshots
 from .identity import verified_id
-from .observations import clear_deltas, comparable_delta, is_fresh, parse_time
+from .observations import DELTA_METRICS, clear_deltas, comparable_delta, is_fresh
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 HISTORY = REPO_ROOT / "data" / "history"
 
 
-def _nearest(days, now=None):
+def _earliest(days, now):
+    # A later snapshot can carry an older, comparable observation. Keep the
+    # original retry search window, wider than the nominal reference window.
+    return now - dt.timedelta(days=days, hours=18)
+
+
+def _nearest(days, now=None, *, history=None):
     now = now or dt.datetime.now(dt.UTC)
     target = now - dt.timedelta(days=days)
-    candidates = []
-    for path in HISTORY.glob("*.json"):
-        try:
-            snapshot = json.loads(path.read_text(encoding="utf-8"))
-            ts = parse_time(snapshot.get("generated_at"))
-            if ts is None:
-                ts = dt.datetime.strptime(path.stem, "%Y-%m-%dT%H-%M-%SZ").replace(tzinfo=dt.UTC)
-            tolerance = dt.timedelta(hours=6 if days == 1 else 12)
-            if ts < now and abs(ts - target) <= tolerance:
-                candidates.append((abs(ts - target), ts, snapshot))
-        except (ValueError, OSError):
-            continue
-    if not candidates:
-        return None, None
-    _, ts, snapshot = min(candidates, key=lambda item: item[0])
+    tolerance = dt.timedelta(hours=6 if days == 1 else 12)
+    if history is None:
+        history = iter_snapshots(HISTORY, earliest=target - tolerance, before=now)
+    candidates = ((ts, snap) for ts, snap in history if abs(ts - target) <= tolerance)
+    ts, snapshot = min(candidates, key=lambda item: abs(item[0] - target), default=(None, None))
     return snapshot, ts
 
 
@@ -41,34 +37,31 @@ def find_week_ago_snapshot():
     return _nearest(7)
 
 
-def _compute(rows, ref, ref_ts, days, now=None):
+def _compute(rows, ref, ref_ts, days, now=None, *, alternatives=()):
+    """Compute field deltas from in-memory evidence, preferring the reference on ties."""
     now = now or dt.datetime.now(dt.UTC)
     prefix = "weekly_delta_" if days == 7 else "delta_"
     by_path = {}
-    snapshots = [ref] if ref else []
-    # A failed attempt nearest the target must not hide a successful rerun
-    # from the same window. The field's own observation time decides validity.
-    for path in sorted(HISTORY.glob("*.json")):
-        try:
-            snap = json.loads(path.read_text(encoding="utf-8"))
-            at = parse_time(snap.get("generated_at"))
-            if at and now - dt.timedelta(days=days, hours=18) <= at < now:
-                snapshots.append(snap)
-        except (ValueError, OSError):
+    for snapshot in (ref, *alternatives):
+        if snapshot is None:
             continue
-    for snapshot in snapshots:
-        for baseline in snapshot.get("projects", []):
-            by_path.setdefault(baseline.get("pathname"), []).append(baseline)
+        for baseline in snapshot["projects"]:
+            by_path.setdefault(baseline["pathname"], []).append((verified_id(baseline), baseline))
+
     movers = {k: [] for k in ("followers", "backers", "pledged")}
     for row in rows:
         # Re-runs must never retain deltas copied from an earlier snapshot.
         old_meta = row.get("delta_meta", {}).copy()
         clear_deltas(row, prefix)
         row["delta_meta"] = {k: v for k, v in old_meta.items() if not k.startswith(prefix)}
-        for key in ("followers", "backers", "pledged_usd"):
-            baseline_rows = [baseline for path in [row.get("pathname"), *row.get("aliases", [])]
-                             for baseline in by_path.get(path, [])
-                             if not (verified_id(row) and verified_id(baseline) and verified_id(row) != verified_id(baseline))]
+        pid = verified_id(row)
+        baseline_rows = [
+            baseline
+            for path in [row.get("pathname"), *row.get("aliases", [])]
+            for other_pid, baseline in by_path.get(path, [])
+            if not (pid and other_pid and pid != other_pid)
+        ]
+        for key in DELTA_METRICS:
             candidates = [comparable_delta(row, baseline, key, days=days, now=now)
                           for baseline in baseline_rows or [{}]]
             valid = [item for item in candidates if item[0] is not None]
@@ -86,14 +79,31 @@ def _compute(rows, ref, ref_ts, days, now=None):
     return summary
 
 
+def _compute_window(rows, days, now, history=None):
+    now = now or dt.datetime.now(dt.UTC)
+    earliest = _earliest(days, now)
+    if history is None:
+        history = list(iter_snapshots(HISTORY, earliest=earliest, before=now))
+    ref, ts = _nearest(days, now, history=history)
+    # Even when the nearest attempt failed, another run can have a valid
+    # observation for the same field. Never count the reference twice.
+    alternatives = (snap for at, snap in history if at >= earliest and snap is not ref)
+    return _compute(rows, ref, ts, days, now, alternatives=alternatives)
+
+
 def compute_deltas(rows, *, now=None):
-    ref, ts = _nearest(1, now) if now else find_prev_snapshot()
-    return _compute(rows, ref, ts, 1, now)
+    return _compute_window(rows, 1, now)
 
 
 def compute_weekly_deltas(rows, *, now=None):
-    ref, ts = _nearest(7, now) if now else find_week_ago_snapshot()
-    return _compute(rows, ref, ts, 7, now)
+    return _compute_window(rows, 7, now)
+
+
+def compute_all_deltas(rows, *, now=None):
+    """Annotate both periods from one history scan and one clock reading."""
+    now = now or dt.datetime.now(dt.UTC)
+    history = list(iter_snapshots(HISTORY, earliest=_earliest(7, now), before=now))
+    return _compute_window(rows, 1, now, history), _compute_window(rows, 7, now, history)
 
 
 # ── Display-layer derivations (shared with site/app.js logic) ────────

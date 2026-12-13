@@ -1,19 +1,7 @@
-"""End-to-end scrape pipeline — invoked by GitHub Actions cron.
+"""Daily collection, reconciliation and publication for the tracker.
 
-Architecture:
-  1. Crawl Discover seeds via the JSON API → DiscoverHit per project, with
-     name/creator/location/country/state/pledged/backers/staff_pick/...
-  2. Classify each hit; keep those scored 高 or 中 for China background.
-  3. For prelaunch projects (state in {submitted, started}), fetch the project
-     page to extract `followers` — the key prelaunch metric, missing from the
-     Discover JSON.
-  4. Write snapshots: data/projects.json (everything), data/prelaunch.json,
-     data/live.json, data/history/<ts>.json.
-  5. Diff vs the previous history snapshot → CHANGELOG.md (consumed by notify).
-
-Safety: if Discover returns 0 candidates or all China-matches are < a hard
-floor (likely Cloudflare blocking the runner), refuse to overwrite the live
-projects.json. We still write a history snapshot for forensics.
+Choose a single accepted catalog before collection. An attempt below the
+publication floor is diagnostic history only and cannot seed a later run.
 """
 from __future__ import annotations
 
@@ -30,15 +18,16 @@ from . import refresh as _refresh
 from .api import write_api
 from .atomic import write_json_atomic, write_text_atomic, write_versioned_text
 from .banner import write_banner
-from .classify import classify
+from .catalog import merge_catalog
+from .classify import ClassifyResult, classify
 from .diff import changes_to_markdown, diff_snapshots
 from .discover import DiscoverHit, crawl_discover
 from .email_notify import build_html as build_email_html
 from .email_notify import write_archive as write_email_archive
 from .feed import write_feed
-from .identity import deduplicate_projects, observe_identity, verified_id
-from .momentum import compute_deltas, compute_weekly_deltas
-from .money import observe_money
+from .history import save_attempt
+from .identity import deduplicate_projects, observe_identity
+from .momentum import compute_all_deltas
 from .observations import METRICS, FetchResults, carry, carry_row, is_fresh, observe
 from .pdf import render_today as render_pdf_today
 from .project import (
@@ -64,9 +53,7 @@ BLURBS_ZH = DATA / "blurbs_zh.json"
 # can diagnose afterwards. Tune via env var KS_MIN_KEPT.
 MIN_KEPT_FLOOR = int(os.environ.get("KS_MIN_KEPT", "20"))
 
-PRELAUNCH_STATES = {"submitted", "started"}
-LIVE_STATES = {"live"}
-ENDED_STATES = {"successful", "failed", "canceled", "suspended"}
+DISCOVER_FLOOR = 25
 
 
 def now_iso() -> str:
@@ -74,17 +61,7 @@ def now_iso() -> str:
 
 
 def normalize_status(state: str | None) -> str:
-    if state in PRELAUNCH_STATES:
-        return "prelaunch"
-    if state in LIVE_STATES:
-        return "live"
-    if state == "successful":
-        return "successful"
-    if state == "failed":
-        return "failed"
-    if state in {"canceled", "suspended"}:
-        return state
-    return "unknown"
+    return _refresh.STATE_MAP.get((state or "").upper(), "unknown")
 
 
 def load_blurbs_zh() -> dict[str, str]:
@@ -168,39 +145,9 @@ def build_row(hit: DiscoverHit, *, followers: int | None,
     return row
 
 
-def run() -> int:
-    health.reset()  # fresh counter state for this run
-    started = now_iso()
-    print(f"[{started}] crawl discover ...")
-    try:
-        hits = crawl_discover()
-    except Exception as exc:
-        health.fetch_error("discover", type(exc).__name__, 0)
-        print(f"  discover failed: {type(exc).__name__}; attempting known catalog")
-        hits = {}
-    print(f"  → {len(hits)} candidate projects")
-
-    # Discover catastrophe guard. Threshold lowered to 25 (was 50) now
-    # that refresh.refresh_from_history() supplements yesterday's known
-    # projects via fat GraphQL — even a near-total discover failure can
-    # still produce a usable snapshot. Only abort when discover is so
-    # broken that we have no useful new-project signal at all.
-    DISCOVER_FLOOR = 25
-    if len(hits) < DISCOVER_FLOOR and not _refresh.latest_history_snapshot():
-        print(
-            f"FATAL: only {len(hits)} candidates (floor={DISCOVER_FLOOR}). "
-            f"Most discover seeds were probably Cloudflare-blocked. "
-            f"Refusing to write. data/projects.json stays at its previous value.",
-            file=sys.stderr,
-        )
-        return 1
-
-    blurbs_zh = load_blurbs_zh()
-    print(f"  loaded {len(blurbs_zh)} curated Chinese blurbs")
-
-    # Pre-fetch watchesCount via KS GraphQL for all classified rows.
-    # For prelaunch: this is the current pre-launch follower count (the key
-    # signal). For live/ended: it's the frozen pre-launch hype baseline.
+def _classify_hits(
+    hits: dict[str, DiscoverHit],
+) -> tuple[list[tuple[str, DiscoverHit, ClassifyResult]], list[dict]]:
     classified_paths = []
     unknown_for_review: list[dict] = []  # for brand_candidates auto-discovery
     for path, hit in hits.items():
@@ -226,14 +173,14 @@ def run() -> int:
                 "china_confidence": "未知",
             })
 
-    prior = _refresh.latest_history_snapshot() or {}
-    prior_by_path = {p.get("pathname"): p for p in prior.get("projects", [])}
-    slugs = list(dict.fromkeys(
-        [slug_from_pathname(path) for path, _, _ in classified_paths] +
-        [slug_from_pathname(p["pathname"]) for p in prior.get("projects", [])
-         if p.get("pathname") and p.get("status") in {"prelaunch", "live"}]
-    ))
-    health.classified(len(classified_paths))
+    return classified_paths, unknown_for_review
+
+
+def _fetch_updates(
+    prior: dict | None, slugs: list[str],
+) -> tuple[list[dict], FetchResults, FetchResults]:
+    """Use one transport for the catalog and both optional enrichments."""
+    catalog = (prior or {}).get("projects", [])
     try:
         ks_transport = open_transport(label="ks_graphql")
     except Exception as exc:
@@ -244,10 +191,10 @@ def run() -> int:
     try:
         # Core known-catalog fields have priority over optional reward expansion.
         try:
-            refresh_result = _refresh.refresh_from_history(transport=ks_transport, verbose=True)
+            refresh_result = _refresh.refresh_catalog(prior, transport=ks_transport, verbose=True)
         except Exception as exc:
-            health.fetch_error("catalog_refresh", type(exc).__name__, len(prior_by_path))
-        refreshed_rows = refresh_result[0] if refresh_result else [carry_row(p, at=now_iso()) for p in prior_by_path.values()]
+            health.fetch_error("catalog_refresh", type(exc).__name__, len(catalog))
+        refreshed_rows = refresh_result[0] if refresh_result else [carry_row(p, at=now_iso()) for p in catalog]
         for p in refreshed_rows:
             slug = slug_from_pathname(p["pathname"])
             if slug in watches and is_fresh(p, "followers"):
@@ -259,9 +206,9 @@ def run() -> int:
             additional = fetch_watches_counts(missing, transport=ks_transport)
             for slug in missing:
                 watches[slug] = additional.get(slug)
-                watches.errors[slug] = getattr(additional, "errors", {}).get(slug)
+                watches.errors[slug] = additional.errors.get(slug)
                 if watches[slug] is not None:
-                    watches.observed_at[slug] = getattr(additional, "observed_at", {}).get(slug) or now_iso()
+                    watches.observed_at[slug] = additional.observed_at.get(slug) or now_iso()
         except Exception as exc:
             health.fetch_error("watches", type(exc).__name__, len(missing))
         n_with = sum(value is not None for value in watches.values())
@@ -273,86 +220,59 @@ def run() -> int:
             health.fetch_error("minimum_pledge", type(exc).__name__, len(slugs))
             health.pledge_done("failed", 0, len(slugs))
         print(f"  got pledge minimum for {sum(v is not None for v in pledge_mins.values())}/{len(slugs)}")
-        # Apply supplemental successes to known projects even when Discover
-        # did not return them; original times remain on any failed fields.
-        for p in refreshed_rows:
-            slug = slug_from_pathname(p["pathname"])
-            for key, values in (("followers", watches), ("min_pledge_usd", pledge_mins)):
-                if values.get(slug) is not None:
-                    at = getattr(values, "observed_at", {}).get(slug) or now_iso()
-                    money = getattr(values, "money", {}).get(slug)
-                    if money:
-                        observe_money(p, key, money, at=at, source="ks_graphql")
-                    else:
-                        observe(p, key, values[slug], at=at, source="ks_graphql")
-                else:
-                    carry(p, p, key, at=now_iso(), reason=getattr(values, "errors", {}).get(slug) or "fetch_failed")
     finally:
         if ks_transport is not None:
             ks_transport.close()
 
-    rows: list[dict] = []
-    for path, hit, cls in classified_paths:
-        slug = slug_from_pathname(path)
-        row = build_row(
-            hit,
-            followers=watches.get(slug),
-            confidence=cls.confidence,
-            reason=cls.reason,
-            matched_brand=cls.matched_brand,
-            matched_brand_zh=cls.matched_brand_zh,
-            blurb_zh=blurbs_zh.get(path),
-            min_pledge_usd=pledge_mins.get(slug),
-        )
-        for key, result in (("followers", watches), ("min_pledge_usd", pledge_mins)):
-            if result.get(slug) is not None:
-                at = getattr(result, "observed_at", {}).get(slug) or now_iso()
-                money = getattr(result, "money", {}).get(slug)
-                if money:
-                    observe_money(row, key, money, at=at, source="ks_graphql")
-                else:
-                    row["observations"][key]["observed_at"] = at
-            else:
-                row["observations"][key]["reason"] = getattr(result, "errors", {}).get(slug) or "fetch_failed"
-        rows.append(row)
-    matched = sum(1 for r in rows if r.get("blurb_zh"))
-    print(f"  classified {len(rows)} as China-background ({matched} with curated zh blurb)")
+    return refreshed_rows, watches, pledge_mins
 
-    # Merge per field: a fresh discovered amount must survive a failed GraphQL
-    # refresh, and a successful GraphQL watcher must survive a discover hit.
-    refreshed = {p.get("pathname"): p for p in refreshed_rows}
-    restored = 0
-    for row in rows:
-        path = row["pathname"]
-        old = prior_by_path.get(path, {})
-        update = refreshed.pop(path, {})
-        identities = [r for r in (row, update, old) if verified_id(r)]
-        if identities:
-            identity_row = max(identities, key=lambda r: r['identity_observation']['observed_at'])
-            for key in ("project_id", "identity_observation"):
-                row[key] = identity_row[key]
-            row['aliases'] = sorted({alias for r in identities if verified_id(r) == verified_id(row)
-                                     for alias in r.get('aliases', [])})
-        for key in METRICS:
-            current_meta = row.get("observations", {}).get(key, {})
-            update_meta = update.get("observations", {}).get(key, {})
-            if update_meta.get("status") == "fresh" and (
-                current_meta.get("status") != "fresh" or
-                update_meta.get("observed_at", "") > current_meta.get("observed_at", "")
-            ):
-                row[key] = update[key]
-                row["observations"][key] = update_meta
-            elif current_meta.get("status") != "fresh":
-                carry(row, old, key, at=now_iso(), reason=current_meta.get("reason", "source_missing"))
-                restored += key == "followers" and row[key] is not None
-        if update.get("status_observation", {}).get("status") == "fresh":
-            row["status"] = update["status"]
-            row["raw_state"] = update.get("raw_state")
-            row["status_observation"] = update["status_observation"]
-    existing = {p["pathname"] for p in rows}
-    for path, old in prior_by_path.items():
-        if path and path not in existing:
-            rows.append(refreshed.get(path) or carry_row(old, at=now_iso()))
+
+def run() -> int:
+    health.reset()  # fresh counter state for this run
+    started = now_iso()
+    prior = _refresh.latest_history_snapshot()
+    print(f"[{started}] crawl discover ...")
+    try:
+        hits = crawl_discover()
+    except Exception as exc:
+        health.fetch_error("discover", type(exc).__name__, 0)
+        print(f"  discover failed: {type(exc).__name__}; attempting known catalog")
+        hits = {}
+    print(f"  → {len(hits)} candidate projects")
+
+    # A partial discovery is useful only if we can refresh a known catalog.
+    if len(hits) < DISCOVER_FLOOR and not prior:
+        print(
+            f"FATAL: only {len(hits)} candidates (floor={DISCOVER_FLOOR}). "
+            f"Most discover seeds were probably Cloudflare-blocked. "
+            f"Refusing to write. data/projects.json stays at its previous value.",
+            file=sys.stderr,
+        )
+        return 1
+
+    blurbs_zh = load_blurbs_zh()
+    print(f"  loaded {len(blurbs_zh)} curated Chinese blurbs")
+
+    classified_paths, unknown_for_review = _classify_hits(hits)
+    health.classified(len(classified_paths))
+    catalog = (prior or {}).get("projects", [])
+    slugs = list(dict.fromkeys(
+        [slug_from_pathname(path) for path, _, _ in classified_paths] +
+        [slug_from_pathname(p["pathname"]) for p in catalog
+         if p.get("pathname") and p.get("status") in {"prelaunch", "live"}]
+    ))
+    refreshed_rows, watches, pledge_mins = _fetch_updates(prior, slugs)
+    discovered = []
+    for path, hit, cls in classified_paths:
+        discovered.append(build_row(
+            hit, followers=None, confidence=cls.confidence, reason=cls.reason,
+            matched_brand=cls.matched_brand, matched_brand_zh=cls.matched_brand_zh,
+            blurb_zh=blurbs_zh.get(path),
+        ))
+    matched = sum(1 for row in discovered if row.get("blurb_zh"))
+    print(f"  classified {len(discovered)} as China-background ({matched} with curated zh blurb)")
+    rows = merge_catalog(discovered, refreshed_rows, catalog, watches, pledge_mins, at=now_iso())
+    restored = sum(row["observations"]["followers"]["status"] == "stale" for row in rows)
     health.watches_restored_from_prev(restored)
     print(f"  retained {restored} historical watcher values with original observation times")
 
@@ -363,17 +283,13 @@ def run() -> int:
     # Mutates rows in-place to add blurb_zh; updates data/blurbs_zh.json.
     translate_fill_missing(rows)
 
-    # Compute Δ since previous snapshot (mutates rows in-place; no-op on
-    # first run when no history exists yet).
-    momentum_summary = compute_deltas(rows)
+    # Daily and weekly comparisons share a single history scan.
+    momentum_summary, weekly_summary = compute_all_deltas(rows)
     if momentum_summary.get("delta_seconds"):
         hrs = momentum_summary["delta_seconds"] / 3600
         n_with_delta = sum(1 for r in rows if r.get("delta_pledged_usd") is not None)
         print(f"  computed Δ vs snapshot {hrs:.1f}h ago for {n_with_delta} projects")
 
-    # Compute weekly Δ (7-day rolling window). Surfaces sustained growth
-    # vs daily noise. No-op until history is at least 5 days old.
-    weekly_summary = compute_weekly_deltas(rows)
     if weekly_summary.get("age_days"):
         n_weekly = sum(1 for r in rows if r.get("weekly_delta_pledged_usd") is not None)
         print(
@@ -398,19 +314,9 @@ def run() -> int:
     if out["data_quality"]["status"] != "healthy":
         print("DATA REFRESH DEGRADED: " + "; ".join(out["data_quality"]["issues"]))
 
-    DATA.mkdir(parents=True, exist_ok=True)
-    HISTORY.mkdir(parents=True, exist_ok=True)
-
-    # Always write the history snapshot — useful for debugging even when the
-    # main file is locked behind the safety guard.
-    snap_path = HISTORY / f"{finished.replace(':', '-')}.json"
-    attempt = 1
-    while snap_path.exists():
-        snap_path = HISTORY / f"{finished.replace(':', '-')}_attempt{attempt:03d}.json"
-        attempt += 1
-    write_json_atomic(snap_path, out)
-
-    if len(rows) < MIN_KEPT_FLOOR:
+    rejected = len(rows) < MIN_KEPT_FLOOR
+    snap_path = save_attempt(HISTORY, out, rejected=rejected)
+    if rejected:
         print(f"WARN: kept {len(rows)} < floor {MIN_KEPT_FLOOR}. "
               f"Refusing to overwrite data/projects.json. "
               f"History snapshot still written to {snap_path.name}.",
@@ -422,12 +328,16 @@ def run() -> int:
         sub = {**out, "projects": [r for r in rows if r["status"] == slice_status]}
         write_json_atomic(DATA / f"{slice_status}.json", sub)
 
-    # Diff vs the second-newest snapshot in history
-    snaps = sorted(HISTORY.glob("*.json"))
-    if len(snaps) >= 2:
+    _publish(out, prior, unknown_for_review)
+    print(f"done. kept {len(rows)}/{len(hits)}")
+    return 0
+
+
+def _publish(out: dict, prior: dict | None, unknown_for_review: list[dict]) -> None:
+    """Best-effort exports all compare against the same pre-run catalog."""
+    if prior:
         try:
-            prev = json.loads(snaps[-2].read_text(encoding="utf-8"))
-            diffs = diff_snapshots(prev, out)
+            diffs = diff_snapshots(prior, out)
             if diffs:
                 write_text_atomic(REPO_ROOT / "CHANGELOG.md",
                                   changes_to_markdown(diffs))
@@ -494,19 +404,10 @@ def run() -> int:
     except Exception as e:
         print(f"  carousel skipped: {e}")
 
-    # Retention is deliberately separate from collection/recovery. A retry
-    # must never remove the evidence needed to diagnose an earlier attempt.
-
-    # Generate today's Markdown report (compares against snaps[-2])
+    # Generate today's Markdown report
     try:
         REPORTS.mkdir(parents=True, exist_ok=True)
-        prev_for_report = None
-        if len(snaps) >= 2:
-            try:
-                prev_for_report = json.loads(snaps[-2].read_text(encoding="utf-8"))
-            except Exception:
-                prev_for_report = None
-        md = make_report(out, prev_for_report)
+        md = make_report(out, prior)
         today = dt.datetime.now(dt.UTC).strftime("%Y-%m-%d")
         report_path = write_versioned_text(REPORTS / f"{today}.md", md)
         # Stable URL — bookmark this once
@@ -536,13 +437,7 @@ def run() -> int:
     # Per-project anomaly detection: vanished / reverted / stuck. FYI-only;
     # surfaced in the OPS digest but doesn't block the broadcast.
     try:
-        prev_for_anomalies = None
-        if len(snaps) >= 2:
-            try:
-                prev_for_anomalies = json.loads(snaps[-2].read_text(encoding="utf-8"))
-            except Exception:
-                prev_for_anomalies = None
-        anomalies_result = _anomalies.detect(out, prev_for_anomalies)
+        anomalies_result = _anomalies.detect(out, prior)
         _anomalies.save(anomalies_result)
         v = len(anomalies_result.get("vanished", []))
         r = len(anomalies_result.get("reverted", []))
@@ -551,9 +446,6 @@ def run() -> int:
             print(f"  anomalies: vanished={v} reverted={r} stuck={s}")
     except Exception as e:
         print(f"  anomalies skipped: {e}")
-
-    print(f"done. kept {len(rows)}/{len(hits)}")
-    return 0
 
 
 if __name__ == "__main__":
