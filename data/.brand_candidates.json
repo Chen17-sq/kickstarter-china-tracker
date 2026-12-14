@@ -7,7 +7,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 52673.5544562,
+      "pledged_usd": 52621.9174665,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/rokkoyo/rokkoyo-sei-extract-chilling-reimagined-in-barista-kyusu",
       "china_confidence": "未知",
@@ -22,24 +22,9 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 50868.71330112,
+      "pledged_usd": 52525.783937,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
-      "china_confidence": "未知",
-      "reasons": [
-        "pledged >= $5,000"
-      ]
-    },
-    {
-      "creator_slug": "1271610889",
-      "title": "VOA: A Titanium EDC Highlighter Built To Mark A Lifetime",
-      "location": "Redwood City, CA",
-      "country": "HK",
-      "status": "live",
-      "followers": 0,
-      "pledged_usd": 15483.10414976,
-      "project_we_love": false,
-      "url": "https://www.kickstarter.com/projects/1271610889/voa-a-titanium-edc-highlighter-built-to-mark-a-lifetime",
       "china_confidence": "未知",
       "reasons": [
         "pledged >= $5,000"
@@ -47,7 +32,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-13T13:15:39.304277+00:00",
+    "generated_at": "2026-12-14T11:45:35.503164+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000
