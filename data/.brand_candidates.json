@@ -7,7 +7,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 59933.93196648,
+      "pledged_usd": 60120.82922428,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
       "china_confidence": "未知",
@@ -32,7 +32,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-18T03:22:17.845928+00:00",
+    "generated_at": "2026-12-18T05:45:45.749704+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000

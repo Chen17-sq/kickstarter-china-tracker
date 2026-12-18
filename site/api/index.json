@@ -75,7 +75,7 @@
     "2026-10-07",
     "2026-05-16"
   ],
-  "latest_revision": "2026-12-18.json",
+  "latest_revision": "2026-12-18-revision-c4ce449b00239c7a.json",
   "revisions": [
     "2026-10-07-revision-3cf88706b65eb869.json",
     "2026-10-07-revision-9117703b3e86045e.json",
@@ -94,7 +94,8 @@
     "2026-12-11-revision-541bc3f4305aa3c1.json",
     "2026-12-13-revision-2acf1f7122d52c06.json",
     "2026-12-16-revision-959db67500b516b5.json",
-    "2026-12-17-revision-6b1015d878ab76dd.json"
+    "2026-12-17-revision-6b1015d878ab76dd.json",
+    "2026-12-18-revision-c4ce449b00239c7a.json"
   ],
   "endpoints": {
     "latest": "/api/today.json",
