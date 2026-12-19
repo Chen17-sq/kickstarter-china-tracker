@@ -7,7 +7,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 62458.38448344,
+      "pledged_usd": 62491.9366874,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
       "china_confidence": "未知",
@@ -22,7 +22,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 53324.4355239,
+      "pledged_usd": 53636.1699432,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/rokkoyo/rokkoyo-sei-extract-chilling-reimagined-in-barista-kyusu",
       "china_confidence": "未知",
@@ -32,7 +32,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-19T03:12:10.071658+00:00",
+    "generated_at": "2026-12-19T05:35:19.436302+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000
