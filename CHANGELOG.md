@@ -1,31 +1,27 @@
 # Kickstarter China Tracker — diff
 
 ## status_change (5)
-- **XAIStack: Modular AI Workstation NAS That Grows With You** — live → successful  
-  `/projects/xaistack/xaistack`
-- **Starlight Crown Aromatherapy Sleep Mask** — live → successful  
-  `/projects/136574930/starlight-crown-aromatherapy-sleep-mask`
-- **TadCALO G4: Compact 20Gbps Bidirectional USB-C KVM Switch** — live → successful  
-  `/projects/tadcalo/tadcalo-g4-ultra-compact-20gbps-bi-directional-usb-c-switch`
-- **Meet E-PUROS: 2-in-1 Oral Care Water Filter** — live → failed  
-  `/projects/arspura/arspura-2-in-1-oral-care-and-ro-water-system`
-- **HT"Dual-Sphere Mechanical Fidget Toy with Tactile Feedback** — live → failed  
-  `/projects/cyber-ht/cyber-ht-pocket-orbital-fidget-with-a-sealed-track`
+- **JOJO Chibi Rubber Charm Keychain Collection** — live → failed  
+  `/projects/dokidokihk/jojo-chibi-rubber-charm-keychain-collection`
+- **DWSTN IRONCLAD: M390 Powder Steel Blade/TC4 Titanium Handle** — live → successful  
+  `/projects/1682533324/bimbus-titanium-micro-folding-scalpel-knife-for-edc`
+- **EYVORIQ: Spy-Inspired AI Recording Glasses** — live → successful  
+  `/projects/eyvoriq/eyvoriq-149g-open-ear-ai-audio-glasses`
+- **iMicro XL15 - A pocket-sized micro exploration studio.** — live → successful  
+  `/projects/uchart/imicro-xl15-a-pocket-sized-micro-exploration-studio`
+- **QOi X1: 3-Light EDC Flashlight — White, UV & Green Light** — live → successful  
+  `/projects/qoi1/qoi-x1-master-modern-lighting-enhancement`
 
-## followers_delta (8)
-- **SnowPod: Real Metal 3D Printing on Your Desktop** — +78 followers (7770 → 7848)  
-  `/projects/snowx/snowpod-real-metal-3d-printing-on-your-desktop`
-- **SHADOW DANCE: Multi‑Scenario AI Exoskeleton That Learns You** — +121 followers (2356 → 2477)  
+## followers_delta (6)
+- **SHADOW DANCE: Multi‑Scenario AI Exoskeleton That Learns You** — +125 followers (2477 → 2602)  
   `/projects/eulon/shadow-dance-multiscenario-ai-exoskeleton-that-learns-you`
-- **AUKEY: Smart Battery Charger Station** — +55 followers (1590 → 1645)  
-  `/projects/aukey/aukey-smart-battery-charger-station`
-- **VixmiPrint S1: Your Portable Color Label Studio.** — +60 followers (1110 → 1170)  
+- **VIVIFoCAL S1: All-Sight Smart Adaptive Eyewear** — +56 followers (1459 → 1515)  
+  `/projects/vivifocal/vivifocal-s1-all-sight-smart-adaptive-eyewear`
+- **VixmiPrint S1: Your Compact Color Label Studio.** — +74 followers (1170 → 1244)  
   `/projects/vixmi/vixmi-print-s1-mini-desktop-color-label-printer`
-- **EagleX, Your First Flapping-Wings RC Aircraft** — +85 followers (898 → 983)  
-  `/projects/esdyn/eagle-x-a-new-form-of-flight`
-- **MaixStation: The Most Efficient Local AI at Every Scale** — +215 followers (234 → 449)  
-  `/projects/sipeed/maixstation-the-most-efficient-local-ai-at-every-scale`
-- **Meetion: The World’s First AI Vertical Trackball Mouse** — +52 followers (1250 → 1302)  
-  `/projects/317736226/meetion-the-worlds-first-ai-vertical-trackball-mouse`
-- **TaroTag: Pocket E-Ink Canvas Meets AI Tarot** — +82 followers (2514 → 2596)  
+- **TaroTag: Pocket E-Ink Canvas Meets AI Tarot** — +87 followers (2596 → 2683)  
   `/projects/tarotag/tarotag-pocket-e-ink-canvas-meets-ai-tarot`
+- **EagleX, Your First Flapping-Wings RC Aircraft** — +56 followers (983 → 1039)  
+  `/projects/esdyn/eagle-x-a-new-form-of-flight`
+- **MaixStation: The Most Efficient Local AI at Every Scale** — +289 followers (449 → 738)  
+  `/projects/sipeed/maixstation-the-most-efficient-local-ai-at-every-scale`
