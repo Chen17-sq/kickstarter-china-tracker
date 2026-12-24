@@ -1,38 +1,7 @@
 {
-  "candidates": [
-    {
-      "creator_slug": "geekgearedc",
-      "title": "TacticalGeek: S2 Flex – Magnetic Phone Mount for Straps",
-      "location": "Tokyo, Japan",
-      "country": "HK",
-      "status": "live",
-      "followers": 0,
-      "pledged_usd": 69926.3651504,
-      "project_we_love": false,
-      "url": "https://www.kickstarter.com/projects/geekgearedc/packmag-s2-flex-quick-release-magnetic-phone-mount",
-      "china_confidence": "未知",
-      "reasons": [
-        "pledged >= $5,000"
-      ]
-    },
-    {
-      "creator_slug": "1576794008",
-      "title": "KERN: S35VN Fixed Blade Knife – The Modern EDC Essential",
-      "location": "San Francisco, CA",
-      "country": "HK",
-      "status": "live",
-      "followers": 0,
-      "pledged_usd": 12890.80832018,
-      "project_we_love": false,
-      "url": "https://www.kickstarter.com/projects/1576794008/kern-s35vn-fixed-blade-knife-the-modern-edc-essential",
-      "china_confidence": "未知",
-      "reasons": [
-        "pledged >= $5,000"
-      ]
-    }
-  ],
+  "candidates": [],
   "_meta": {
-    "generated_at": "2026-12-23T04:17:34.433972+00:00",
+    "generated_at": "2026-12-24T04:20:15.947661+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000
