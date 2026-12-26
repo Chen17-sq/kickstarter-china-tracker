@@ -37,7 +37,8 @@ from typing import Any
 import httpx
 
 from ._common import fmt_int, fmt_usd
-from .observations import comparable_delta, parse_time
+from .history import iter_snapshots
+from .observations import comparable_delta
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PROJECTS = REPO_ROOT / "data" / "projects.json"
@@ -97,22 +98,9 @@ def _load_snapshots_for_week() -> list[tuple[dt.datetime, dict]]:
     days (cron skipped) just mean fewer tuples in the list — we don't
     synthesize anything.
     """
-    if not HISTORY.exists():
-        return []
     now = dt.datetime.now(dt.UTC)
     cutoff = now - dt.timedelta(days=8)  # 7-day window + 1d slack
-    out: list[tuple[dt.datetime, dict]] = []
-    for p in sorted(HISTORY.glob("*.json")):
-        try:
-            snapshot = json.loads(p.read_text(encoding="utf-8"))
-            ts = parse_time(snapshot.get("generated_at"))
-            if ts is None:
-                ts = dt.datetime.strptime(p.stem, "%Y-%m-%dT%H-%M-%SZ").replace(tzinfo=dt.UTC)
-            if cutoff <= ts <= now:
-                out.append((ts, snapshot))
-        except (ValueError, OSError):
-            continue
-    return out
+    return sorted(iter_snapshots(HISTORY, earliest=cutoff, before=now), key=lambda pair: pair[0])
 
 
 def compute_weekly_stats(week: list[tuple[dt.datetime, dict]]) -> dict:

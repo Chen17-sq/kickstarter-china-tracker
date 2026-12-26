@@ -1,83 +1,59 @@
 name: scrape-retry
 
-# Automatic recovery for sanity-blocked broadcasts.
-#
-# Triggered by workflow_run when scrape.yml completes — if the original
-# run resulted in a sanity-gate block (no broadcast went out), this
-# workflow waits 2 hours and tries again. CF blocks are usually transient
-# (~30 min to a few hours), so a delayed retry often succeeds where the
-# initial 8am Beijing slot didn't.
-#
-# Safety: this workflow does NOT loop. It runs AT MOST ONCE per failed
-# scrape.yml run. If the retry ALSO blocks, accept the skip — that day
-# is genuinely lost (CF is escalating; we shouldn't keep hammering).
-
+# A lost runner must not lose the retry. Check metadata off the hour
+# instead of keeping a runner asleep. A later tick can recover a missed one.
 on:
-  workflow_run:
-    workflows: ["scrape"]
-    types: [completed]
+  schedule:
+    - cron: "17 */2 * * *"
 
 permissions:
   actions: write
   contents: read
 
+concurrency:
+  group: scrape-retry
+  cancel-in-progress: false
+
 jobs:
-  detect-block:
-    # Only proceed if the original scrape COMPLETED but the sanity gate
-    # blocked the broadcast. We detect this by checking the previous
-    # run's logs for the BLOCKED marker.
+  recover:
     runs-on: ubuntu-latest
-    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'workflow_dispatch'
-    outputs:
-      should_retry: ${{ steps.check.outputs.should_retry }}
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Inspect previous run for sanity block
-        id: check
+      - name: Retry a degraded scheduled scrape once without sending notifications
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
         run: |
-          # The sanity gate writes "BROADCAST BLOCKED" to the email step
-          # log on block. Check the previous run for that marker.
-          RUN_ID="${{ github.event.workflow_run.id }}"
-          echo "Checking run $RUN_ID for sanity block ..."
-          LOG_FILE="$(mktemp)"
-          gh run view "$RUN_ID" --log > "$LOG_FILE"
-          if grep -Eq "BROADCAST BLOCKED|DATA REFRESH DEGRADED" "$LOG_FILE"; then
-            echo "should_retry=true" >> "$GITHUB_OUTPUT"
-            echo "Data degraded or broadcast blocked — will retry collection in 2 hours"
-          else
-            echo "should_retry=false" >> "$GITHUB_OUTPUT"
-            echo "No data degradation or broadcast block marker found — no retry needed"
-          fi
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
 
-  delayed-retry:
-    needs: detect-block
-    if: needs.detect-block.outputs.should_retry == 'true'
-    runs-on: ubuntu-latest
-    timeout-minutes: 200  # ample buffer for sleep + retry execution
-    steps:
-      - name: Wait 2 hours for CF block to lift
-        # CF Bot Management blocks are typically session-scoped (30 min)
-        # or IP-rep-scoped (a few hours). Two hours hits the sweet spot
-        # for both. The wait is the cheapest part of this workflow.
-        run: sleep 7200
+          # A newer dispatch (including a queued or failed retry) consumes
+          # the opportunity. Never retry a retry, a running job or yesterday.
+          # Leave room for scrape.yml's 20-minute timeout before UTC rollover.
+          candidate() {
+            gh api "$repo/actions/workflows/scrape.yml/runs?branch=main&per_page=1" |
+              jq -r --argjson now "$(date -u +%s)" '
+                .workflow_runs[0]
+                | select(.event == "schedule" and .status == "completed" and .conclusion == "success")
+                | select((.created_at | fromdateiso8601) >= ($now - ($now % 86400)))
+                | select(($now % 86400) < 84600 and (.updated_at | fromdateiso8601) <= ($now - 3600))
+                | [.id, .updated_at] | @tsv'
+          }
+          first=$(candidate)
+          [[ -n "$first" ]] || exit 0
+          read -r run_id finished <<< "$first"
 
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          token: ${{ secrets.GITHUB_TOKEN }}
+          log=$(mktemp)
+          trap 'rm -f "$log"' EXIT
+          gh run view "$run_id" --repo "$GITHUB_REPOSITORY" --log > "$log"
+          grep -Eq 'BROADCAST BLOCKED|DATA REFRESH DEGRADED' "$log" || exit 0
 
-      # Pull any commits the daily cron made between trigger and now —
-      # we need fresh history snapshot for refresh.refresh_from_history()
-      - name: Pull latest
-        run: git pull --rebase origin main
-
-      # Retain failed attempts. Dispatch a refresh-only run; never resend automatically.
-      - name: Trigger fresh scrape
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh workflow run scrape.yml --repo ${{ github.repository }} -f refresh_only=true
-          echo "Re-triggered scrape.yml with refresh_only=true; email is skipped."
+          # Also respect data restored outside Actions. Recheck for a
+          # concurrent dispatch after fetching logs and before requesting work.
+          saved=$(gh api "$repo/commits?sha=main&path=data/projects.json&per_page=1" |
+            jq -er '.[0].commit.committer.date')
+          [[ "$saved" > "$finished" ]] && exit 0
+          latest=$(candidate)
+          [[ "$latest" == "$first" ]] || exit 0
+          gh workflow run scrape.yml --repo "$GITHUB_REPOSITORY" --ref main -f refresh_only=true
+          echo "Requested a data-only retry for scheduled scrape $run_id."

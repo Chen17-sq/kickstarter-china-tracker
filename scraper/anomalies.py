@@ -24,8 +24,9 @@ import json
 from pathlib import Path
 from typing import Optional
 
+from .history import iter_snapshots
 from .identity import align_snapshot
-from .observations import comparable_delta, parse_time
+from .observations import comparable_delta, is_fresh, number
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 HISTORY = REPO_ROOT / "data" / "history"
@@ -48,18 +49,13 @@ def _num(v) -> float:
 
 
 def _load_history_snapshot(n_back: int) -> Optional[dict]:
-    """Return the n-th-most-recent history snapshot (n_back=1 = yesterday)."""
+    """Use elapsed time so extra retries do not shift the comparison day."""
     target = dt.datetime.now(dt.UTC) - dt.timedelta(days=n_back)
-    candidates = []
-    for path in HISTORY.glob("*.json"):
-        try:
-            snapshot = json.loads(path.read_text(encoding="utf-8"))
-            ts = parse_time(snapshot.get("generated_at"))
-            if ts and abs(ts - target) <= dt.timedelta(hours=12):
-                candidates.append((abs(ts - target), snapshot))
-        except (ValueError, OSError):
-            continue
-    return min(candidates, key=lambda item: item[0])[1] if candidates else None
+    tolerance = dt.timedelta(hours=12)
+    candidates = iter_snapshots(
+        HISTORY, earliest=target - tolerance, before=target + tolerance + dt.timedelta.resolution,
+    )
+    return min(candidates, key=lambda item: abs(item[0] - target), default=(None, None))[1]
 
 
 def detect(curr: dict, prev: Optional[dict] = None) -> dict:
@@ -116,9 +112,13 @@ def detect(curr: dict, prev: Optional[dict] = None) -> dict:
         prev_p = prev_by_path.get(path)
         if not prev_p:
             continue
-        pf = _num(prev_p.get("followers"))
-        cf = _num(curr_p.get("followers"))
-        if pf < REVERTED_FOLLOWERS_FLOOR:
+        pf = number(prev_p.get("followers"))
+        cf = number(curr_p.get("followers"))
+        if pf is None or cf is None or pf < REVERTED_FOLLOWERS_FLOOR:
+            continue
+        # A failed fetch is not evidence of a drop to zero. Older catalogs
+        # without observation metadata still support direct numeric comparisons.
+        if "observations" in curr_p and not is_fresh(curr_p, "followers"):
             continue
         if cf < pf * (1 - REVERTED_DROP_RATIO):
             out["reverted"].append({
@@ -129,7 +129,6 @@ def detect(curr: dict, prev: Optional[dict] = None) -> dict:
             })
 
     # ── stuck: live project, pledged hasn't moved across N days ──
-    # Reach back N history snapshots to compare
     week_old = _load_history_snapshot(STUCK_DAYS)
     if week_old:
         week_old = align_snapshot(week_old, curr)

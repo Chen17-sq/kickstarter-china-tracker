@@ -35,7 +35,6 @@ from __future__ import annotations
 
 import json
 import re
-from typing import Optional
 
 from curl_cffi import requests as cc_requests
 
@@ -467,7 +466,7 @@ def fetch_watches_counts(
     *,
     verbose: bool = True,
     transport=_AUTO_TRANSPORT,
-) -> dict[str, Optional[int]]:
+) -> FetchResults:
     """Batch-fetch `watchesCount` for project slugs via KS GraphQL.
 
     Returns {slug: count_or_None}. Slugs that error out individually still
@@ -520,7 +519,7 @@ def fetch_pledge_minimums(
     *,
     verbose: bool = True,
     transport=_AUTO_TRANSPORT,
-) -> dict[str, Optional[float]]:
+) -> FetchResults:
     """Batch-fetch minimum pledge tier (in USD) for project slugs.
 
     Returns {slug: usd_amount_or_None}. We pull all reward tiers via the
