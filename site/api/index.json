@@ -1,7 +1,8 @@
 {
   "schema_version": 2,
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "dates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
@@ -87,7 +88,7 @@
     "2026-10-07",
     "2026-05-16"
   ],
-  "latest_revision": "2026-12-30-revision-1c9e4d6622a4ed57.json",
+  "latest_revision": "2026-12-31.json",
   "revisions": [
     "2026-10-07-revision-3cf88706b65eb869.json",
     "2026-10-07-revision-9117703b3e86045e.json",

@@ -7,7 +7,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 20320.8853393,
+      "pledged_usd": 21280.09087022,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/1576794008/kern-s35vn-fixed-blade-knife-the-modern-edc-essential",
       "china_confidence": "未知",
@@ -17,7 +17,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2026-12-30T12:14:21.121924+00:00",
+    "generated_at": "2026-12-31T04:29:22.880537+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000
