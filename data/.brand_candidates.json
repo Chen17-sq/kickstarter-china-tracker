@@ -22,7 +22,7 @@
       "country": "HK",
       "status": "live",
       "followers": 0,
-      "pledged_usd": 6032.82349001,
+      "pledged_usd": 6321.76525916,
       "project_we_love": false,
       "url": "https://www.kickstarter.com/projects/tongjing/truck-bed-pegboard-cargo-organizer-system",
       "china_confidence": "未知",
@@ -32,7 +32,7 @@
     }
   ],
   "_meta": {
-    "generated_at": "2027-01-02T04:15:24.092740+00:00",
+    "generated_at": "2027-01-02T06:44:27.799256+00:00",
     "thresholds": {
       "followers": 200,
       "pledged_usd": 5000

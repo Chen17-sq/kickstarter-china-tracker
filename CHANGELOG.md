@@ -1,7 +1,5 @@
 # Kickstarter China Tracker — diff
 
-## status_change (2)
-- **VALKNIFE RATEL: Tool-Free Mortise-and-Tenon EDC Folder** — prelaunch → live  
-  `/projects/valknife/valknife-ratel-tool-free-mortise-and-tenon-edc-folder`
-- **NoCatch: Save Turtles with Self-Charging Lights** — live → successful  
-  `/projects/nocatch/building-nocatch-self-charging-lights-for-fishing-nets`
+## new (1)
+- **From Ice Cream to Hot Coffee: Double-Wall Pure Titanium Cups** — Discovered (prelaunch, 未更新 followers)  
+  `/projects/1184370517/from-ice-cream-to-hot-coffee-double-wall-pure-titanium-cups`
